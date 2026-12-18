@@ -4,7 +4,7 @@
 > **24h Blocked Toxic Pools**: https://pachecoluciano964-lab.github.io/u10-solana-shield/toxic.html
 > **Free `<1s` Telegram CA Scanner (Inline + Groups)**: https://t.me/u10_shield_bot
 > **100% Non-Custodial Live Proof Channel**: https://t.me/u10_lab
-> **Last Synced**: `2026-12-18 23:41 UTC+8`
+> **Last Synced**: `2026-12-18 23:43 UTC+8`
 
 ---
 
@@ -62,6 +62,12 @@ Run a Solana, Pump.fun, or Meme Telegram community? Protect your group from rugs
 | **COGENT** | 毕业腰斩 | 高点跌83% | `9YQkfjedA5ppshn1CeFXajXSFGqVL8yrScAhGdDVpump` | [Ave.ai](https://ave.ai/token/9YQkfjedA5ppshn1CeFXajXSFGqVL8yrScAhGdDVpump-solana) / [Pump.fun](https://pump.fun/coin/9YQkfjedA5ppshn1CeFXajXSFGqVL8yrScAhGdDVpump) |
 | **edge** | 毕业腰斩 | 高点跌80% | `3aQoegES2svx52AP5kyYtYh6HHovmLx7EVAqsWVifPvU` | [Ave.ai](https://ave.ai/token/3aQoegES2svx52AP5kyYtYh6HHovmLx7EVAqsWVifPvU-solana) / [Pump.fun](https://pump.fun/coin/3aQoegES2svx52AP5kyYtYh6HHovmLx7EVAqsWVifPvU) |
 | **WEBB** | 毕业腰斩 | 高点跌83% | `DZ5EquLrSwQ9Qo39Vhyk7WkpgBBFu57kwv2uQvuMpump` | [Ave.ai](https://ave.ai/token/DZ5EquLrSwQ9Qo39Vhyk7WkpgBBFu57kwv2uQvuMpump-solana) / [Pump.fun](https://pump.fun/coin/DZ5EquLrSwQ9Qo39Vhyk7WkpgBBFu57kwv2uQvuMpump) |
+---
+
+## 🏆 Verified On-Chain Hero Case Studies (Solscan Proofs)
+
+- 🏆 **$DOCHI (+38.2%)** — [实战复盘｜$DOCHI 实盘净赚 +38.2% 精准清仓，10 分钟后暴跌 -96% 池子归零！](https://pachecoluciano964-lab.github.io/u10-solana-shield/articles/case-dochi-20261218.html)
+
 
 ---
 
