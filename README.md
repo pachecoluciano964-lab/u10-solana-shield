@@ -1,1 +1,55 @@
-# u10-solana-shield
+# 🛡 10U Solana / Pump.fun Anti-Rug Shield & Live Public Risk Feed
+
+> **Live Web Portal**: https://pachecoluciano964-lab.github.io/u10-solana-shield/
+> **24h Blocked Toxic Pools**: https://pachecoluciano964-lab.github.io/u10-solana-shield/toxic.html
+> **Free `<1s` Telegram CA Scanner (Inline + Groups)**: https://t.me/u10_shield_bot
+> **100% Non-Custodial Live Proof Channel**: https://t.me/u10_lab
+> **Last Synced**: `2026-12-18 20:02 UTC+8`
+
+---
+
+## 📊 Real-Time On-Chain Snapshot (100% Verifiable)
+
+| Metric | Live Value |
+| :--- | :--- |
+| **24h Blocked Unique Toxic Tokens** | **93** tokens (190 total blocks, 2 ant-bot wash traps) |
+| **Public 100U Live Challenge** | Day 2 · 4 closed trades · WR 75.0% · Realized `+0.47 U` |
+| **Public Wallet 000 (Solscan Proof)** | [`CTXtPnkUjizVSdaC3QnvKVL69La38AE3sGKTT8LkRZiM`](https://solscan.io/account/CTXtPnkUjizVSdaC3QnvKVL69La38AE3sGKTT8LkRZiM) |
+| **Open Machine-Readable Feeds** | [RSS 2.0](https://pachecoluciano964-lab.github.io/u10-solana-shield/feed.xml) · [Toxic 24h JSON](https://pachecoluciano964-lab.github.io/u10-solana-shield/api/v1/toxic_24h.json) · [Public Feed JSON](https://pachecoluciano964-lab.github.io/u10-solana-shield/api/v1/feed.json) |
+
+---
+
+## 🤖 Free `<1s` Solana / Pump.fun CA Scanner (`@u10_shield_bot`)
+
+Check any Solana or Pump.fun contract address in under 1 second using DexScreener + RugCheck + 10U live risk shield:
+
+- **Inline in ANY Telegram chat (zero group admin rights needed)**: type `@u10_shield_bot <Solana CA>`
+- **Add free to your Solana / Meme group**: https://t.me/u10_shield_bot?startgroup=true
+- **Group Admin 20% USDT Partner Program**: run `/partner` inside `@u10_shield_bot`
+- **Pro Deep-Pool Radar (`$9.9/mo` Early Bird, Solana USDT/USDC)**: https://t.me/u10_shield_bot?start=vip
+
+---
+
+## 🚨 Sample Blocked High-Risk Tokens (Last 24h)
+
+| Token | Risk Type | Evidence | Solana CA | Verify |
+| :--- | :--- | :--- | :--- | :--- |
+| **CLAUDINO** | 机器人盘 | Bot 39.0% | `9zJgiyDQGPn1J45i3qxycu2VyjvpFXaNoyTcMn5apump` | [Ave.ai](https://ave.ai/token/9zJgiyDQGPn1J45i3qxycu2VyjvpFXaNoyTcMn5apump-solana) / [Pump.fun](https://pump.fun/coin/9zJgiyDQGPn1J45i3qxycu2VyjvpFXaNoyTcMn5apump) |
+| **E** | 毕业腰斩 | 高点跌90% | `DraXHqB1oAr6WySp1WZQG625STobAPsQhRK1Bjxnpump` | [Ave.ai](https://ave.ai/token/DraXHqB1oAr6WySp1WZQG625STobAPsQhRK1Bjxnpump-solana) / [Pump.fun](https://pump.fun/coin/DraXHqB1oAr6WySp1WZQG625STobAPsQhRK1Bjxnpump) |
+| **Zerocoin** | 毕业腰斩 | 高点跌88% | `41HXaK31TuWnUod3YsygkQrfKymDKpBzsGYVpGFNpump` | [Ave.ai](https://ave.ai/token/41HXaK31TuWnUod3YsygkQrfKymDKpBzsGYVpGFNpump-solana) / [Pump.fun](https://pump.fun/coin/41HXaK31TuWnUod3YsygkQrfKymDKpBzsGYVpGFNpump) |
+| **宮百萬** | 毕业腰斩 | 高点跌88% | `4ueMBub6VjhsFYPofKjA7HpPHVkGWee1NuCH4YFDpump` | [Ave.ai](https://ave.ai/token/4ueMBub6VjhsFYPofKjA7HpPHVkGWee1NuCH4YFDpump-solana) / [Pump.fun](https://pump.fun/coin/4ueMBub6VjhsFYPofKjA7HpPHVkGWee1NuCH4YFDpump) |
+| **EO** | 毕业腰斩 | 高点跌85% | `8rizfsyLA6YQiLUBgsLYNcFFVCEMhLH6qgSMKobQpump` | [Ave.ai](https://ave.ai/token/8rizfsyLA6YQiLUBgsLYNcFFVCEMhLH6qgSMKobQpump-solana) / [Pump.fun](https://pump.fun/coin/8rizfsyLA6YQiLUBgsLYNcFFVCEMhLH6qgSMKobQpump) |
+| **Andrew** | 毕业腰斩 | 高点跌84% | `7acKba3VvNDnQQag66ihLe28pXZzfMMpspzDQ3ohpump` | [Ave.ai](https://ave.ai/token/7acKba3VvNDnQQag66ihLe28pXZzfMMpspzDQ3ohpump-solana) / [Pump.fun](https://pump.fun/coin/7acKba3VvNDnQQag66ihLe28pXZzfMMpspzDQ3ohpump) |
+| **Sol** | 毕业腰斩 | 高点跌86% | `2wvGYdVGr415W7ap7yuqE48xmgqHsY5N3xCNscz9pump` | [Ave.ai](https://ave.ai/token/2wvGYdVGr415W7ap7yuqE48xmgqHsY5N3xCNscz9pump-solana) / [Pump.fun](https://pump.fun/coin/2wvGYdVGr415W7ap7yuqE48xmgqHsY5N3xCNscz9pump) |
+| **CLAUDE** | 毕业腰斩 | 高点跌87% | `3XBRtsj251him3TsrkLCxYoPUsjETUBnaJ1FeEXcpump` | [Ave.ai](https://ave.ai/token/3XBRtsj251him3TsrkLCxYoPUsjETUBnaJ1FeEXcpump-solana) / [Pump.fun](https://pump.fun/coin/3XBRtsj251him3TsrkLCxYoPUsjETUBnaJ1FeEXcpump) |
+| **ANIME** | 毕业腰斩 | 高点跌80% | `9HsH1qc3puePchqiHHQpznE63JF8E83hrVSS8G5dpump` | [Ave.ai](https://ave.ai/token/9HsH1qc3puePchqiHHQpznE63JF8E83hrVSS8G5dpump-solana) / [Pump.fun](https://pump.fun/coin/9HsH1qc3puePchqiHHQpznE63JF8E83hrVSS8G5dpump) |
+| **Scooter** | 毕业腰斩 | 高点跌80% | `3nMK8PZbH25nTHeYNzzysimQuFDcaivd4ZiW4vcKpump` | [Ave.ai](https://ave.ai/token/3nMK8PZbH25nTHeYNzzysimQuFDcaivd4ZiW4vcKpump-solana) / [Pump.fun](https://pump.fun/coin/3nMK8PZbH25nTHeYNzzysimQuFDcaivd4ZiW4vcKpump) |
+| **edge** | 毕业腰斩 | 高点跌80% | `3aQoegES2svx52AP5kyYtYh6HHovmLx7EVAqsWVifPvU` | [Ave.ai](https://ave.ai/token/3aQoegES2svx52AP5kyYtYh6HHovmLx7EVAqsWVifPvU-solana) / [Pump.fun](https://pump.fun/coin/3aQoegES2svx52AP5kyYtYh6HHovmLx7EVAqsWVifPvU) |
+| **WEBB** | 毕业腰斩 | 高点跌83% | `DZ5EquLrSwQ9Qo39Vhyk7WkpgBBFu57kwv2uQvuMpump` | [Ave.ai](https://ave.ai/token/DZ5EquLrSwQ9Qo39Vhyk7WkpgBBFu57kwv2uQvuMpump-solana) / [Pump.fun](https://pump.fun/coin/DZ5EquLrSwQ9Qo39Vhyk7WkpgBBFu57kwv2uQvuMpump) |
+| **KATAKANA** | 毕业腰斩 | 高点跌82% | `76rQ9eDLHyB2rfTnER9AcmNzQPna9toVXNLLXFwMpump` | [Ave.ai](https://ave.ai/token/76rQ9eDLHyB2rfTnER9AcmNzQPna9toVXNLLXFwMpump-solana) / [Pump.fun](https://pump.fun/coin/76rQ9eDLHyB2rfTnER9AcmNzQPna9toVXNLLXFwMpump) |
+| **REFLEX** | 毕业腰斩 | 高点跌82% | `C8JnPQzxyAeswVPSp4fhVF8hhNXEPYVWiM5CCZMMpump` | [Ave.ai](https://ave.ai/token/C8JnPQzxyAeswVPSp4fhVF8hhNXEPYVWiM5CCZMMpump-solana) / [Pump.fun](https://pump.fun/coin/C8JnPQzxyAeswVPSp4fhVF8hhNXEPYVWiM5CCZMMpump) |
+| **E/OPT** | 毕业腰斩 | 高点跌79% | `G2FA4ZYDFXNLB5CryN13PE6EoxETrT7FAaeNc9eEpump` | [Ave.ai](https://ave.ai/token/G2FA4ZYDFXNLB5CryN13PE6EoxETrT7FAaeNc9eEpump-solana) / [Pump.fun](https://pump.fun/coin/G2FA4ZYDFXNLB5CryN13PE6EoxETrT7FAaeNc9eEpump) |
+
+---
+
+*Note: This repository mirrors only static public web pages, RSS/JSON feeds, and objective on-chain risk reports. No trading engine source code, models, or credentials are stored here. Not financial advice.*

@@ -1,0 +1,35 @@
+{
+  "ant_bot_blocks_24h": 2,
+  "can_execute": false,
+  "channel_url": "https://t.me/u10_lab",
+  "top": [
+    {
+      "ave_url": "https://ave.ai/token/9zJgiyDQGPn1J45i3qxycu2VyjvpFXaNoyTcMn5apump-solana",
+      "evidence": "Bot 39.0%",
+      "kind": "机器人盘",
+      "mint": "9zJgiyDQGPn1J45i3qxycu2VyjvpFXaNoyTcMn5apump",
+      "pump_url": "https://pump.fun/coin/9zJgiyDQGPn1J45i3qxycu2VyjvpFXaNoyTcMn5apump",
+      "symbol": "CLAUDINO"
+    },
+    {
+      "ave_url": "https://ave.ai/token/DraXHqB1oAr6WySp1WZQG625STobAPsQhRK1Bjxnpump-solana",
+      "evidence": "高点跌90%",
+      "kind": "毕业腰斩",
+      "mint": "DraXHqB1oAr6WySp1WZQG625STobAPsQhRK1Bjxnpump",
+      "pump_url": "https://pump.fun/coin/DraXHqB1oAr6WySp1WZQG625STobAPsQhRK1Bjxnpump",
+      "symbol": "E"
+    },
+    {
+      "ave_url": "https://ave.ai/token/41HXaK31TuWnUod3YsygkQrfKymDKpBzsGYVpGFNpump-solana",
+      "evidence": "高点跌88%",
+      "kind": "毕业腰斩",
+      "mint": "41HXaK31TuWnUod3YsygkQrfKymDKpBzsGYVpGFNpump",
+      "pump_url": "https://pump.fun/coin/41HXaK31TuWnUod3YsygkQrfKymDKpBzsGYVpGFNpump",
+      "symbol": "Zerocoin"
+    }
+  ],
+  "total_blocks_24h": 190,
+  "unique_tokens_24h": 93,
+  "updated_sgt": "2026-12-18 20:02",
+  "version": "PublicLab-Publisher-v2.3"
+}
