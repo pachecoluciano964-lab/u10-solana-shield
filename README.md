@@ -4,7 +4,7 @@
 > **24h Blocked Toxic Pools**: https://pachecoluciano964-lab.github.io/u10-solana-shield/toxic.html
 > **Free `<1s` Telegram CA Scanner (Inline + Groups)**: https://t.me/u10_shield_bot
 > **100% Non-Custodial Live Proof Channel**: https://t.me/u10_lab
-> **Last Synced**: `2026-12-18 20:02 UTC+8`
+> **Last Synced**: `2026-12-18 20:20 UTC+8`
 
 ---
 
@@ -12,7 +12,7 @@
 
 | Metric | Live Value |
 | :--- | :--- |
-| **24h Blocked Unique Toxic Tokens** | **93** tokens (190 total blocks, 2 ant-bot wash traps) |
+| **24h Blocked Unique Toxic Tokens** | **95** tokens (192 total blocks, 2 ant-bot wash traps) |
 | **Public 100U Live Challenge** | Day 2 · 4 closed trades · WR 75.0% · Realized `+0.47 U` |
 | **Public Wallet 000 (Solscan Proof)** | [`CTXtPnkUjizVSdaC3QnvKVL69La38AE3sGKTT8LkRZiM`](https://solscan.io/account/CTXtPnkUjizVSdaC3QnvKVL69La38AE3sGKTT8LkRZiM) |
 | **Open Machine-Readable Feeds** | [RSS 2.0](https://pachecoluciano964-lab.github.io/u10-solana-shield/feed.xml) · [Toxic 24h JSON](https://pachecoluciano964-lab.github.io/u10-solana-shield/api/v1/toxic_24h.json) · [Public Feed JSON](https://pachecoluciano964-lab.github.io/u10-solana-shield/api/v1/feed.json) |
@@ -38,6 +38,7 @@ Check any Solana or Pump.fun contract address in under 1 second using DexScreene
 | **E** | 毕业腰斩 | 高点跌90% | `DraXHqB1oAr6WySp1WZQG625STobAPsQhRK1Bjxnpump` | [Ave.ai](https://ave.ai/token/DraXHqB1oAr6WySp1WZQG625STobAPsQhRK1Bjxnpump-solana) / [Pump.fun](https://pump.fun/coin/DraXHqB1oAr6WySp1WZQG625STobAPsQhRK1Bjxnpump) |
 | **Zerocoin** | 毕业腰斩 | 高点跌88% | `41HXaK31TuWnUod3YsygkQrfKymDKpBzsGYVpGFNpump` | [Ave.ai](https://ave.ai/token/41HXaK31TuWnUod3YsygkQrfKymDKpBzsGYVpGFNpump-solana) / [Pump.fun](https://pump.fun/coin/41HXaK31TuWnUod3YsygkQrfKymDKpBzsGYVpGFNpump) |
 | **宮百萬** | 毕业腰斩 | 高点跌88% | `4ueMBub6VjhsFYPofKjA7HpPHVkGWee1NuCH4YFDpump` | [Ave.ai](https://ave.ai/token/4ueMBub6VjhsFYPofKjA7HpPHVkGWee1NuCH4YFDpump-solana) / [Pump.fun](https://pump.fun/coin/4ueMBub6VjhsFYPofKjA7HpPHVkGWee1NuCH4YFDpump) |
+| **RoboClaw** | 毕业腰斩 | 高点跌87% | `6iy4k9ZSsCw2yn7jcbop2U4VhAq9bYqo7g3tK6napump` | [Ave.ai](https://ave.ai/token/6iy4k9ZSsCw2yn7jcbop2U4VhAq9bYqo7g3tK6napump-solana) / [Pump.fun](https://pump.fun/coin/6iy4k9ZSsCw2yn7jcbop2U4VhAq9bYqo7g3tK6napump) |
 | **EO** | 毕业腰斩 | 高点跌85% | `8rizfsyLA6YQiLUBgsLYNcFFVCEMhLH6qgSMKobQpump` | [Ave.ai](https://ave.ai/token/8rizfsyLA6YQiLUBgsLYNcFFVCEMhLH6qgSMKobQpump-solana) / [Pump.fun](https://pump.fun/coin/8rizfsyLA6YQiLUBgsLYNcFFVCEMhLH6qgSMKobQpump) |
 | **Andrew** | 毕业腰斩 | 高点跌84% | `7acKba3VvNDnQQag66ihLe28pXZzfMMpspzDQ3ohpump` | [Ave.ai](https://ave.ai/token/7acKba3VvNDnQQag66ihLe28pXZzfMMpspzDQ3ohpump-solana) / [Pump.fun](https://pump.fun/coin/7acKba3VvNDnQQag66ihLe28pXZzfMMpspzDQ3ohpump) |
 | **Sol** | 毕业腰斩 | 高点跌86% | `2wvGYdVGr415W7ap7yuqE48xmgqHsY5N3xCNscz9pump` | [Ave.ai](https://ave.ai/token/2wvGYdVGr415W7ap7yuqE48xmgqHsY5N3xCNscz9pump-solana) / [Pump.fun](https://pump.fun/coin/2wvGYdVGr415W7ap7yuqE48xmgqHsY5N3xCNscz9pump) |
@@ -48,7 +49,6 @@ Check any Solana or Pump.fun contract address in under 1 second using DexScreene
 | **WEBB** | 毕业腰斩 | 高点跌83% | `DZ5EquLrSwQ9Qo39Vhyk7WkpgBBFu57kwv2uQvuMpump` | [Ave.ai](https://ave.ai/token/DZ5EquLrSwQ9Qo39Vhyk7WkpgBBFu57kwv2uQvuMpump-solana) / [Pump.fun](https://pump.fun/coin/DZ5EquLrSwQ9Qo39Vhyk7WkpgBBFu57kwv2uQvuMpump) |
 | **KATAKANA** | 毕业腰斩 | 高点跌82% | `76rQ9eDLHyB2rfTnER9AcmNzQPna9toVXNLLXFwMpump` | [Ave.ai](https://ave.ai/token/76rQ9eDLHyB2rfTnER9AcmNzQPna9toVXNLLXFwMpump-solana) / [Pump.fun](https://pump.fun/coin/76rQ9eDLHyB2rfTnER9AcmNzQPna9toVXNLLXFwMpump) |
 | **REFLEX** | 毕业腰斩 | 高点跌82% | `C8JnPQzxyAeswVPSp4fhVF8hhNXEPYVWiM5CCZMMpump` | [Ave.ai](https://ave.ai/token/C8JnPQzxyAeswVPSp4fhVF8hhNXEPYVWiM5CCZMMpump-solana) / [Pump.fun](https://pump.fun/coin/C8JnPQzxyAeswVPSp4fhVF8hhNXEPYVWiM5CCZMMpump) |
-| **E/OPT** | 毕业腰斩 | 高点跌79% | `G2FA4ZYDFXNLB5CryN13PE6EoxETrT7FAaeNc9eEpump` | [Ave.ai](https://ave.ai/token/G2FA4ZYDFXNLB5CryN13PE6EoxETrT7FAaeNc9eEpump-solana) / [Pump.fun](https://pump.fun/coin/G2FA4ZYDFXNLB5CryN13PE6EoxETrT7FAaeNc9eEpump) |
 
 ---
 
