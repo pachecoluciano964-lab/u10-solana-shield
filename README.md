@@ -4,7 +4,7 @@
 > **24h Blocked Toxic Pools**: https://pachecoluciano964-lab.github.io/u10-solana-shield/toxic.html
 > **Free `<1s` Telegram CA Scanner (Inline + Groups)**: https://t.me/u10_shield_bot
 > **100% Non-Custodial Live Proof Channel**: https://t.me/u10_lab
-> **Last Synced**: `2026-12-18 23:43 UTC+8`
+> **Last Synced**: `2026-12-19 00:02 UTC+8`
 
 ---
 
@@ -12,8 +12,8 @@
 
 | Metric | Live Value |
 | :--- | :--- |
-| **24h Blocked Unique Toxic Tokens** | **165** tokens (269 total blocks, 2 ant-bot wash traps) |
-| **Public 100U Live Challenge** | Day 2 · 5 closed trades · WR 80.0% · Realized `+2.18 U` |
+| **24h Blocked Unique Toxic Tokens** | **165** tokens (267 total blocks, 2 ant-bot wash traps) |
+| **Public 100U Live Challenge** | Day 3 · 5 closed trades · WR 80.0% · Realized `+2.18 U` |
 | **Public Wallet 000 (Solscan Proof)** | [`CTXtPnkUjizVSdaC3QnvKVL69La38AE3sGKTT8LkRZiM`](https://solscan.io/account/CTXtPnkUjizVSdaC3QnvKVL69La38AE3sGKTT8LkRZiM) |
 | **Open Machine-Readable Feeds** | [RSS 2.0](https://pachecoluciano964-lab.github.io/u10-solana-shield/feed.xml) · [Toxic 24h JSON](https://pachecoluciano964-lab.github.io/u10-solana-shield/api/v1/toxic_24h.json) · [Public Feed JSON](https://pachecoluciano964-lab.github.io/u10-solana-shield/api/v1/feed.json) |
 
