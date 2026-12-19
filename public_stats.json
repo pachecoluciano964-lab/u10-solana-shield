@@ -3,7 +3,7 @@
   "active_equity_usd": 102.34,
   "best_mult_total": 1.56,
   "can_execute": false,
-  "challenge_day": 3,
+  "challenge_day": 4,
   "closed_trades_total": 8,
   "flywheel_active": true,
   "flywheel_label": "130U冲刺2.25x · 25% 新高锁利",
@@ -21,6 +21,11 @@
     }
   ],
   "latest_stories": [
+    {
+      "slug": "free-solana-rug-check-telegram-bot-quiet-mode",
+      "tg_url": "https://telegra.ph/%E4%B8%BA%E4%BB%80%E4%B9%88%E5%A4%9A%E6%95%B0%E4%BA%BA%E4%BA%8F%E9%92%B1%E4%B8%BA%E4%BB%80%E4%B9%88-Solana-%E7%BE%A4%E4%B8%BB%E8%AE%A8%E5%8E%8C%E6%B5%81%E6%B0%93%E6%9F%A5%E5%B8%81%E6%9C%BA%E5%99%A8%E4%BA%BA%E6%8B%86%E8%A7%A3-u10-shield-bot%E9%BB%98%E8%AE%A4%E6%9E%81%E5%87%80-0-%E5%88%B7%E5%B1%8F--1-%E7%A7%92%E6%9F%A5-Bot%E8%9A%82%E8%9A%81%E7%9B%98-12-19",
+      "title": "【为什么多数人亏钱】为什么 Solana 群主讨厌流氓查币机器人？拆解 @u10_shield_bot「默认极净 0 刷屏 + 1 秒查 Bot/蚂蚁盘」"
+    },
     {
       "slug": "telegram-group-admin-20pct-usdt-partner",
       "tg_url": "https://telegra.ph/%E6%8B%92%E7%BB%9D%E5%96%8A%E5%8D%95%E9%BB%91%E7%AE%B1Solana-%E6%89%93%E7%8B%97%E7%BE%A4%E4%B8%BB%E9%9B%B6%E6%88%90%E6%9C%AC%E5%8F%98%E7%8E%B0%E6%96%B9%E6%A1%88%E5%85%8D%E8%B4%B9%E8%A3%85%E9%98%B2%E9%AA%97-Bot-%E4%BF%9D%E7%95%99%E5%AD%98--%E6%B0%B8%E4%B9%85%E4%BA%AB-20-USDT-%E8%87%AA%E5%8A%A8%E5%88%86%E6%B6%A6-12-19",
@@ -45,11 +50,6 @@
       "slug": "solana-dynamic-breakeven-staircase-tail",
       "tg_url": "https://telegra.ph/%E6%8B%92%E7%BB%9D%E5%96%8A%E5%8D%95%E9%BB%91%E7%AE%B1%E4%B9%B0%E4%B8%AD%E6%8B%89%E5%8D%87%E5%B8%81%E4%B8%8D%E5%86%8D%E5%9D%90%E8%BF%87%E5%B1%B1%E8%BD%A6%E6%8B%86%E8%A7%A3-10U40-Jupiter-%E5%8A%A8%E6%80%81%E7%9C%9F%E5%9B%9E%E6%9C%AC--24h-%E5%8F%8C%E5%B1%82%E9%98%B6%E6%A2%AF%E5%B0%BE%E4%BB%93%E5%88%9A%E5%87%BA%E7%A5%9E%E5%8D%95-DOCHI-382-%E6%B8%85%E4%BB%93-10-%E5%88%86%E9%92%9F%E5%90%8E%E6%9A%B4%E8%B7%8C--96-12-18",
       "title": "【拒绝喊单黑箱】买中拉升币不再坐过山车：拆解 10U「+40% Jupiter 动态真回本 + 24h 双层阶梯尾仓」（刚出神单 $DOCHI +38.2% 清仓 10 分钟后暴跌 -96%）"
-    },
-    {
-      "slug": "u10-aegis-os-8-module-architecture",
-      "tg_url": "https://telegra.ph/%E9%93%BE%E4%B8%8A%E5%AE%9E%E6%B5%8B%E6%8B%86%E8%A7%A310U-%E6%88%98%E7%A5%9E%E5%A4%A9%E7%A9%B9%E7%B3%BB%E7%BB%9F-V50-%E5%85%A8%E6%99%AF%E6%8B%86%E8%A7%A38-%E5%A4%A7%E6%A0%B8%E5%BF%83%E6%A8%A1%E5%9D%97%E5%A6%82%E4%BD%95%E8%B7%91%E9%80%9A%E6%84%9F%E7%9F%A5%E6%8D%95%E7%89%9B%E5%A4%8D%E5%88%A9%E5%8F%98%E7%8E%B0%E9%97%AD%E7%8E%AF-12-18",
-      "title": "【链上实测拆解】10U 战神·天穹系统 V5.0 全景拆解：8 大核心模块如何跑通「感知→捕牛→复利→变现」闭环"
     }
   ],
   "losses_total": 1,
@@ -57,7 +57,7 @@
   "open_trades_now": 0,
   "raw_scale": 2.3027,
   "realized_pnl_usd": 3.45,
-  "release_name": "10U战队V4.6·真回本大尾仓增效版",
+  "release_name": "10U天穹 V6.0",
   "reserve_wallet_masked": "Agir…pMmh",
   "sol_domain_milestone": {
     "current_usd": 102.34,
@@ -66,40 +66,23 @@
     "target_usd": 120.0
   },
   "telegraph_bot_guide_url": "",
-  "telegraph_daily_toxic_url": "https://telegra.ph/Solana--Pumpfun-%E9%93%BE%E4%B8%8A%E6%AF%92%E6%B1%A0%E9%81%BF%E5%9D%91%E9%BB%91%E6%A6%9C-2026-12-1910U-%E5%AE%9E%E6%97%B6%E9%A3%8E%E6%8E%A7%E6%8B%A6%E6%88%AA-12-18",
+  "telegraph_daily_toxic_url": "https://telegra.ph/Solana--Pumpfun-%E9%93%BE%E4%B8%8A%E6%AF%92%E6%B1%A0%E9%81%BF%E5%9D%91%E9%BB%91%E6%A6%9C-2026-12-2010U-%E5%AE%9E%E6%97%B6%E9%A3%8E%E6%8E%A7%E6%8B%A6%E6%88%AA-12-19",
   "telegraph_hub_url": "https://telegra.ph/10U-%E6%88%98%E7%A5%9ESolana-%E9%87%8F%E5%8C%96%E5%85%AC%E5%BC%80%E5%AE%9E%E7%9B%98%E6%9C%88%E8%B4%B9%E8%AE%A2%E9%98%85%E4%B8%8E%E5%85%8D%E8%B4%B9%E6%AF%92%E6%B1%A0%E4%BD%93%E6%A3%80%E6%9C%BA%E5%99%A8%E4%BA%BA-12-18",
-  "today_closed_count": 3,
-  "today_closed_trades": [
-    {
-      "close_ts": 1797619030.0,
-      "closed": true,
-      "lane": "V5P",
-      "max_mult": 1.545,
-      "pnl_usd": 0.4011,
-      "symbol": "GROOM"
-    },
-    {
-      "close_ts": 1797686510.0,
-      "closed": true,
-      "lane": "S4",
-      "max_mult": 1.51,
-      "pnl_usd": 0.7302,
-      "symbol": "KURO"
-    },
-    {
-      "close_ts": 1797684278.0,
-      "closed": true,
-      "lane": "V5P",
-      "max_mult": 1.131,
-      "pnl_usd": 0.1382,
-      "symbol": "XPAD"
-    }
-  ],
-  "today_pnl_usd": 1.27,
+  "today_closed_count": 0,
+  "today_closed_trades": [],
+  "today_pnl_usd": 0,
   "total_withdrawn_usd": 0.0,
   "toxic_ant_bot_24h": 8,
-  "toxic_blocks_24h": 116,
+  "toxic_blocks_24h": 120,
   "toxic_top": [
+    {
+      "ave_url": "https://ave.ai/token/DQtvnhEi24v1iw1pXYuqhaZKspADT6aTVzV71GtFpump-solana",
+      "evidence": "Bot 58.7%",
+      "kind": "机器人盘",
+      "mint": "DQtvnhEi24v1iw1pXYuqhaZKspADT6aTVzV71GtFpump",
+      "pump_url": "https://pump.fun/coin/DQtvnhEi24v1iw1pXYuqhaZKspADT6aTVzV71GtFpump",
+      "symbol": "ANY"
+    },
     {
       "ave_url": "https://ave.ai/token/5uQhZS4itpbgSQsTZCnhYhYPA7mkp7GDMaM1EKkBETCH-solana",
       "evidence": "Bot 30.6%",
@@ -115,21 +98,13 @@
       "mint": "Cubs37keTQZ5yPi8ojBXBg9V3reX2rvxLYYU6as7gMHN",
       "pump_url": "https://pump.fun/coin/Cubs37keTQZ5yPi8ojBXBg9V3reX2rvxLYYU6as7gMHN",
       "symbol": "RENTR"
-    },
-    {
-      "ave_url": "https://ave.ai/token/HP6bVVT8xfnKVNHzFtLoMn3ne6ncgtFzb6mDskcGpump-solana",
-      "evidence": "Bot 38.2%",
-      "kind": "机器人盘",
-      "mint": "HP6bVVT8xfnKVNHzFtLoMn3ne6ncgtFzb6mDskcGpump",
-      "pump_url": "https://pump.fun/coin/HP6bVVT8xfnKVNHzFtLoMn3ne6ncgtFzb6mDskcGpump",
-      "symbol": "ANTG"
     }
   ],
-  "toxic_unique_24h": 76,
-  "updated_sgt": "2026-12-19 23:49",
-  "updated_ts": 1797695357.8,
+  "toxic_unique_24h": 79,
+  "updated_sgt": "2026-12-20 00:15",
+  "updated_ts": 1797696925.0,
   "vault_locked_usd": 0.78,
-  "version": "PublicLab-Publisher-v2.3",
+  "version": "U10-V6.0",
   "vip_active_seats": 0,
   "vip_max_seats": 9,
   "vip_min_pool_liq_usd": 25000.0,
