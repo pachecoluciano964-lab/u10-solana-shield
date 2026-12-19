@@ -57,7 +57,7 @@
   "open_trades_now": 1,
   "raw_scale": 1.5302,
   "realized_pnl_usd": 2.59,
-  "release_name": "10U战队V4.4·毕业真大牛防误杀版",
+  "release_name": "10U战队V4.5·毕业提质增效版",
   "reserve_wallet_masked": "Agir…pMmh",
   "sol_domain_milestone": {
     "current_usd": 102.01,
@@ -70,7 +70,7 @@
   "telegraph_hub_url": "https://telegra.ph/10U-%E6%88%98%E7%A5%9ESolana-%E9%87%8F%E5%8C%96%E5%85%AC%E5%BC%80%E5%AE%9E%E7%9B%98%E6%9C%88%E8%B4%B9%E8%AE%A2%E9%98%85%E4%B8%8E%E5%85%8D%E8%B4%B9%E6%AF%92%E6%B1%A0%E4%BD%93%E6%A3%80%E6%9C%BA%E5%99%A8%E4%BA%BA-12-18",
   "total_withdrawn_usd": 0.0,
   "toxic_ant_bot_24h": 5,
-  "toxic_blocks_24h": 121,
+  "toxic_blocks_24h": 118,
   "toxic_top": [
     {
       "ave_url": "https://ave.ai/token/7zZ1j9ndKQwA2C5mJFJmvnUaDee1sm6mMepUsyxKpump-solana",
@@ -97,9 +97,9 @@
       "symbol": "1CLICK"
     }
   ],
-  "toxic_unique_24h": 76,
-  "updated_sgt": "2026-12-19 14:14",
-  "updated_ts": 1797660849.6,
+  "toxic_unique_24h": 74,
+  "updated_sgt": "2026-12-19 14:29",
+  "updated_ts": 1797661749.7,
   "vault_locked_usd": 0.67,
   "version": "PublicLab-Publisher-v2.3",
   "vip_active_seats": 0,
