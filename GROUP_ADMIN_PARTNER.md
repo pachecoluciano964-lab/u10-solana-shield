@@ -1,0 +1,45 @@
+# 🤝 U10 Aegis V6.0 — G4 Solana Telegram Group Admin Partner Program (Founding 30 · 30/30 Left)
+
+> **3-Second Free Group Install**: https://t.me/u10_shield_bot?startgroup=true
+> **Interactive Revenue Calculator & Partner Portal**: https://pachecoluciano964-lab.github.io/u10-solana-shield/partner.html
+> **Seat 000 Public Live Track Record**: **7/8 wins (87.5% WR)** · Realized `+3.45 U` · [Solscan Proof](https://solscan.io/account/CTXtPnkUjizVSdaC3QnvKVL69La38AE3sGKTT8LkRZiM) · [Live Channel @u10_lab](https://t.me/u10_lab)
+> **24h Shield Protection**: `83` unique Solana/Pump.fun toxic pools blocked (`122` hits) · Updated `2026-12-20 02:04 UTC+8`
+
+---
+
+## 1. Why Solana / Pump.fun Group Admins Install `@u10_shield_bot` in 3 Seconds
+
+| Feature | How It Works for Your Community |
+| :--- | :--- |
+| **100% Free & Zero Admin Rights** | Add `@u10_shield_bot` as a normal read-only member. No keys, no admin rights, kick anytime in 1 second. |
+| **Default Quiet Mode (`/quiet`)** | **Zero unsolicited spam broadcasts.** Replies ONLY when a group member pastes a Solana CA (`<1s` DexScreener + RugCheck + U10 V6.0 bot-trap audit). Optional daily blacklist via `/daily_on`. |
+| **Zero-Pin Auto Attribution** | The moment you add the bot, `Group ID -> Your Telegram UID` binds automatically. Every CA scan card inside your group carries your referral attribution with **zero pinning needed**. |
+| **G4 Founding 30 Instant Gift** | First 30 admins installing in any real `>=30`-member Solana group auto-unlock **Free 30-Day S1 Radar** + lock **25% permanent recurring USDT rev-share** (Standard tier: 20%). |
+| **Admin-Refers-Admin Scout Bonus** | Share your `/partner` link with fellow Solana mods -> each active `>=30`-member group unlocks **+15 S1 Radar days + 5% USDT** on that group's first 90 days of subscriptions! |
+
+---
+
+## 2. Transparent Recurring USDT Commission Table (G4 Founding 25% vs Standard 20%)
+
+| Member Tier | Monthly Price | G4 Founding Admin (25%) | Standard Admin (20%) | Scout Bonus (5% · 90d) |
+| :--- | :---: | :---: | :---: | :---: |
+| **S1 Radar (Early Bird)** | `$9.9 / mo` | **`$2.48 / mo`** | `$1.98 / mo` | `$0.50 / mo` |
+| **S1 Radar (Regular)** | `$19.9 / mo` | **`$4.98 / mo`** | `$3.98 / mo` | `$1.00 / mo` |
+| **S2 Moonbag** | `$39.9 / mo` | **`$9.98 / mo`** | `$7.98 / mo` | `$2.00 / mo` |
+| **S3 Seat (001–009, 9 Cap)** | `$249 / mo` | **`$62.25 / mo`** | `$49.80 / mo` | `$12.45 / mo` |
+
+*Every renewal pays the exact same percentage automatically (verified on-chain in 20s via Solana SPL USDT/USDC).*
+
+---
+
+## 3. 中文快速说明｜Solana 土狗群主零成本变现（G4 创世前 30 席，余 30 席）
+
+1. **为什么群友愿意用、群主零顾虑**：10U天穹 V6.0 实盘公开账本已跑出 **7/8 胜（87.5% 胜率）**、近 24h 实测拦截 **83 个毒池**；拉 `@u10_shield_bot` 进群**无需管理员权限、默认 `/quiet` 极净 0 刷屏**，仅在群友发 Solana 合约时 1 秒出体检报告。
+2. **装群即锁永久 25% 自动分佣**：拉进 ≥30 人真实打狗群，自动立送 **30 天 S1 雷达版**，并永久锁定 **25% 续费返佣**（不需要发广告、不需要置顶，群内每张扫币卡自动带你的归因；哪怕只出 1 位 S3 席位大户每月稳拿 **62.25 USDT**）。
+3. **群主拉群主伯乐奖**：用 `/partner` 里的专属链接推荐同行群主装群，每成功 1 个 ≥30 人群，额外送你 **+15 天 S1 雷达 + 该群前 90 天流水 5% 现金伯乐奖**！
+
+- 👉 **3 秒免费装进你的群**：https://t.me/u10_shield_bot?startgroup=true
+- 👉 **查看归因数据与伯乐链接**：https://t.me/u10_shield_bot?start=partner
+- 👉 **Solscan 000 实盘验真**：https://solscan.io/account/CTXtPnkUjizVSdaC3QnvKVL69La38AE3sGKTT8LkRZiM
+
+*Objective on-chain risk data only. 100% Non-Custodial. Not financial advice.*
