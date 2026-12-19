@@ -4,7 +4,7 @@
 > **3-Second Free Group Install**: https://t.me/u10_shield_bot?startgroup=true
 > **Interactive Revenue Calculator & Partner Portal**: https://pachecoluciano964-lab.github.io/u10-solana-shield/partner.html
 > **Seat 000 Public Live Track Record (Auto-Syncing)**: **7/8 wins (87.5% WR · Live Accumulating)** · Realized `+3.45 U` · [Solscan Proof](https://solscan.io/account/CTXtPnkUjizVSdaC3QnvKVL69La38AE3sGKTT8LkRZiM) · [Live Channel @u10_lab](https://t.me/u10_lab)
-> **24h Shield Protection**: `83` unique Solana/Pump.fun toxic pools blocked (`122` hits) · Updated `2026-12-20 02:16 UTC+8`
+> **24h Shield Protection**: `83` unique Solana/Pump.fun toxic pools blocked (`121` hits) · Updated `2026-12-20 02:42 UTC+8`
 
 ---
 
@@ -13,10 +13,12 @@
 | Feature | How It Works for Your Community |
 | :--- | :--- |
 | **100% Free & Zero Admin Rights** | Add `@u10_shield_bot` as a normal read-only member. No keys, no admin rights, kick anytime in 1 second. |
-| **Default Quiet Mode (`/quiet`)** | **Zero unsolicited spam broadcasts.** Replies ONLY when a group member pastes a Solana CA (`<1s` DexScreener + RugCheck + U10 V6.0 bot-trap audit). Optional daily blacklist via `/daily_on`. |
-| **Zero-Pin Auto Attribution** | The moment you add the bot, `Group ID -> Your Telegram UID` binds automatically. Every CA scan card inside your group carries your referral attribution with **zero pinning needed**. |
+| **Zero-Collision Guard (`/guard`)** | **Already use Rick / Phanes / GMGN?** Toggle Danger-Only Guard: **100% silent on safe coins**, only fires `<1s` 🔴 alerts on Rugs & Bot-Traps! |
+| **Auto EN/ZH & 1-Tap Setup (`/groupset`)** | Auto-detects English vs Chinese chats; configure Guard/Full mode, language (`EN/ZH/BI`), cooldown (`6s/15s/30s`), and Solana USDT payout wallet (`/setwallet`) privately in DM. |
+| **Default Quiet Mode (`/quiet`)** | **Zero unsolicited spam broadcasts.** Zero admin rights required; kick anytime in 1 second. |
+| **Zero-Pin Auto Attribution** | The moment you add the bot, `Group ID -> Your Telegram UID` binds automatically. Tap the in-group **Claim 30d S1 + Setup** button so zero rewards are ever missed! |
 | **G4 Founding 30 Instant Gift** | First 30 admins installing in any real `>=30`-member Solana group auto-unlock **Free 30-Day S1 Radar** + lock **25% permanent recurring USDT rev-share** (Standard tier: 20%). |
-| **Admin-Refers-Admin Scout Bonus** | Share your `/partner` link with fellow Solana mods -> each active `>=30`-member group unlocks **+15 S1 Radar days + 5% USDT** on that group's first 90 days of subscriptions! |
+| **1-Tap Admin Scout Bonus** | Share your 1-tap `startgroup` Scout link via `/groupset` -> each active `>=30`-member group unlocks **+15 S1 Radar days + 5% USDT** for 90 days! |
 
 ---
 
