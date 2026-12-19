@@ -22,6 +22,11 @@
   ],
   "latest_stories": [
     {
+      "slug": "telegram-group-admin-20pct-usdt-partner",
+      "tg_url": "https://telegra.ph/%E6%8B%92%E7%BB%9D%E5%96%8A%E5%8D%95%E9%BB%91%E7%AE%B1Solana-%E6%89%93%E7%8B%97%E7%BE%A4%E4%B8%BB%E9%9B%B6%E6%88%90%E6%9C%AC%E5%8F%98%E7%8E%B0%E6%96%B9%E6%A1%88%E5%85%8D%E8%B4%B9%E8%A3%85%E9%98%B2%E9%AA%97-Bot-%E4%BF%9D%E7%95%99%E5%AD%98--%E6%B0%B8%E4%B9%85%E4%BA%AB-20-USDT-%E8%87%AA%E5%8A%A8%E5%88%86%E6%B6%A6-12-19",
+      "title": "【拒绝喊单黑箱】Solana 打狗群主零成本变现方案：免费装防骗 Bot 保留存 + 永久享 20% USDT 自动分润"
+    },
+    {
       "slug": "monetize-solana-meme-telegram-group-25pct-usdt",
       "tg_url": "https://telegra.ph/%E5%85%8D%E8%B4%B9%E5%B7%A5%E5%85%B7%E4%B8%8E%E5%90%88%E4%BD%9C%E4%B8%8D%E6%8E%A5%E5%9C%9F%E7%8B%97%E9%AA%97%E5%AD%90%E5%B9%BF%E5%91%8A%E4%B9%9F%E8%83%BD%E6%9C%88%E8%B5%9A-USDT%E7%AE%97%E6%B8%85-300-%E4%BA%BA-Solana-%E6%89%93%E7%8B%97%E7%BE%A4%E8%A3%85%E5%85%8D%E8%B4%B9%E9%98%B2%E9%AA%97-Bot-%E7%9A%84-25-%E6%B0%B8%E4%B9%85%E7%BB%AD%E8%B4%B9%E8%B4%A6-12-19",
       "title": "【免费工具与合作】不接土狗骗子广告也能月赚 USDT？算清 300 人 Solana 打狗群装免费防骗 Bot 的 25% 永久续费账"
@@ -45,11 +50,6 @@
       "slug": "u10-aegis-os-8-module-architecture",
       "tg_url": "https://telegra.ph/%E9%93%BE%E4%B8%8A%E5%AE%9E%E6%B5%8B%E6%8B%86%E8%A7%A310U-%E6%88%98%E7%A5%9E%E5%A4%A9%E7%A9%B9%E7%B3%BB%E7%BB%9F-V50-%E5%85%A8%E6%99%AF%E6%8B%86%E8%A7%A38-%E5%A4%A7%E6%A0%B8%E5%BF%83%E6%A8%A1%E5%9D%97%E5%A6%82%E4%BD%95%E8%B7%91%E9%80%9A%E6%84%9F%E7%9F%A5%E6%8D%95%E7%89%9B%E5%A4%8D%E5%88%A9%E5%8F%98%E7%8E%B0%E9%97%AD%E7%8E%AF-12-18",
       "title": "【链上实测拆解】10U 战神·天穹系统 V5.0 全景拆解：8 大核心模块如何跑通「感知→捕牛→复利→变现」闭环"
-    },
-    {
-      "slug": "pumpfun-ant-bot-wash-trading-defense",
-      "tg_url": "https://telegra.ph/%E6%8F%AD%E7%A7%98-Pumpfun%E8%9A%82%E8%9A%81%E5%88%B7%E5%8D%95%E7%9B%98%E9%AA%97%E5%B1%805-%E5%88%86%E9%92%9F-500-%E4%B8%AA%E5%B0%8F%E5%8F%B7%E5%A6%82%E4%BD%95%E9%AA%97%E8%BF%87%E6%99%AE%E9%80%9A%E7%9C%8B%E6%9D%BF-12-18",
-      "title": "揭秘 Pump.fun「蚂蚁刷单盘」骗局：5 分钟 500 个小号如何骗过普通看板"
     }
   ],
   "losses_total": 1,
@@ -73,6 +73,14 @@
   "toxic_blocks_24h": 110,
   "toxic_top": [
     {
+      "ave_url": "https://ave.ai/token/HP6bVVT8xfnKVNHzFtLoMn3ne6ncgtFzb6mDskcGpump-solana",
+      "evidence": "Bot 38.2%",
+      "kind": "机器人盘",
+      "mint": "HP6bVVT8xfnKVNHzFtLoMn3ne6ncgtFzb6mDskcGpump",
+      "pump_url": "https://pump.fun/coin/HP6bVVT8xfnKVNHzFtLoMn3ne6ncgtFzb6mDskcGpump",
+      "symbol": "ANTG"
+    },
+    {
       "ave_url": "https://ave.ai/token/CMr6L8oFooyMeyAXgAR29UothnVWwgL8ydMdEjoeAG4e-solana",
       "evidence": "Bot 43.7%",
       "kind": "机器人盘",
@@ -87,19 +95,11 @@
       "mint": "7zZ1j9ndKQwA2C5mJFJmvnUaDee1sm6mMepUsyxKpump",
       "pump_url": "https://pump.fun/coin/7zZ1j9ndKQwA2C5mJFJmvnUaDee1sm6mMepUsyxKpump",
       "symbol": "ORICA"
-    },
-    {
-      "ave_url": "https://ave.ai/token/AGaMrsHMrdAJ6ZdFLQirUtFidMzAL8qufVfaDqnTpump-solana",
-      "evidence": "Bot 40.2%",
-      "kind": "机器人盘",
-      "mint": "AGaMrsHMrdAJ6ZdFLQirUtFidMzAL8qufVfaDqnTpump",
-      "pump_url": "https://pump.fun/coin/AGaMrsHMrdAJ6ZdFLQirUtFidMzAL8qufVfaDqnTpump",
-      "symbol": "RATTLE"
     }
   ],
   "toxic_unique_24h": 72,
-  "updated_sgt": "2026-12-19 19:14",
-  "updated_ts": 1797678849.4,
+  "updated_sgt": "2026-12-19 20:14",
+  "updated_ts": 1797682449.6,
   "vault_locked_usd": 0.67,
   "version": "PublicLab-Publisher-v2.3",
   "vip_active_seats": 0,
