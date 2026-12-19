@@ -15,7 +15,7 @@
 | Metric | Live Value |
 | :--- | :--- |
 | **System Version & Trading Core** | **10U天穹 V6.0** (`T0` Flywheel · `T1` Core · `T2` Sniper · `T3` Grad) |
-| **24h Blocked Unique Toxic Tokens** | **79** tokens (120 total blocks, 8 ant-bot wash traps) |
+| **24h Blocked Unique Toxic Tokens** | **78** tokens (118 total blocks, 8 ant-bot wash traps) |
 | **Seat 000 Public Live Challenge** | Day 4 · **8 closed trades · 87.5% WR** · Realized `+3.45 U` |
 | **S3 Seat Tier (001–009) Waitlist** | Live proof **8/20 trades** ([Join Free Waitlist](https://t.me/u10_shield_bot?start=vipwait)) |
 | **Seat 000 Wallet (Solscan Proof)** | [`CTXtPnkUjizVSdaC3QnvKVL69La38AE3sGKTT8LkRZiM`](https://solscan.io/account/CTXtPnkUjizVSdaC3QnvKVL69La38AE3sGKTT8LkRZiM) |
