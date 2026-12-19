@@ -68,15 +68,26 @@
       "pump_url": "https://pump.fun/coin/Frb5uZvdFW4q5oSNsEi9qgWSP1SVYpcMps7BehYspump",
       "symbol": "GROOM",
       "token": "Frb5uZvdFW4q5oSNsEi9qgWSP1SVYpcMps7BehYspump"
+    },
+    {
+      "ave_url": "https://ave.ai/token/6Zt3KuuvgJzadGfudD3pksm42oRqrh7wZdTquCbcpump-solana",
+      "buy_tx": "https://solscan.io/tx/ZFJqJKGrjMy1rpLQzV9e7mx3Gsa1m9ZEtZGjP7LyrPnCSBar4fboQ5BrtHNbJU1CVj1aSVXq3biegVfEwoDvmqn",
+      "close_ts": 1797684278.0,
+      "lane": "V5 主卡",
+      "max_mult": 1.131,
+      "pnl_usd": 0.1382,
+      "pump_url": "https://pump.fun/coin/6Zt3KuuvgJzadGfudD3pksm42oRqrh7wZdTquCbcpump",
+      "symbol": "XPAD",
+      "token": "6Zt3KuuvgJzadGfudD3pksm42oRqrh7wZdTquCbcpump"
     }
   ],
   "stats": {
     "active_cap_usd": 600.0,
-    "active_equity_usd": 102.01,
+    "active_equity_usd": 102.15,
     "best_mult_total": 1.56,
     "can_execute": false,
     "challenge_day": 3,
-    "closed_trades_total": 6,
+    "closed_trades_total": 7,
     "flywheel_active": true,
     "flywheel_label": "1.5x进取棘轮 · 25% 新高锁利",
     "ge3x_bulls_total": 0,
@@ -126,13 +137,13 @@
     ],
     "losses_total": 1,
     "max_drawdown_pct": 0.05,
-    "open_trades_now": 2,
-    "raw_scale": 1.5302,
-    "realized_pnl_usd": 2.59,
+    "open_trades_now": 1,
+    "raw_scale": 1.5323,
+    "realized_pnl_usd": 2.72,
     "release_name": "10U战队V4.6·真回本大尾仓增效版",
     "reserve_wallet_masked": "Agir…pMmh",
     "sol_domain_milestone": {
-      "current_usd": 102.01,
+      "current_usd": 102.15,
       "reached": false,
       "status": "deferred_until_120u",
       "target_usd": 120.0
@@ -142,7 +153,7 @@
     "telegraph_hub_url": "https://telegra.ph/10U-%E6%88%98%E7%A5%9ESolana-%E9%87%8F%E5%8C%96%E5%85%AC%E5%BC%80%E5%AE%9E%E7%9B%98%E6%9C%88%E8%B4%B9%E8%AE%A2%E9%98%85%E4%B8%8E%E5%85%8D%E8%B4%B9%E6%AF%92%E6%B1%A0%E4%BD%93%E6%A3%80%E6%9C%BA%E5%99%A8%E4%BA%BA-12-18",
     "total_withdrawn_usd": 0.0,
     "toxic_ant_bot_24h": 8,
-    "toxic_blocks_24h": 110,
+    "toxic_blocks_24h": 108,
     "toxic_top": [
       {
         "ave_url": "https://ave.ai/token/HP6bVVT8xfnKVNHzFtLoMn3ne6ncgtFzb6mDskcGpump-solana",
@@ -169,10 +180,10 @@
         "symbol": "ORICA"
       }
     ],
-    "toxic_unique_24h": 72,
-    "updated_sgt": "2026-12-19 20:14",
-    "updated_ts": 1797682449.6,
-    "vault_locked_usd": 0.67,
+    "toxic_unique_24h": 71,
+    "updated_sgt": "2026-12-19 21:14",
+    "updated_ts": 1797686049.7,
+    "vault_locked_usd": 0.72,
     "version": "PublicLab-Publisher-v2.3",
     "vip_active_seats": 0,
     "vip_max_seats": 9,
@@ -180,8 +191,8 @@
     "vip_status": "reserved",
     "wallet_public": "CTXtPnkUjizVSdaC3QnvKVL69La38AE3sGKTT8LkRZiM",
     "wallet_solscan_url": "https://solscan.io/account/CTXtPnkUjizVSdaC3QnvKVL69La38AE3sGKTT8LkRZiM",
-    "win_rate_pct": 83.3,
-    "wins_total": 5
+    "win_rate_pct": 85.7,
+    "wins_total": 6
   },
   "toxic_24h": {
     "ant_bot_blocks_24h": 8,
@@ -213,9 +224,9 @@
         "symbol": "ORICA"
       }
     ],
-    "total_blocks_24h": 110,
-    "unique_tokens_24h": 72,
-    "updated_sgt": "2026-12-19 20:14",
+    "total_blocks_24h": 108,
+    "unique_tokens_24h": 71,
+    "updated_sgt": "2026-12-19 21:14",
     "version": "PublicLab-Publisher-v2.3"
   },
   "version": "PublicLab-Publisher-v2.3"
