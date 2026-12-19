@@ -3,14 +3,15 @@
 <channel>
   <atom:link href="https://pachecoluciano964-lab.github.io/u10-solana-shield/feed.xml" rel="self" type="application/rss+xml"/>
   <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub"/>
+  <atom:link href="https://pubsubhubbub.superfeedr.com/" rel="hub"/>
   <title>10U 战神 · Solana 透明实盘实验室 (@u10_lab)</title>
   <link>https://t.me/u10_lab</link>
   <description>Solana / Pump.fun / Ave.ai 真实毒池拦截黑榜与 100U 公开实盘账本（100% 非托管）</description>
   <item>
-    <title>🚨 10U Solana 链上避坑黑榜 (2026-12-19 08:05)</title>
+    <title>🚨 10U Solana 链上避坑黑榜 (2026-12-19 12:02)</title>
     <link>https://ave.ai/token/7zZ1j9ndKQwA2C5mJFJmvnUaDee1sm6mMepUsyxKpump-solana</link>
     <guid isPermaLink="false">toxic-2026-12-19</guid>
-    <description>24h 拦截 88 个高危毒池 (149 次)：ORICA (机器人盘 Bot 31.0%) | 1CLICK (机器人盘 Bot 32.9%) | DUSK (机器人盘 Bot 43.7%) · 详见 https://t.me/u10_lab</description>
+    <description>24h 拦截 73 个高危毒池 (120 次)：ORICA (机器人盘 Bot 32.3%) | RATTLE (机器人盘 Bot 40.2%) | 1CLICK (机器人盘 Bot 32.9%) · 详见 https://t.me/u10_lab</description>
   </item>
   <item>
     <title>📊 100U 公开实盘挑战 Day 3 (+2.59U)</title>

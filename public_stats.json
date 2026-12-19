@@ -70,15 +70,23 @@
   "telegraph_hub_url": "https://telegra.ph/10U-%E6%88%98%E7%A5%9ESolana-%E9%87%8F%E5%8C%96%E5%85%AC%E5%BC%80%E5%AE%9E%E7%9B%98%E6%9C%88%E8%B4%B9%E8%AE%A2%E9%98%85%E4%B8%8E%E5%85%8D%E8%B4%B9%E6%AF%92%E6%B1%A0%E4%BD%93%E6%A3%80%E6%9C%BA%E5%99%A8%E4%BA%BA-12-18",
   "total_withdrawn_usd": 0.0,
   "toxic_ant_bot_24h": 5,
-  "toxic_blocks_24h": 149,
+  "toxic_blocks_24h": 120,
   "toxic_top": [
     {
       "ave_url": "https://ave.ai/token/7zZ1j9ndKQwA2C5mJFJmvnUaDee1sm6mMepUsyxKpump-solana",
-      "evidence": "Bot 31.0%",
+      "evidence": "Bot 32.3%",
       "kind": "机器人盘",
       "mint": "7zZ1j9ndKQwA2C5mJFJmvnUaDee1sm6mMepUsyxKpump",
       "pump_url": "https://pump.fun/coin/7zZ1j9ndKQwA2C5mJFJmvnUaDee1sm6mMepUsyxKpump",
       "symbol": "ORICA"
+    },
+    {
+      "ave_url": "https://ave.ai/token/AGaMrsHMrdAJ6ZdFLQirUtFidMzAL8qufVfaDqnTpump-solana",
+      "evidence": "Bot 40.2%",
+      "kind": "机器人盘",
+      "mint": "AGaMrsHMrdAJ6ZdFLQirUtFidMzAL8qufVfaDqnTpump",
+      "pump_url": "https://pump.fun/coin/AGaMrsHMrdAJ6ZdFLQirUtFidMzAL8qufVfaDqnTpump",
+      "symbol": "RATTLE"
     },
     {
       "ave_url": "https://ave.ai/token/9hPvbbQCeiYQuubqjaGUhu8QJZ8Bt9kGomaBukRvpump-solana",
@@ -87,19 +95,11 @@
       "mint": "9hPvbbQCeiYQuubqjaGUhu8QJZ8Bt9kGomaBukRvpump",
       "pump_url": "https://pump.fun/coin/9hPvbbQCeiYQuubqjaGUhu8QJZ8Bt9kGomaBukRvpump",
       "symbol": "1CLICK"
-    },
-    {
-      "ave_url": "https://ave.ai/token/291rsNfF5tfbdw7MMMRZUyKZRLHu8sV4RVLjpUJApump-solana",
-      "evidence": "Bot 43.7%",
-      "kind": "机器人盘",
-      "mint": "291rsNfF5tfbdw7MMMRZUyKZRLHu8sV4RVLjpUJApump",
-      "pump_url": "https://pump.fun/coin/291rsNfF5tfbdw7MMMRZUyKZRLHu8sV4RVLjpUJApump",
-      "symbol": "DUSK"
     }
   ],
-  "toxic_unique_24h": 88,
-  "updated_sgt": "2026-12-19 08:05",
-  "updated_ts": 1797638709.7,
+  "toxic_unique_24h": 73,
+  "updated_sgt": "2026-12-19 12:02",
+  "updated_ts": 1797652929.3,
   "vault_locked_usd": 0.67,
   "version": "PublicLab-Publisher-v2.3",
   "vip_active_seats": 0,
