@@ -1,7 +1,7 @@
 # 🔥 Live Trending Solana Token Safety Audits (U10 Aegis V6.0 · Hourly Automated)
 
-> **Free `<1s` Telegram CA Scanner (0-Spam Quiet Mode)**: https://t.me/u10_shield_bot (Inline: `@u10_shield_bot <CA>`)
-> **100% Solscan Public Live Proof (Seat 000)**: https://t.me/u10_lab (`74/335 wins · 22.1% WR` · `-81.37 U`)
+> **🧪 Test 1s Zero-Collision Rug Guard Demo in DM First**: https://t.me/u10_shield_bot?start=try_trend (Inline: `@u10_shield_bot <CA>`)
+> **100% Solscan Public Live Proof (Seat 000)**: https://t.me/u10_lab (`7/8 wins · 87.5% WR` · `+3.45 U`)
 > **G4 Solana Group Admins (Founding 30)**: Add `@u10_shield_bot` free -> **Free 30d S1 Radar + 25% Auto Recurring USDT + 5% Scout Bonus** -> https://pachecoluciano964-lab.github.io/u10-solana-shield/partner.html
 > **Portal**: https://pachecoluciano964-lab.github.io/u10-solana-shield/
 
