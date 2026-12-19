@@ -5,7 +5,7 @@
 > **Programmatic Token Audit Directory (SEO)**: https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/index.html
 > **Free `<1s` Telegram CA Scanner (Inline + Groups)**: https://t.me/u10_shield_bot
 > **100% Non-Custodial Live Proof Channel**: https://t.me/u10_lab
-> **Last Synced**: `2026-12-19 18:14 UTC+8`
+> **Last Synced**: `2026-12-19 19:14 UTC+8`
 
 ---
 
@@ -13,7 +13,7 @@
 
 | Metric | Live Value |
 | :--- | :--- |
-| **24h Blocked Unique Toxic Tokens** | **70** tokens (109 total blocks, 8 ant-bot wash traps) |
+| **24h Blocked Unique Toxic Tokens** | **72** tokens (110 total blocks, 8 ant-bot wash traps) |
 | **Public 100U Live Challenge** | Day 3 · 6 closed trades · WR 83.3% · Realized `+2.59 U` |
 | **Public Wallet 000 (Solscan Proof)** | [`CTXtPnkUjizVSdaC3QnvKVL69La38AE3sGKTT8LkRZiM`](https://solscan.io/account/CTXtPnkUjizVSdaC3QnvKVL69La38AE3sGKTT8LkRZiM) |
 | **Open Machine-Readable Feeds** | [RSS 2.0](https://pachecoluciano964-lab.github.io/u10-solana-shield/feed.xml) · [Toxic 24h JSON](https://pachecoluciano964-lab.github.io/u10-solana-shield/api/v1/toxic_24h.json) · [Public Feed JSON](https://pachecoluciano964-lab.github.io/u10-solana-shield/api/v1/feed.json) |
@@ -50,6 +50,7 @@ Run a Solana, Pump.fun, or Meme Telegram community? Protect your group from rugs
 
 | Token | Risk Type | Evidence | Solana CA | Verify |
 | :--- | :--- | :--- | :--- | :--- |
+| **BAEK** | 机器人盘 | Bot 43.7% | `CMr6L8oFooyMeyAXgAR29UothnVWwgL8ydMdEjoeAG4e` | [Ave.ai](https://ave.ai/token/CMr6L8oFooyMeyAXgAR29UothnVWwgL8ydMdEjoeAG4e-solana) / [Pump.fun](https://pump.fun/coin/CMr6L8oFooyMeyAXgAR29UothnVWwgL8ydMdEjoeAG4e) |
 | **ORICA** | 机器人盘 | Bot 32.3% | `7zZ1j9ndKQwA2C5mJFJmvnUaDee1sm6mMepUsyxKpump` | [Ave.ai](https://ave.ai/token/7zZ1j9ndKQwA2C5mJFJmvnUaDee1sm6mMepUsyxKpump-solana) / [Pump.fun](https://pump.fun/coin/7zZ1j9ndKQwA2C5mJFJmvnUaDee1sm6mMepUsyxKpump) |
 | **RATTLE** | 机器人盘 | Bot 40.2% | `AGaMrsHMrdAJ6ZdFLQirUtFidMzAL8qufVfaDqnTpump` | [Ave.ai](https://ave.ai/token/AGaMrsHMrdAJ6ZdFLQirUtFidMzAL8qufVfaDqnTpump-solana) / [Pump.fun](https://pump.fun/coin/AGaMrsHMrdAJ6ZdFLQirUtFidMzAL8qufVfaDqnTpump) |
 | **1CLICK** | 机器人盘 | Bot 32.9% | `9hPvbbQCeiYQuubqjaGUhu8QJZ8Bt9kGomaBukRvpump` | [Ave.ai](https://ave.ai/token/9hPvbbQCeiYQuubqjaGUhu8QJZ8Bt9kGomaBukRvpump-solana) / [Pump.fun](https://pump.fun/coin/9hPvbbQCeiYQuubqjaGUhu8QJZ8Bt9kGomaBukRvpump) |
@@ -64,7 +65,6 @@ Run a Solana, Pump.fun, or Meme Telegram community? Protect your group from rugs
 | **AGI** | 毕业腰斩 | 高点跌83% | `94ToXYU8oEt5CpaZvVQzz76nhGxTxzV4D3yPjdwNpump` | [Ave.ai](https://ave.ai/token/94ToXYU8oEt5CpaZvVQzz76nhGxTxzV4D3yPjdwNpump-solana) / [Pump.fun](https://pump.fun/coin/94ToXYU8oEt5CpaZvVQzz76nhGxTxzV4D3yPjdwNpump) |
 | **Candle** | 毕业腰斩 | 高点跌82% | `7eWkaEgc73wnBCdZY8KGeYTgHJD8xJP4jU2hoJNUpump` | [Ave.ai](https://ave.ai/token/7eWkaEgc73wnBCdZY8KGeYTgHJD8xJP4jU2hoJNUpump-solana) / [Pump.fun](https://pump.fun/coin/7eWkaEgc73wnBCdZY8KGeYTgHJD8xJP4jU2hoJNUpump) |
 | **Declaude** | 毕业腰斩 | 高点跌76% | `9Zqa322LDSYgcN77P9rESBxujXH12LivGUGoyp7Rkvf5` | [Ave.ai](https://ave.ai/token/9Zqa322LDSYgcN77P9rESBxujXH12LivGUGoyp7Rkvf5-solana) / [Pump.fun](https://pump.fun/coin/9Zqa322LDSYgcN77P9rESBxujXH12LivGUGoyp7Rkvf5) |
-| **WIBWOB** | 毕业腰斩 | 高点跌76% | `zGakjxLn32EMmrFzfvYRqo317ziUxjyAf1kcvSRpump` | [Ave.ai](https://ave.ai/token/zGakjxLn32EMmrFzfvYRqo317ziUxjyAf1kcvSRpump-solana) / [Pump.fun](https://pump.fun/coin/zGakjxLn32EMmrFzfvYRqo317ziUxjyAf1kcvSRpump) |
 ---
 
 ## 🏆 Verified On-Chain Hero Case Studies (Solscan Proofs)
