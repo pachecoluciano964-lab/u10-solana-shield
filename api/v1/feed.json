@@ -195,8 +195,8 @@
       }
     ],
     "toxic_unique_24h": 83,
-    "updated_sgt": "2026-12-20 02:04",
-    "updated_ts": 1797703460.3,
+    "updated_sgt": "2026-12-20 02:14",
+    "updated_ts": 1797704049.5,
     "vault_locked_usd": 0.78,
     "version": "U10-V6.0",
     "vip_active_seats": 0,
@@ -240,7 +240,7 @@
     ],
     "total_blocks_24h": 122,
     "unique_tokens_24h": 83,
-    "updated_sgt": "2026-12-20 02:04",
+    "updated_sgt": "2026-12-20 02:14",
     "version": "U10-V6.0"
   },
   "version": "U10-V6.0"
