@@ -19,7 +19,7 @@
 
 ## Current 24h Blocked High-Risk Solana / Pump.fun Tokens
 
-- **$TSLA1000** (`E5RXTVEnMx7rezm1YgFo6ZoGacbMfGHRFXLu8PBspump`): 毕业腰斩 (高点跌88%·Bot59%·95%刷量) — Instant re-scan: https://t.me/u10_shield_bot?start=ca_E5RXTVEnMx7rezm1YgFo6ZoGacbMfGHRFXLu8PBspump
+- **$TSLA1000** (`E5RXTVEnMx7rezm1YgFo6ZoGacbMfGHRFXLu8PBspump`): 毕业腰斩 (高点跌88%·Bot59%·96%刷量) — Instant re-scan: https://t.me/u10_shield_bot?start=ca_E5RXTVEnMx7rezm1YgFo6ZoGacbMfGHRFXLu8PBspump
 - **$Wochi** (`36R11WgPSJFWmGi6XqvB6YcWShyAasNgDSYced8Epump`): 机器人盘 (Bot 58.4%) — Instant re-scan: https://t.me/u10_shield_bot?start=ca_36R11WgPSJFWmGi6XqvB6YcWShyAasNgDSYced8Epump
 - **$GENERATE** (`4Lz4TCwkm1FCSStnEC91YV58UfJjAVYQwWW8WS4PETCH`): 机器人盘 (Bot 47.8%) — Instant re-scan: https://t.me/u10_shield_bot?start=ca_4Lz4TCwkm1FCSStnEC91YV58UfJjAVYQwWW8WS4PETCH
 - **$CL** (`5p5hEvLtjWYgYMeQmQto9FqGoU7AH12LQh6CPhrwpump`): 机器人盘 (Bot 51.5%·99%刷量) — Instant re-scan: https://t.me/u10_shield_bot?start=ca_5p5hEvLtjWYgYMeQmQto9FqGoU7AH12LQh6CPhrwpump

@@ -8,7 +8,7 @@
 > **🧪 Test 1s Rug Guard Demo in DM First (Zero Risk)**: https://t.me/u10_shield_bot?start=try_gh
 > **Free `<1s` Telegram CA Scanner (S0 Open)**: https://t.me/u10_shield_bot?start=try_gh
 > **100% Non-Custodial Live Proof Channel (S0 Open)**: https://t.me/u10_lab
-> **Last Synced**: `2026-12-20 21:08 UTC+8`
+> **Last Synced**: `2026-12-20 21:10 UTC+8`
 
 ---
 
@@ -74,7 +74,7 @@ Run a Solana, Pump.fun, or Meme Telegram community? Protect your group from rugs
 
 | Token | Risk Type | Evidence | Solana CA | Verify |
 | :--- | :--- | :--- | :--- | :--- |
-| **TSLA1000** | 毕业腰斩 | 高点跌88%·Bot59%·95%刷量 | `E5RXTVEnMx7rezm1YgFo6ZoGacbMfGHRFXLu8PBspump` | [Ave.ai](https://ave.ai/token/E5RXTVEnMx7rezm1YgFo6ZoGacbMfGHRFXLu8PBspump-solana) / [Pump.fun](https://pump.fun/coin/E5RXTVEnMx7rezm1YgFo6ZoGacbMfGHRFXLu8PBspump) |
+| **TSLA1000** | 毕业腰斩 | 高点跌88%·Bot59%·96%刷量 | `E5RXTVEnMx7rezm1YgFo6ZoGacbMfGHRFXLu8PBspump` | [Ave.ai](https://ave.ai/token/E5RXTVEnMx7rezm1YgFo6ZoGacbMfGHRFXLu8PBspump-solana) / [Pump.fun](https://pump.fun/coin/E5RXTVEnMx7rezm1YgFo6ZoGacbMfGHRFXLu8PBspump) |
 | **Wochi** | 机器人盘 | Bot 58.4% | `36R11WgPSJFWmGi6XqvB6YcWShyAasNgDSYced8Epump` | [Ave.ai](https://ave.ai/token/36R11WgPSJFWmGi6XqvB6YcWShyAasNgDSYced8Epump-solana) / [Pump.fun](https://pump.fun/coin/36R11WgPSJFWmGi6XqvB6YcWShyAasNgDSYced8Epump) |
 | **GENERATE** | 机器人盘 | Bot 47.8% | `4Lz4TCwkm1FCSStnEC91YV58UfJjAVYQwWW8WS4PETCH` | [Ave.ai](https://ave.ai/token/4Lz4TCwkm1FCSStnEC91YV58UfJjAVYQwWW8WS4PETCH-solana) / [Pump.fun](https://pump.fun/coin/4Lz4TCwkm1FCSStnEC91YV58UfJjAVYQwWW8WS4PETCH) |
 | **CL** | 机器人盘 | Bot 51.5%·99%刷量 | `5p5hEvLtjWYgYMeQmQto9FqGoU7AH12LQh6CPhrwpump` | [Ave.ai](https://ave.ai/token/5p5hEvLtjWYgYMeQmQto9FqGoU7AH12LQh6CPhrwpump-solana) / [Pump.fun](https://pump.fun/coin/5p5hEvLtjWYgYMeQmQto9FqGoU7AH12LQh6CPhrwpump) |
