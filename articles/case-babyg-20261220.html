@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>实战复盘｜$BabyG 冲高 ×1.55 实盘落袋 +0.86U（+37.1%）全流程拆解 | 10U Solana 量化实验</title>
+<meta name="description" content="$BabyG 冲高 ×1.55 实盘落袋 +0.86U（+37.1%），第一刀动态真回本 — 100% Solscan 实盘链上验真，拆解动态真回本与双层阶梯尾仓逃顶逻辑。">
+<link rel="canonical" href="https://pachecoluciano964-lab.github.io/u10-solana-shield/articles/case-babyg-20261220.html">
+<style>
+body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;background:#0b1020;color:#e5e7eb;margin:0;padding:24px;line-height:1.7}
+.wrap{max-width:780px;margin:0 auto}
+.card{background:#121a30;border:1px solid #1f2b4d;border-radius:14px;padding:22px;margin:16px 0}
+h1{font-size:24px;color:#fff;margin:0 0 10px}
+h2{font-size:18px;color:#93c5fd;margin:0 0 10px}
+.meta{color:#9ca3af;font-size:13px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin:14px 0}
+.kpi{background:#0f172a;border:1px solid #26355c;border-radius:10px;padding:12px}
+.kpi .k{font-size:12px;color:#94a3b8}
+.kpi .v{font-size:20px;font-weight:700;color:#34d399;margin-top:4px}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th,td{padding:9px 8px;border-bottom:1px solid #1f2b4d;text-align:left}
+th{color:#93c5fd}
+.callout{background:#172554;border-left:4px solid #38bdf8;padding:14px;border-radius:8px;margin:14px 0}
+.callout.warn{background:#3b1522;border-left-color:#f43f5e}
+.btns a{display:inline-block;margin:6px 8px 0 0;padding:10px 14px;border-radius:8px;text-decoration:none;font-weight:600;font-size:14px;background:#2563eb;color:#fff}
+.btns a.sec{background:#1e293b;border:1px solid #334155}
+code{background:#0f172a;padding:2px 6px;border-radius:5px;font-size:12px;word-break:break-all}
+.nav{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:14px;padding:12px 16px;background:#121a30;border:1px solid #1f2b4d;border-radius:12px;font-size:13px}
+.nav a{color:#93c5fd;text-decoration:none;margin-left:12px}
+.foot{font-size:12px;color:#94a3b8;margin-top:18px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="nav">
+    <div><b>⚡ 10U天穹 V6.0 · S0 公开实盘实验室</b></div>
+    <div><a href="../index.html">🏠 官网与定价</a><a href="../toxic.html">🚨 24h毒池黑榜</a><a href="https://t.me/u10_shield_bot?start=try_case" target="_blank" rel="noopener">🛡 免费查毒Bot</a></div>
+  </div>
+  <div class="card">
+    <div class="meta">10U Solana 公开实盘神单复盘 · 2026-12-20 08:32 (UTC+8) · 100% Solscan 可验真</div>
+    <h1>实战复盘｜$BabyG 冲高 ×1.55 实盘落袋 +0.86U（+37.1%）全流程拆解</h1>
+    <p>On-Chain Case Study: $BabyG 1.55x Peak, +37.1% Realized via Dynamic Breakeven</p>
+    <div class="grid">
+      <div class="kpi"><div class="k">实盘净利 / ROI</div><div class="v">+0.86U (+37.1%)</div></div>
+      <div class="kpi"><div class="k">本金 / 买入冲击</div><div class="v">2.31U / 1.55%</div></div>
+      <div class="kpi"><div class="k">持仓峰值 / 耗时</div><div class="v">×1.55 / 22m</div></div>
+      <div class="kpi"><div class="k">第一刀回款</div><div class="v">2.52U (已回本)</div></div>
+    </div>
+    
+    <p><b>Solana 合约（CA）：</b><code>5CrTxQtrrvHZskXYj3ngBHaj27tCcGW4iPXp2pbKpump</code></p>
+  </div>
+
+  <div class="card">
+    <h2>一、实盘分批出场流水（毫秒级真实链上成交）</h2>
+    <table>
+      <thead><tr><th>时间</th><th>策略动作</th><th>成交倍数</th><th>回款</th><th>本笔净利</th></tr></thead>
+      <tbody><tr><td>08:14:20</td><td>第一刀·动态真回本首卖</td><td>×1.54</td><td>2.52 U</td><td><b>+0.89 U</b></td></tr><tr><td>08:32:20</td><td>第二刀·稳健尾仓 -30% 锁利</td><td>×1.04</td><td>0.35 U</td><td><b>+0.01 U</b></td></tr><tr><td>08:32:37</td><td>第三刀·尾仓回撤清仓落袋</td><td>×1.04</td><td>0.34 U</td><td><b>-0.04 U</b></td></tr></tbody>
+    </table>
+  </div>
+
+  <div class="card">
+    <h2>二、为什么能提前落袋？拆解 10U天穹 V6.0 两大硬核卖法</h2>
+    <ul>
+      <li><b>第一刀「+50% 动态真回本首卖（下限解绑至 35%）」</b>：不靠死板固定比例，而是按 Jupiter 实时反向卖出报价反算，确保含滑点与手续费一刀就收回 100% 本金（本单首卖直接回款 2.52U，同时多留近一倍零成本大尾仓）。</li>
+      <li><b>第二段「24h 双层阶梯尾仓追踪」</b>：收回本金后的纯利润尾仓自动分档管理——稳健半仓回撤 -30% 锁利；若峰值未破 2 倍，登月半仓自动收紧至 -32% 清仓落袋，绝不把利润坐过山车还给庄家！</li>
+      <li><b>客观风控边界（拒绝神化）</b>：没有任何算法能“预测”庄家何时抽池，但「先拿回 100% 本金 + 尾仓严格纪律回撤」能确保在绝大多数脉冲后砸盘行情中把真金白银装进口袋。</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>三、链上验真与免费工具（群主装群永久享 20% USDT 返佣）</h2>
+    <div class="btns">
+      <a href="https://solscan.io/tx/4EfxYXqU7JM1WW1eu4W149q2gUq9fiDGNmJ3VR5h1rN3KPGSdxWgYrhm7HxiLoqk7iwVaPzke8WzPfqA4YKoMArd" target="_blank" rel="noopener">🔍 Solscan 买单验真</a>
+      <a href="https://solscan.io/tx/2nqaCygqbaQyMcBBjDozqsM4yEsnrJvVjxphV3qDEGgCTMMyikbNCW3obcQFGi746h7S772yoTtQJFwZSb1Z1x6m" target="_blank" rel="noopener">💰 Solscan 清仓验真</a>
+      <a class="sec" href="https://ave.ai/token/5CrTxQtrrvHZskXYj3ngBHaj27tCcGW4iPXp2pbKpump-solana" target="_blank" rel="noopener">📊 Ave.ai K线核对</a>
+      <a class="sec" href="https://pump.fun/coin/5CrTxQtrrvHZskXYj3ngBHaj27tCcGW4iPXp2pbKpump" target="_blank" rel="noopener">🎯 Pump.fun 页面</a>
+      <a class="sec" href="https://t.me/u10_shield_bot?start=try_case" target="_blank" rel="noopener">🛡 免费查毒 Bot (@u10_shield_bot)</a>
+      <a class="sec" href="https://t.me/u10_lab" target="_blank" rel="noopener">📡 免费公开实盘 (@u10_lab)</a>
+    </div>
+    <p class="foot">免责声明：本文仅为 10U 量化实盘公开透明账本复盘（当前公开 000 钱包 100% 非托管可查），历史单笔表现不代表未来收益，链上微盘波动剧烈，切勿盲目跟单。</p>
+  </div>
+</div>
+</body>
+</html>
