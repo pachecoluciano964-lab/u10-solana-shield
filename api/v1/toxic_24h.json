@@ -5,7 +5,7 @@
   "top": [
     {
       "ave_url": "https://ave.ai/token/BBp1AvSAw6a828LGXPNSh8ogzQR1yr8dLZTHMbBzpump-solana",
-      "evidence": "Bot 67.6%·97%刷量",
+      "evidence": "Bot 67.6%·94%刷量",
       "kind": "机器人盘",
       "mint": "BBp1AvSAw6a828LGXPNSh8ogzQR1yr8dLZTHMbBzpump",
       "pump_url": "https://pump.fun/coin/BBp1AvSAw6a828LGXPNSh8ogzQR1yr8dLZTHMbBzpump",
@@ -28,8 +28,8 @@
       "symbol": "Wochi"
     }
   ],
-  "total_blocks_24h": 104,
-  "unique_tokens_24h": 82,
-  "updated_sgt": "2026-12-21 03:23",
+  "total_blocks_24h": 85,
+  "unique_tokens_24h": 63,
+  "updated_sgt": "2026-12-21 03:47",
   "version": "U10-V6.0"
 }
