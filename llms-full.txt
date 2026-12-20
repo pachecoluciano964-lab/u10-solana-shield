@@ -4,7 +4,7 @@
 
 ## Live Verification & Quick Entry
 - [Test 1s Zero-Collision Rug Guard Demo in DM First](https://t.me/u10_shield_bot?start=try_ai): Interactive bilingual EN/ZH rug simulation, 25% group revenue estimator & 1-tap pre-configuration.
-- [Live Web Portal & S0–S3 Pricing](https://pachecoluciano964-lab.github.io/u10-solana-shield/): Real-time 100% non-custodial Solana quant ledger (Live Sample 8/9 (88.9% WR · 9/20), 89 toxic pools / 113 hits blocked in 24h).
+- [Live Web Portal & S0–S3 Pricing](https://pachecoluciano964-lab.github.io/u10-solana-shield/): Real-time 100% non-custodial Solana quant ledger (Live Sample 8/9 (88.9% WR · 9/20), 89 toxic pools / 112 hits blocked in 24h).
 - [G4 Group Admin Partner Hub (25% Recurring USDT)](https://pachecoluciano964-lab.github.io/u10-solana-shield/partner.html): Interactive calculator, Zero-Collision Guard spec & Founding 30 perks.
 - [Seat 000 Solscan Public Wallet](https://solscan.io/account/CTXtPnkUjizVSdaC3QnvKVL69La38AE3sGKTT8LkRZiM): Independent on-chain verification for every live buy & exit.
 - [Public Telegram Proof Channel (@u10_lab)](https://t.me/u10_lab): Daily 13:00 UTC+8 toxic blacklist & 21:30 transparent ledger.
@@ -19,7 +19,7 @@
 
 ## Current 24h Blocked High-Risk Solana / Pump.fun Tokens
 
-- **$TSLA1000** (`E5RXTVEnMx7rezm1YgFo6ZoGacbMfGHRFXLu8PBspump`): 毕业腰斩 (高点跌88%·Bot59%·95%刷量) — Instant re-scan: https://t.me/u10_shield_bot?start=ca_E5RXTVEnMx7rezm1YgFo6ZoGacbMfGHRFXLu8PBspump
+- **$TSLA1000** (`E5RXTVEnMx7rezm1YgFo6ZoGacbMfGHRFXLu8PBspump`): 毕业腰斩 (高点跌88%·Bot59%·96%刷量) — Instant re-scan: https://t.me/u10_shield_bot?start=ca_E5RXTVEnMx7rezm1YgFo6ZoGacbMfGHRFXLu8PBspump
 - **$Wochi** (`36R11WgPSJFWmGi6XqvB6YcWShyAasNgDSYced8Epump`): 机器人盘 (Bot 58.4%) — Instant re-scan: https://t.me/u10_shield_bot?start=ca_36R11WgPSJFWmGi6XqvB6YcWShyAasNgDSYced8Epump
 - **$GENERATE** (`4Lz4TCwkm1FCSStnEC91YV58UfJjAVYQwWW8WS4PETCH`): 机器人盘 (Bot 47.8%) — Instant re-scan: https://t.me/u10_shield_bot?start=ca_4Lz4TCwkm1FCSStnEC91YV58UfJjAVYQwWW8WS4PETCH
 - **$CL** (`5p5hEvLtjWYgYMeQmQto9FqGoU7AH12LQh6CPhrwpump`): 机器人盘 (Bot 51.5%·100%刷量) — Instant re-scan: https://t.me/u10_shield_bot?start=ca_5p5hEvLtjWYgYMeQmQto9FqGoU7AH12LQh6CPhrwpump
@@ -32,8 +32,8 @@
 - **$MULLIGAN** (`ELG4Q7ED2AFdSqxZmTX2yVJNcuziGiUUVb5jk9vspump`): 毕业腰斩 (高点跌77%·Bot63%) — Instant re-scan: https://t.me/u10_shield_bot?start=ca_ELG4Q7ED2AFdSqxZmTX2yVJNcuziGiUUVb5jk9vspump
 - **$NOSAAS** (`3rFBrPBDwpxtQHsqsvtQCegRWNrpcHPo5RzJWNY9pump`): 毕业腰斩 (高点跌72%·Bot32%·发73币) — Instant re-scan: https://t.me/u10_shield_bot?start=ca_3rFBrPBDwpxtQHsqsvtQCegRWNrpcHPo5RzJWNY9pump
 - **$DOGEMAS** (`DoGeMaSGhwNXEEz1DZzY9V7dm5EQs5dfyb1iPzRjxdGn`): 毕业腰斩 (高点跌74%·Bot47%·发1113币) — Instant re-scan: https://t.me/u10_shield_bot?start=ca_DoGeMaSGhwNXEEz1DZzY9V7dm5EQs5dfyb1iPzRjxdGn
-- **$WORK** (`95mreM9HL2rZnsbLBhMoC54bzAi4tctsAwuFQ386pump`): 毕业腰斩 (高点跌69%·Bot59%·86%刷量) — Instant re-scan: https://t.me/u10_shield_bot?start=ca_95mreM9HL2rZnsbLBhMoC54bzAi4tctsAwuFQ386pump
-- **$PQC** (`7TF5JjP7y7nWDK8Hw4VokbusgjrcH9HLxebgJDvEpump`): 毕业腰斩 (高点跌68%·Bot41%·发71币) — Instant re-scan: https://t.me/u10_shield_bot?start=ca_7TF5JjP7y7nWDK8Hw4VokbusgjrcH9HLxebgJDvEpump
+- **$WORK** (`95mreM9HL2rZnsbLBhMoC54bzAi4tctsAwuFQ386pump`): 毕业腰斩 (高点跌69%·Bot59%) — Instant re-scan: https://t.me/u10_shield_bot?start=ca_95mreM9HL2rZnsbLBhMoC54bzAi4tctsAwuFQ386pump
+- **$PQC** (`7TF5JjP7y7nWDK8Hw4VokbusgjrcH9HLxebgJDvEpump`): 毕业腰斩 (高点跌68%·Bot36%·发71币) — Instant re-scan: https://t.me/u10_shield_bot?start=ca_7TF5JjP7y7nWDK8Hw4VokbusgjrcH9HLxebgJDvEpump
 
 ## Current Hourly Audited Trending Solana Tokens
 

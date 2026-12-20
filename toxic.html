@@ -1,18 +1,19 @@
 <!DOCTYPE html>
-<html lang="zh-CN">
+<html lang="en">
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width,initial-scale=1" />
-<title>Solana / Pump.fun 24h 毒池避坑黑榜 (2026-12-20 20:44)｜10U天穹 V6.0</title>
-<meta name="description" content="Solana 与 Pump.fun 实时机器人盘、蚂蚁刷单与毕业腰斩毒池拦截黑榜，附 Ave.ai 与 Pump.fun 合约核验。" />
+<title>Solana / Pump.fun 24h Toxic Rug Blacklist (2026-12-20 20:57)｜U10 Aegis V6.0</title>
+<meta name="description" content="Live Solana & Pump.fun 24h bot-trap, wash-volume, and graduation rug blacklist with Ave.ai & Pump.fun verification. Free 48h S1 Radar trial via @u10_shield_bot." />
 <style>
   :root{--bg:#070b14;--card:#111a2e;--border:rgba(148,163,184,0.16);--text:#e2e8f0;--muted:#94a3b8;--emerald:#10b981;--cyan:#38bdf8;--amber:#f59e0b;--rose:#f43f5e}
   *{box-sizing:border-box}
-  body{font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei","Segoe UI",sans-serif;background:radial-gradient(1100px 520px at 50% -10%,rgba(244,63,94,0.10),transparent 60%),radial-gradient(900px 460px at 85% 20%,rgba(56,189,248,0.08),transparent 60%),var(--bg);color:var(--text);margin:0;padding:24px 16px 68px;line-height:1.65}
+  body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"PingFang SC","Microsoft YaHei",sans-serif;background:radial-gradient(1100px 520px at 50% -10%,rgba(244,63,94,0.10),transparent 60%),radial-gradient(900px 460px at 85% 20%,rgba(56,189,248,0.08),transparent 60%),var(--bg);color:var(--text);margin:0;padding:24px 16px 68px;line-height:1.65}
   a{color:var(--cyan);text-decoration:none} a:hover{text-decoration:underline}
   .wrap{max-width:1080px;margin:0 auto}
-  .nav{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;padding:14px 20px;background:rgba(17,26,46,0.88);border:1px solid var(--border);border-radius:16px;margin-bottom:24px}
-  .brand{font-weight:800;font-size:17px;color:#f8fafc} .links{display:flex;gap:16px;flex-wrap:wrap;font-size:13px} .links a{color:var(--muted)} .links a:hover{color:#f8fafc;text-decoration:none}
+  .nav{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;padding:14px 20px;background:rgba(17,26,46,0.88);border:1px solid var(--border);border-radius:16px;margin-bottom:20px}
+  .brand{font-weight:800;font-size:16px;color:#f8fafc} .links{display:flex;align-items:center;gap:14px;flex-wrap:wrap;font-size:13px} .links a{color:var(--muted)} .links a:hover{color:#f8fafc;text-decoration:none}
+  .lang-btn{padding:5px 12px;border-radius:999px;font-size:12px;font-weight:800;cursor:pointer;background:rgba(56,189,248,0.14);border:1px solid rgba(56,189,248,0.45);color:#e0f2fe}
   .hero{padding:26px 24px;border-radius:18px;background:linear-gradient(180deg,rgba(17,26,46,0.95),rgba(13,20,36,0.96));border:1px solid var(--border);margin-bottom:20px}
   .hero h1{margin:0 0 8px;font-size:clamp(22px,3.2vw,30px);color:#f8fafc}
   .hero p{margin:0 0 18px;color:var(--muted);font-size:14px}
@@ -29,8 +30,9 @@
   .r-bot{background:rgba(244,63,94,0.16);color:#fda4af;border:1px solid rgba(244,63,94,0.35)}
   .r-crash{background:rgba(245,158,11,0.16);color:#fcd34d;border:1px solid rgba(245,158,11,0.35)}
   .r-rug{background:rgba(167,139,250,0.16);color:#ddd6fe;border:1px solid rgba(167,139,250,0.35)}
-  .cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:20px}
-  .btn{display:inline-flex;align-items:center;gap:6px;padding:11px 18px;border-radius:11px;font-weight:700;font-size:13px}
+  .cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+  .btn{display:inline-flex;align-items:center;gap:6px;padding:10px 16px;border-radius:11px;font-weight:700;font-size:13px}
+  .btn-gold{background:linear-gradient(135deg,#f59e0b,#fbbf24);color:#1f1300}
   .btn-p{background:linear-gradient(135deg,#0ea5e9,#10b981);color:#04131c}
   .btn-g{background:rgba(255,255,255,0.05);color:#e2e8f0;border:1px solid var(--border)}
   footer{text-align:center;margin-top:28px;font-size:12px;color:var(--muted)}
@@ -39,37 +41,36 @@
 <body>
 <div class="wrap">
   <nav class="nav">
-    <div class="brand">🚨 10U天穹 V6.0 · Solana 毒池避坑黑榜</div>
+    <div class="brand" data-t="brand">🚨 10U天穹 V6.0 · Solana 毒池避坑黑榜</div>
     <div class="links">
-      <a href="./index.html">🏠 透明实盘与定价</a>
-      <a href="./tokens/index.html">🔍 毒币审计库</a>
-      <a href="./partner.html">🤝 G4 群主合伙25%</a>
+      <a href="./index.html" data-t="n_home">🏠 透明实盘与定价</a>
+      <a href="./tokens/index.html" data-t="n_tok">🔍 毒币审计库</a>
+      <a href="./partner.html" data-t="n_part">🤝 G4 群主合伙25%</a>
       <a href="https://t.me/u10_lab" target="_blank" rel="noopener">📡 @u10_lab</a>
-      <a href="https://t.me/u10_shield_bot?start=try_toxic" target="_blank" rel="noopener">🧪 1秒私聊试玩查毒</a>
-      <a href="https://t.me/u10_shield_bot?start=vip" target="_blank" rel="noopener">💎 订阅S1($9.9)/S2($39.9)</a>
-      <a href="https://t.me/u10_shield_bot?start=ask" target="_blank" rel="noopener">💬 在线咨询</a>
+      <a href="https://t.me/u10_shield_bot?start=trial48" target="_blank" rel="noopener" data-t="n_trial">🎁 48h免费体验</a>
+      <button id="lang-toggle" class="lang-btn" type="button" onclick="toggleLang()">🌐 EN / 中文</button>
     </div>
   </nav>
   <section class="hero">
-    <h1>Solana / Pump.fun 24h 实时毒池拦截黑榜</h1>
-    <p>更新时间：2026-12-20 20:44（北京时间）｜所有拦截记录直接来自 10U天穹 V6.0 实盘风控引擎只读日志，100% 链上可验真。</p>
+    <h1 data-t="h1">Solana / Pump.fun 24h 实时毒池拦截黑榜</h1>
+    <p data-t="sub">更新时间：2026-12-20 20:57（UTC+8）｜所有拦截记录直接来自 U10 Aegis V6.0 实盘风控引擎只读日志，100% 链上可验真。</p>
     <div class="kpis">
-      <div class="kpi"><div class="k">近 24h 拦截独立代币</div><div class="v rs">89 币</div></div>
-      <div class="kpi"><div class="k">累计风控拒单次数</div><div class="v am">113 次</div></div>
-      <div class="kpi"><div class="k">识破 5m 蚂蚁刷单</div><div class="v am">2 次</div></div>
-      <div class="kpi"><div class="k">免费群秒查工具</div><div class="v em">@u10_shield_bot</div></div>
+      <div class="kpi"><div class="k" data-t="k1">近 24h 拦截独立代币</div><div class="v rs">89</div></div>
+      <div class="kpi"><div class="k" data-t="k2">累计风控拒单次数</div><div class="v am">112</div></div>
+      <div class="kpi"><div class="k" data-t="k3">识破 5m 蚂蚁刷单</div><div class="v am">2</div></div>
+      <div class="kpi"><div class="k" data-t="k4">免费群秒查工具</div><div class="v em">@u10_shield_bot</div></div>
     </div>
     <div class="cta">
-      <a class="btn btn-p" href="https://t.me/u10_shield_bot?start=try_toxic" target="_blank" rel="noopener">🧪 1 秒私聊先试玩防撞车查毒（送 30 天 S1 + 25%U）</a>
-      <a class="btn btn-g" href="https://t.me/u10_shield_bot?startgroup=true" target="_blank" rel="noopener">➕ 直接拉进我的打狗群</a>
-      <a class="btn btn-g" href="https://t.me/u10_lab" target="_blank" rel="noopener">📡 加入 @u10_lab（每日 13:00 推榜）</a>
-      <a class="btn btn-g" href="https://t.me/u10_shield_bot?start=vip" target="_blank" rel="noopener">💎 升级 S1 雷达版 10 秒实时排雷</a>
+      <a class="btn btn-gold" href="https://t.me/u10_shield_bot?start=trial48" target="_blank" rel="noopener" data-t="b_trial">🎁 免费领 48h S1 雷达体验（1次·0门槛）</a>
+      <a class="btn btn-p" href="https://t.me/u10_shield_bot?start=try_toxic" target="_blank" rel="noopener" data-t="b_try">🧪 1 秒私聊查毒 / 群防撞车体验</a>
+      <a class="btn btn-g" href="https://t.me/u10_shield_bot?startgroup=true" target="_blank" rel="noopener" data-t="b_grp">➕ 免费拉进群（0刷屏）</a>
+      <a class="btn btn-g" href="https://t.me/u10_shield_bot?start=vipwait" target="_blank" rel="noopener" data-t="b_s3">👑 S3 创世席 $69 倒计时</a>
     </div>
   </section>
   <div class="tbl-wrap">
     <table>
-      <thead><tr><th>币名</th><th>风险类型</th><th>拦截证据</th><th>Solana 合约 (CA)</th><th>链上直查</th></tr></thead>
-      <tbody><tr><td><strong>TSLA1000</strong></td><td><span class="pill r-crash">毕业腰斩</span></td><td>高点跌88%·Bot59%·95%刷量</td><td><code>E5RXTVEnMx7rezm1YgFo6ZoGacbMfGHRFXLu8PBspump</code></td><td><a class="lnk" href="https://ave.ai/token/E5RXTVEnMx7rezm1YgFo6ZoGacbMfGHRFXLu8PBspump-solana" target="_blank" rel="noopener">Ave.ai</a> · <a class="lnk" href="https://pump.fun/coin/E5RXTVEnMx7rezm1YgFo6ZoGacbMfGHRFXLu8PBspump" target="_blank" rel="noopener">Pump.fun</a></td></tr>
+      <thead><tr><th data-t="th0">币名</th><th data-t="th1">风险类型</th><th data-t="th2">拦截证据</th><th data-t="th3">Solana 合约 (CA)</th><th data-t="th4">链上直查</th></tr></thead>
+      <tbody><tr><td><strong>TSLA1000</strong></td><td><span class="pill r-crash">毕业腰斩</span></td><td>高点跌88%·Bot59%·96%刷量</td><td><code>E5RXTVEnMx7rezm1YgFo6ZoGacbMfGHRFXLu8PBspump</code></td><td><a class="lnk" href="https://ave.ai/token/E5RXTVEnMx7rezm1YgFo6ZoGacbMfGHRFXLu8PBspump-solana" target="_blank" rel="noopener">Ave.ai</a> · <a class="lnk" href="https://pump.fun/coin/E5RXTVEnMx7rezm1YgFo6ZoGacbMfGHRFXLu8PBspump" target="_blank" rel="noopener">Pump.fun</a></td></tr>
 <tr><td><strong>Wochi</strong></td><td><span class="pill r-bot">机器人盘</span></td><td>Bot 58.4%</td><td><code>36R11WgPSJFWmGi6XqvB6YcWShyAasNgDSYced8Epump</code></td><td><a class="lnk" href="https://ave.ai/token/36R11WgPSJFWmGi6XqvB6YcWShyAasNgDSYced8Epump-solana" target="_blank" rel="noopener">Ave.ai</a> · <a class="lnk" href="https://pump.fun/coin/36R11WgPSJFWmGi6XqvB6YcWShyAasNgDSYced8Epump" target="_blank" rel="noopener">Pump.fun</a></td></tr>
 <tr><td><strong>GENERATE</strong></td><td><span class="pill r-bot">机器人盘</span></td><td>Bot 47.8%</td><td><code>4Lz4TCwkm1FCSStnEC91YV58UfJjAVYQwWW8WS4PETCH</code></td><td><a class="lnk" href="https://ave.ai/token/4Lz4TCwkm1FCSStnEC91YV58UfJjAVYQwWW8WS4PETCH-solana" target="_blank" rel="noopener">Ave.ai</a> · <a class="lnk" href="https://pump.fun/coin/4Lz4TCwkm1FCSStnEC91YV58UfJjAVYQwWW8WS4PETCH" target="_blank" rel="noopener">Pump.fun</a></td></tr>
 <tr><td><strong>CL</strong></td><td><span class="pill r-bot">机器人盘</span></td><td>Bot 51.5%·100%刷量</td><td><code>5p5hEvLtjWYgYMeQmQto9FqGoU7AH12LQh6CPhrwpump</code></td><td><a class="lnk" href="https://ave.ai/token/5p5hEvLtjWYgYMeQmQto9FqGoU7AH12LQh6CPhrwpump-solana" target="_blank" rel="noopener">Ave.ai</a> · <a class="lnk" href="https://pump.fun/coin/5p5hEvLtjWYgYMeQmQto9FqGoU7AH12LQh6CPhrwpump" target="_blank" rel="noopener">Pump.fun</a></td></tr>
@@ -82,10 +83,10 @@
 <tr><td><strong>MULLIGAN</strong></td><td><span class="pill r-crash">毕业腰斩</span></td><td>高点跌77%·Bot63%</td><td><code>ELG4Q7ED2AFdSqxZmTX2yVJNcuziGiUUVb5jk9vspump</code></td><td><a class="lnk" href="https://ave.ai/token/ELG4Q7ED2AFdSqxZmTX2yVJNcuziGiUUVb5jk9vspump-solana" target="_blank" rel="noopener">Ave.ai</a> · <a class="lnk" href="https://pump.fun/coin/ELG4Q7ED2AFdSqxZmTX2yVJNcuziGiUUVb5jk9vspump" target="_blank" rel="noopener">Pump.fun</a></td></tr>
 <tr><td><strong>NOSAAS</strong></td><td><span class="pill r-crash">毕业腰斩</span></td><td>高点跌72%·Bot32%·发73币</td><td><code>3rFBrPBDwpxtQHsqsvtQCegRWNrpcHPo5RzJWNY9pump</code></td><td><a class="lnk" href="https://ave.ai/token/3rFBrPBDwpxtQHsqsvtQCegRWNrpcHPo5RzJWNY9pump-solana" target="_blank" rel="noopener">Ave.ai</a> · <a class="lnk" href="https://pump.fun/coin/3rFBrPBDwpxtQHsqsvtQCegRWNrpcHPo5RzJWNY9pump" target="_blank" rel="noopener">Pump.fun</a></td></tr>
 <tr><td><strong>DOGEMAS</strong></td><td><span class="pill r-crash">毕业腰斩</span></td><td>高点跌74%·Bot47%·发1113币</td><td><code>DoGeMaSGhwNXEEz1DZzY9V7dm5EQs5dfyb1iPzRjxdGn</code></td><td><a class="lnk" href="https://ave.ai/token/DoGeMaSGhwNXEEz1DZzY9V7dm5EQs5dfyb1iPzRjxdGn-solana" target="_blank" rel="noopener">Ave.ai</a> · <a class="lnk" href="https://pump.fun/coin/DoGeMaSGhwNXEEz1DZzY9V7dm5EQs5dfyb1iPzRjxdGn" target="_blank" rel="noopener">Pump.fun</a></td></tr>
-<tr><td><strong>WORK</strong></td><td><span class="pill r-crash">毕业腰斩</span></td><td>高点跌69%·Bot59%·86%刷量</td><td><code>95mreM9HL2rZnsbLBhMoC54bzAi4tctsAwuFQ386pump</code></td><td><a class="lnk" href="https://ave.ai/token/95mreM9HL2rZnsbLBhMoC54bzAi4tctsAwuFQ386pump-solana" target="_blank" rel="noopener">Ave.ai</a> · <a class="lnk" href="https://pump.fun/coin/95mreM9HL2rZnsbLBhMoC54bzAi4tctsAwuFQ386pump" target="_blank" rel="noopener">Pump.fun</a></td></tr>
-<tr><td><strong>PQC</strong></td><td><span class="pill r-crash">毕业腰斩</span></td><td>高点跌68%·Bot41%·发71币</td><td><code>7TF5JjP7y7nWDK8Hw4VokbusgjrcH9HLxebgJDvEpump</code></td><td><a class="lnk" href="https://ave.ai/token/7TF5JjP7y7nWDK8Hw4VokbusgjrcH9HLxebgJDvEpump-solana" target="_blank" rel="noopener">Ave.ai</a> · <a class="lnk" href="https://pump.fun/coin/7TF5JjP7y7nWDK8Hw4VokbusgjrcH9HLxebgJDvEpump" target="_blank" rel="noopener">Pump.fun</a></td></tr>
+<tr><td><strong>WORK</strong></td><td><span class="pill r-crash">毕业腰斩</span></td><td>高点跌69%·Bot59%</td><td><code>95mreM9HL2rZnsbLBhMoC54bzAi4tctsAwuFQ386pump</code></td><td><a class="lnk" href="https://ave.ai/token/95mreM9HL2rZnsbLBhMoC54bzAi4tctsAwuFQ386pump-solana" target="_blank" rel="noopener">Ave.ai</a> · <a class="lnk" href="https://pump.fun/coin/95mreM9HL2rZnsbLBhMoC54bzAi4tctsAwuFQ386pump" target="_blank" rel="noopener">Pump.fun</a></td></tr>
+<tr><td><strong>PQC</strong></td><td><span class="pill r-crash">毕业腰斩</span></td><td>高点跌68%·Bot36%·发71币</td><td><code>7TF5JjP7y7nWDK8Hw4VokbusgjrcH9HLxebgJDvEpump</code></td><td><a class="lnk" href="https://ave.ai/token/7TF5JjP7y7nWDK8Hw4VokbusgjrcH9HLxebgJDvEpump-solana" target="_blank" rel="noopener">Ave.ai</a> · <a class="lnk" href="https://pump.fun/coin/7TF5JjP7y7nWDK8Hw4VokbusgjrcH9HLxebgJDvEpump" target="_blank" rel="noopener">Pump.fun</a></td></tr>
 <tr><td><strong>MUSK1000</strong></td><td><span class="pill r-crash">毕业腰斩</span></td><td>高点跌62%·Bot74%·96%刷量·发6308币</td><td><code>36isQmV6am9nYNDcTJuB9P4L7cnfH6ZQwzRRSp7Xpump</code></td><td><a class="lnk" href="https://ave.ai/token/36isQmV6am9nYNDcTJuB9P4L7cnfH6ZQwzRRSp7Xpump-solana" target="_blank" rel="noopener">Ave.ai</a> · <a class="lnk" href="https://pump.fun/coin/36isQmV6am9nYNDcTJuB9P4L7cnfH6ZQwzRRSp7Xpump" target="_blank" rel="noopener">Pump.fun</a></td></tr>
-<tr><td><strong>ROGENTS</strong></td><td><span class="pill r-crash">毕业腰斩</span></td><td>高点跌58%·Bot52%</td><td><code>28xJwZCXzZQ8fproXggPimqeuEZj6w3LUN1Sv1vDpump</code></td><td><a class="lnk" href="https://ave.ai/token/28xJwZCXzZQ8fproXggPimqeuEZj6w3LUN1Sv1vDpump-solana" target="_blank" rel="noopener">Ave.ai</a> · <a class="lnk" href="https://pump.fun/coin/28xJwZCXzZQ8fproXggPimqeuEZj6w3LUN1Sv1vDpump" target="_blank" rel="noopener">Pump.fun</a></td></tr>
+<tr><td><strong>ROGENTS</strong></td><td><span class="pill r-crash">毕业腰斩</span></td><td>高点跌58%·Bot47%</td><td><code>28xJwZCXzZQ8fproXggPimqeuEZj6w3LUN1Sv1vDpump</code></td><td><a class="lnk" href="https://ave.ai/token/28xJwZCXzZQ8fproXggPimqeuEZj6w3LUN1Sv1vDpump-solana" target="_blank" rel="noopener">Ave.ai</a> · <a class="lnk" href="https://pump.fun/coin/28xJwZCXzZQ8fproXggPimqeuEZj6w3LUN1Sv1vDpump" target="_blank" rel="noopener">Pump.fun</a></td></tr>
 <tr><td><strong>NIKUMARU</strong></td><td><span class="pill r-crash">毕业腰斩</span></td><td>高点跌57%·Bot67%</td><td><code>3DhMm1CVK2tfd5MGAi8nB8Ssec6hswXcfEVyzvf1pump</code></td><td><a class="lnk" href="https://ave.ai/token/3DhMm1CVK2tfd5MGAi8nB8Ssec6hswXcfEVyzvf1pump-solana" target="_blank" rel="noopener">Ave.ai</a> · <a class="lnk" href="https://pump.fun/coin/3DhMm1CVK2tfd5MGAi8nB8Ssec6hswXcfEVyzvf1pump" target="_blank" rel="noopener">Pump.fun</a></td></tr>
 <tr><td><strong>bro</strong></td><td><span class="pill r-crash">毕业腰斩</span></td><td>高点跌56%·Bot50%</td><td><code>7pSkfTUMJyVmmmEJsSfbUWgRf58Y8pVqjvUvWpSCpump</code></td><td><a class="lnk" href="https://ave.ai/token/7pSkfTUMJyVmmmEJsSfbUWgRf58Y8pVqjvUvWpSCpump-solana" target="_blank" rel="noopener">Ave.ai</a> · <a class="lnk" href="https://pump.fun/coin/7pSkfTUMJyVmmmEJsSfbUWgRf58Y8pVqjvUvWpSCpump" target="_blank" rel="noopener">Pump.fun</a></td></tr>
 <tr><td><strong>SQUATTERCOIN</strong></td><td><span class="pill r-crash">毕业腰斩</span></td><td>高点跌89%</td><td><code>DdzsVR7iL824Mwh2V4pe6GtDrDVH5BQistwrftUNpump</code></td><td><a class="lnk" href="https://ave.ai/token/DdzsVR7iL824Mwh2V4pe6GtDrDVH5BQistwrftUNpump-solana" target="_blank" rel="noopener">Ave.ai</a> · <a class="lnk" href="https://pump.fun/coin/DdzsVR7iL824Mwh2V4pe6GtDrDVH5BQistwrftUNpump" target="_blank" rel="noopener">Pump.fun</a></td></tr>
@@ -93,10 +94,19 @@
 <tr><td><strong>goldcoin</strong></td><td><span class="pill r-crash">毕业腰斩</span></td><td>高点跌87%</td><td><code>8MWLRQLobnBeY95fW6yaBsgoiAZad57aDWCcQUHTpump</code></td><td><a class="lnk" href="https://ave.ai/token/8MWLRQLobnBeY95fW6yaBsgoiAZad57aDWCcQUHTpump-solana" target="_blank" rel="noopener">Ave.ai</a> · <a class="lnk" href="https://pump.fun/coin/8MWLRQLobnBeY95fW6yaBsgoiAZad57aDWCcQUHTpump" target="_blank" rel="noopener">Pump.fun</a></td></tr>
 <tr><td><strong>ape</strong></td><td><span class="pill r-crash">毕业腰斩</span></td><td>高点跌85%</td><td><code>BhvM2xbb79QeFc1A9Yn1yWFVywJmveaXwFwiem1tpump</code></td><td><a class="lnk" href="https://ave.ai/token/BhvM2xbb79QeFc1A9Yn1yWFVywJmveaXwFwiem1tpump-solana" target="_blank" rel="noopener">Ave.ai</a> · <a class="lnk" href="https://pump.fun/coin/BhvM2xbb79QeFc1A9Yn1yWFVywJmveaXwFwiem1tpump" target="_blank" rel="noopener">Pump.fun</a></td></tr>
 <tr><td><strong>FIX6900</strong></td><td><span class="pill r-crash">毕业腰斩</span></td><td>高点跌87%</td><td><code>7tBweW1VonPJLwRQtjU6RnwpRDXPAp8K98ihiqhkpump</code></td><td><a class="lnk" href="https://ave.ai/token/7tBweW1VonPJLwRQtjU6RnwpRDXPAp8K98ihiqhkpump-solana" target="_blank" rel="noopener">Ave.ai</a> · <a class="lnk" href="https://pump.fun/coin/7tBweW1VonPJLwRQtjU6RnwpRDXPAp8K98ihiqhkpump" target="_blank" rel="noopener">Pump.fun</a></td></tr>
-<tr><td><strong>Billion</strong></td><td><span class="pill r-rug">安检高危</span></td><td>Rug高危·Bot42%·97%刷量</td><td><code>3XvuQZNXk6g34sobZqDQkWgjpNi2q6ZQEaqsXfMKpump</code></td><td><a class="lnk" href="https://ave.ai/token/3XvuQZNXk6g34sobZqDQkWgjpNi2q6ZQEaqsXfMKpump-solana" target="_blank" rel="noopener">Ave.ai</a> · <a class="lnk" href="https://pump.fun/coin/3XvuQZNXk6g34sobZqDQkWgjpNi2q6ZQEaqsXfMKpump" target="_blank" rel="noopener">Pump.fun</a></td></tr></tbody>
+<tr><td><strong>Billion</strong></td><td><span class="pill r-rug">安检高危</span></td><td>Rug高危·Bot42%·96%刷量</td><td><code>3XvuQZNXk6g34sobZqDQkWgjpNi2q6ZQEaqsXfMKpump</code></td><td><a class="lnk" href="https://ave.ai/token/3XvuQZNXk6g34sobZqDQkWgjpNi2q6ZQEaqsXfMKpump-solana" target="_blank" rel="noopener">Ave.ai</a> · <a class="lnk" href="https://pump.fun/coin/3XvuQZNXk6g34sobZqDQkWgjpNi2q6ZQEaqsXfMKpump" target="_blank" rel="noopener">Pump.fun</a></td></tr></tbody>
     </table>
   </div>
-  <footer>10U天穹 V6.0 (U10 Aegis V6.0) · 客观链上风控数据，不构成任何投资建议 · <a href="./feed.xml">RSS 2.0</a> · <a href="./api/v1/toxic_24h.json">JSON API</a></footer>
+  <footer>U10 Aegis V6.0 (10U天穹 V6.0) · Objective On-Chain Telemetry · Not Financial Advice · <a href="./feed.xml">RSS 2.0</a> · <a href="./api/v1/toxic_24h.json">JSON API</a></footer>
 </div>
+<script>
+var EN={brand:"🚨 U10 Aegis V6.0 · 24h Solana Rug Blacklist",n_home:"🏠 Live Ledger & Pricing",n_tok:"🔍 Token Audits",n_part:"🤝 G4 Group Partner 25%",n_trial:"🎁 Free 48h S1 Trial",h1:"Solana / Pump.fun Live 24h Toxic Pool Blacklist",sub:"Updated: 2026-12-20 20:57 UTC+8 | Directly streamed from U10 Aegis V6.0 read-only pre-trade risk engine (100% verifiable on-chain).",k1:"24h Unique Toxic Tokens",k2:"Total Risk Rejections",k3:"5m Bot-Wash Traps Caught",k4:"Free <1s CA Scanner",b_trial:"🎁 Claim Free 48h S1 Trial ($0)",b_try:"🧪 1s Free CA Audit & Guard Demo",b_grp:"➕ Add Free 0-Spam Group Bot",b_s3:"👑 S3 $69 Genesis Countdown",th0:"Token",th1:"Risk Category",th2:"On-Chain Evidence",th3:"Solana Contract (CA)",th4:"Verify On-Chain"};
+var ZH={};document.querySelectorAll("[data-t]").forEach(function(e){ZH[e.getAttribute("data-t")]=e.textContent;});
+var lang="en";
+try{var sp=new URLSearchParams(location.search).get("lang");var sv=localStorage.getItem("u10_lang");lang=(sp==="en"||sp==="zh")?sp:((sv==="en"||sv==="zh")?sv:((navigator.language||"en").toLowerCase().startsWith("zh")?"zh":"en"));}catch(_){}
+function applyL(){var d=lang==="en"?EN:ZH;document.documentElement.lang=lang==="en"?"en":"zh-CN";document.querySelectorAll("[data-t]").forEach(function(e){var k=e.getAttribute("data-t");if(d[k])e.textContent=d[k];});var b=document.getElementById("lang-toggle");if(b)b.textContent=lang==="en"?"🌐 中文":"🌐 EN";}
+function toggleLang(){lang=lang==="en"?"zh":"en";try{localStorage.setItem("u10_lang",lang);}catch(_){}applyL();}
+applyL();
+</script>
 </body>
 </html>

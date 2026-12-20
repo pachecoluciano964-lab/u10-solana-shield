@@ -28,11 +28,23 @@
   .btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
   .btn{display:inline-block;padding:10px 15px;border-radius:10px;text-decoration:none;font-weight:700;font-size:14px}
   .btn-gold{background:var(--gold);color:#111} .btn-line{border:1px solid var(--line);color:var(--txt)}
+  .sticky-cta{position:sticky;top:0;z-index:20;display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;padding:10px 14px;background:rgba(11,15,23,0.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+  .sticky-cta .s-grp{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+  .s-btn{display:inline-block;padding:6px 11px;border-radius:8px;text-decoration:none;font-weight:800;font-size:12px}
+  .s-gold{background:var(--gold);color:#111} .s-grn{background:rgba(53,208,127,.18);color:var(--grn);border:1px solid rgba(53,208,127,.4)} .s-l{background:rgba(255,255,255,.06);color:var(--txt);border:1px solid var(--line);cursor:pointer}
   .chip{display:inline-block;margin:4px 6px 4px 0;padding:6px 10px;border-radius:8px;border:1px solid var(--line);color:var(--txt);text-decoration:none;font-size:13px}
   ul{margin:6px 0 0 18px;padding:0} li{margin:6px 0}
 </style>
 </head>
 <body>
+<div class="sticky-cta">
+  <div class="s-grp">
+    <a class="s-btn s-gold" href="https://t.me/u10_shield_bot?start=ca_EmDa8Z6BSGAQfBpJxcJ4EeMjioXsaTE6xm6KnQFCpump" data-t="sb_scan">⚡ 1s Free Live Scan</a>
+    <a class="s-btn s-grn" href="https://t.me/u10_shield_bot?start=trial48" data-t="sb_trial">🎁 Free 48h S1 Trial ($0)</a>
+    <a class="s-btn s-l" href="https://t.me/u10_shield_bot?start=vipwait" data-t="sb_s3">👑 S3 $69 Genesis (9/20)</a>
+  </div>
+  <button id="lang-toggle" class="s-btn s-l" type="button" onclick="toggleLang()">🌐 中文</button>
+</div>
 <div class="wrap">
   <div class="card">
     <div class="muted"><a href="../index.html" style="color:var(--gold);text-decoration:none">🛡 10U Solana Shield</a> / <a href="./index.html" style="color:var(--mut);text-decoration:none">Live Token Audits</a> · Updated 2026-12-20 20:43 UTC+8</div>
@@ -67,10 +79,11 @@
   </div>
 
   <div class="card">
-    <h2>📊 U10 Aegis V6.0 (10U天穹 V6.0) · Live Proof (@u10_lab)</h2>
-    <p>Seat 000 Public 100U Solscan Ledger: <b>9 closed trades · 88.9% Win Rate · +4.31 U realized</b>. Every buy &amp; sell verifiable on Solscan. G4 Founding 30 Solana group admins get <b>Free 30-Day S1 Radar + 25% Auto USDT</b> (Zero-Spam Default Quiet Mode).</p>
+    <h2 data-t="proof_h">📊 U10 Aegis V6.0 (10U天穹 V6.0) · Live Proof (@u10_lab)</h2>
+    <p data-t="proof_p">Seat 000 Public 100U Solscan Ledger: <b>9 closed trades · 88.9% Win Rate · +4.31 U realized</b>. Every buy &amp; sell verifiable on Solscan. Claim a <b>Free 48-Hour S1 Radar Trial (1x)</b> or pay directly in native <b>SOL (5s) / USDT / USDC</b>. G4 Founding 30 group admins get Free 30d S1 + 25% Auto USDT.</p>
     <div class="btns">
-      <a class="btn btn-gold" href="https://t.me/u10_shield_bot?start=vip">💎 Subscribe S1 Radar ($9.9/mo) · S2 Moonbag ($39.9/mo)</a>
+      <a class="btn btn-gold" href="https://t.me/u10_shield_bot?start=trial48" data-t="btn_trial">🎁 Free 48h S1 Radar Trial (1x · $0)</a>
+      <a class="btn btn-line" href="https://t.me/u10_shield_bot?start=vip" data-t="btn_vip">⚡ Subscribe in Native SOL / USDT ($9.9+)</a>
       <a class="btn btn-line" href="https://t.me/u10_lab">📡 Join @u10_lab (S0 Open)</a>
       <a class="btn btn-line" href="https://t.me/u10_shield_bot?start=vipwait">👑 S3 Seat 001–003 Waitlist (9/20)</a>
       <a class="btn btn-line" href="https://t.me/u10_shield_bot?start=partner">🤝 G4 Group Partner (+30d S1 &amp; 25%U)</a>
@@ -78,10 +91,19 @@
   </div>
 
   <div class="card">
-    <h2>🔥 More Live Trending Solana Audits</h2>
+    <h2 data-t="more_h">🔥 More Live Trending Solana Audits</h2>
     <div><a class="chip" href="./trend-three-fembdo.html">🟢 $THREE ($571.5K)</a><a class="chip" href="./trend-bant-8wg3pa.html">🔴 $BANT ($335.0K)</a><a class="chip" href="./trend-fuckdario-4ejtse.html">🟢 $FUCKDARIO ($197.7K)</a><a class="chip" href="./trend-2instar-94tqet.html">🔴 $2INSTAR ($164.0K)</a><a class="chip" href="./trend-dogemas-dogema.html">🔴 $DOGEMAS ($161.2K)</a><a class="chip" href="./trend-tsla1000-e5rxtv.html">🔴 $TSLA1000 ($117.4K)</a><a class="chip" href="./trend-zoge-61zexs.html">🟢 $ZOGE ($97.3K)</a></div>
   </div>
-  <div class="muted">Objective on-chain risk telemetry from DexScreener, RugCheck &amp; 10U Shield. Not financial advice. DYOR.</div>
+  <div class="muted">Objective on-chain risk telemetry from DexScreener, RugCheck &amp; U10 Aegis V6.0. Not financial advice. DYOR.</div>
 </div>
+<script>
+const T_ZH={sb_scan:"⚡ 1秒免费实时复检",sb_trial:"🎁 免费领 48h S1 体验",sb_s3:"👑 S3 创世 $69 (9/20)",proof_h:"📊 10U天穹 V6.0 · 000 主席位 Solscan 实盘验真 (@u10_lab)",btn_trial:"🎁 免费领 48h S1 雷达体验（每人1次）",btn_vip:"⚡ 支持原生 SOL 5秒直付 / USDT ($9.9起)",more_h:"🔥 更多 Solana 热门币实时防骗体检"};
+const T_EN={};document.querySelectorAll("[data-t]").forEach(function(e){T_EN[e.getAttribute("data-t")]=e.textContent;});
+var tLang="en";
+try{var sp=new URLSearchParams(location.search).get("lang");var sv=localStorage.getItem("u10_lang");tLang=(sp==="en"||sp==="zh")?sp:((sv==="en"||sv==="zh")?sv:((navigator.language||"en").toLowerCase().startsWith("zh")?"zh":"en"));}catch(_){}
+function applyTL(){var d=tLang==="zh"?T_ZH:T_EN;document.documentElement.lang=tLang==="zh"?"zh-CN":"en";document.querySelectorAll("[data-t]").forEach(function(e){var k=e.getAttribute("data-t");if(d[k])e.textContent=d[k];});var b=document.getElementById("lang-toggle");if(b)b.textContent=tLang==="zh"?"🌐 EN":"🌐 中文";}
+function toggleLang(){tLang=tLang==="zh"?"en":"zh";try{localStorage.setItem("u10_lang",tLang);}catch(_){}applyTL();}
+applyTL();
+</script>
 </body>
 </html>
