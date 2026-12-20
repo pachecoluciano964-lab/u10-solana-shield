@@ -8,7 +8,7 @@
 > **🧪 Test 1s Rug Guard Demo in DM First (Zero Risk)**: https://t.me/u10_shield_bot?start=try_gh
 > **Free `<1s` Telegram CA Scanner (S0 Open)**: https://t.me/u10_shield_bot?start=try_gh
 > **100% Non-Custodial Live Proof Channel (S0 Open)**: https://t.me/u10_lab
-> **Last Synced**: `2026-12-21 00:54 UTC+8`
+> **Last Synced**: `2026-12-21 00:53 UTC+8`
 
 ---
 
@@ -89,13 +89,6 @@ Run a Solana, Pump.fun, or Meme Telegram community? Protect your group from rugs
 | **MULLIGAN** | 毕业腰斩 | 高点跌77%·Bot35% | `ELG4Q7ED2AFdSqxZmTX2yVJNcuziGiUUVb5jk9vspump` | [Ave.ai](https://ave.ai/token/ELG4Q7ED2AFdSqxZmTX2yVJNcuziGiUUVb5jk9vspump-solana) / [Pump.fun](https://pump.fun/coin/ELG4Q7ED2AFdSqxZmTX2yVJNcuziGiUUVb5jk9vspump) |
 | **SQUATTERCOIN** | 毕业腰斩 | 高点跌89% | `DdzsVR7iL824Mwh2V4pe6GtDrDVH5BQistwrftUNpump` | [Ave.ai](https://ave.ai/token/DdzsVR7iL824Mwh2V4pe6GtDrDVH5BQistwrftUNpump-solana) / [Pump.fun](https://pump.fun/coin/DdzsVR7iL824Mwh2V4pe6GtDrDVH5BQistwrftUNpump) |
 | **$BLACK** | 毕业腰斩 | 高点跌55%·Bot44%·95%刷量 | `DsGsJUis3Zrr88VN6ddQcfxjoYDTDA7RUTCSLDjipump` | [Ave.ai](https://ave.ai/token/DsGsJUis3Zrr88VN6ddQcfxjoYDTDA7RUTCSLDjipump-solana) / [Pump.fun](https://pump.fun/coin/DsGsJUis3Zrr88VN6ddQcfxjoYDTDA7RUTCSLDjipump) |
----
-
-## 🏆 Verified On-Chain Hero Case Studies (Solscan Proofs)
-
-- 🏆 **$BabyG (+37.1%)** — [实战复盘｜$BabyG 针尖回本 +37.1% 果断落袋，清仓后阴跌 -43% 破发（死拿反亏 -12%）！](https://pachecoluciano964-lab.github.io/u10-solana-shield/articles/case-babyg-20261220.html)
-- 🏆 **$DOCHI (+38.2%)** — [实战复盘｜$DOCHI 实盘净赚 +38.2% 精准清仓，10 分钟后暴跌 -96% 池子归零！](https://pachecoluciano964-lab.github.io/u10-solana-shield/articles/case-dochi-20261218.html)
-
 
 ---
 
