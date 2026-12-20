@@ -110,6 +110,34 @@
     "can_execute": false,
     "challenge_day": 4,
     "closed_trades_total": 9,
+    "expansion_engines": {
+      "probe_stake_usd": 1.0,
+      "probe_status": "ok",
+      "t4_non_pump": {
+        "buys": 0,
+        "days_collected": 2,
+        "mode": "1U_live_probe+8gate",
+        "pnl_usd": 0.0,
+        "unique_spl_mints": 33
+      },
+      "t5_second_wave": {
+        "buys": 0,
+        "mode": "1U_live_probe_2h_6h",
+        "pnl_usd": 0.0
+      },
+      "t6_crosschain": {
+        "by_chain": {
+          "base": 4,
+          "bsc": 5
+        },
+        "days_collected": 1,
+        "goplus_coverage_pct": 55.6,
+        "mode": "read_only_8gate",
+        "unique_tokens": 9
+      },
+      "v46_frozen_sha": "39aeebc4939138b5",
+      "v46_zero_touch_law": true
+    },
     "flywheel_active": true,
     "flywheel_label": "B档冲刺3.5/8.5U · 25% 新高锁利",
     "ge3x_bulls_total": 0,
@@ -231,8 +259,8 @@
       }
     ],
     "toxic_unique_24h": 84,
-    "updated_sgt": "2026-12-20 23:38",
-    "updated_ts": 1797781089.8,
+    "updated_sgt": "2026-12-20 23:44",
+    "updated_ts": 1797781449.8,
     "vault_locked_usd": 1.01,
     "version": "U10-V6.0",
     "vip_active_seats": 0,
@@ -335,7 +363,7 @@
     ],
     "total_blocks_24h": 103,
     "unique_tokens_24h": 84,
-    "updated_sgt": "2026-12-20 23:38",
+    "updated_sgt": "2026-12-20 23:44",
     "version": "U10-V6.0"
   },
   "version": "U10-V6.0"

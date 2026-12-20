@@ -28,11 +28,11 @@
 - **$ANY** (`DQtvnhEi24v1iw1pXYuqhaZKspADT6aTVzV71GtFpump`): 机器人盘 (Bot 58.7%) — Instant re-scan: https://t.me/u10_shield_bot?start=ca_DQtvnhEi24v1iw1pXYuqhaZKspADT6aTVzV71GtFpump
 - **$DECLAUDE** (`BfKeWTEyDnwz2bhiQjZq2zSFHhghak7AcnrUDFUepump`): 毕业腰斩 (高点跌80%·Bot53%·发495币) — Instant re-scan: https://t.me/u10_shield_bot?start=ca_BfKeWTEyDnwz2bhiQjZq2zSFHhghak7AcnrUDFUepump
 - **$NOSAAS** (`3rFBrPBDwpxtQHsqsvtQCegRWNrpcHPo5RzJWNY9pump`): 毕业腰斩 (高点跌72%·Bot30%·发73币) — Instant re-scan: https://t.me/u10_shield_bot?start=ca_3rFBrPBDwpxtQHsqsvtQCegRWNrpcHPo5RzJWNY9pump
-- **$DOGEMAS** (`DoGeMaSGhwNXEEz1DZzY9V7dm5EQs5dfyb1iPzRjxdGn`): 毕业腰斩 (高点跌74%·Bot46%·发1113币) — Instant re-scan: https://t.me/u10_shield_bot?start=ca_DoGeMaSGhwNXEEz1DZzY9V7dm5EQs5dfyb1iPzRjxdGn
+- **$DOGEMAS** (`DoGeMaSGhwNXEEz1DZzY9V7dm5EQs5dfyb1iPzRjxdGn`): 毕业腰斩 (高点跌74%·Bot44%·发1113币) — Instant re-scan: https://t.me/u10_shield_bot?start=ca_DoGeMaSGhwNXEEz1DZzY9V7dm5EQs5dfyb1iPzRjxdGn
 - **$3301** (`GbXQrgXqt7HApdJGAm18RGWWjjDzYmXQ7vxkRMpF33o1`): 毕业腰斩 (高点跌69%·Bot59%) — Instant re-scan: https://t.me/u10_shield_bot?start=ca_GbXQrgXqt7HApdJGAm18RGWWjjDzYmXQ7vxkRMpF33o1
 - **$WORK** (`95mreM9HL2rZnsbLBhMoC54bzAi4tctsAwuFQ386pump`): 毕业腰斩 (高点跌69%·Bot50%) — Instant re-scan: https://t.me/u10_shield_bot?start=ca_95mreM9HL2rZnsbLBhMoC54bzAi4tctsAwuFQ386pump
 - **$PQC** (`7TF5JjP7y7nWDK8Hw4VokbusgjrcH9HLxebgJDvEpump`): 毕业腰斩 (高点跌68%·Bot33%·发71币) — Instant re-scan: https://t.me/u10_shield_bot?start=ca_7TF5JjP7y7nWDK8Hw4VokbusgjrcH9HLxebgJDvEpump
-- **$MUSK1000** (`36isQmV6am9nYNDcTJuB9P4L7cnfH6ZQwzRRSp7Xpump`): 毕业腰斩 (高点跌62%·Bot74%·98%刷量·发6311币) — Instant re-scan: https://t.me/u10_shield_bot?start=ca_36isQmV6am9nYNDcTJuB9P4L7cnfH6ZQwzRRSp7Xpump
+- **$MUSK1000** (`36isQmV6am9nYNDcTJuB9P4L7cnfH6ZQwzRRSp7Xpump`): 毕业腰斩 (高点跌62%·Bot74%·97%刷量·发6311币) — Instant re-scan: https://t.me/u10_shield_bot?start=ca_36isQmV6am9nYNDcTJuB9P4L7cnfH6ZQwzRRSp7Xpump
 - **$MULLIGAN** (`ELG4Q7ED2AFdSqxZmTX2yVJNcuziGiUUVb5jk9vspump`): 毕业腰斩 (高点跌77%·Bot35%) — Instant re-scan: https://t.me/u10_shield_bot?start=ca_ELG4Q7ED2AFdSqxZmTX2yVJNcuziGiUUVb5jk9vspump
 
 ## Current Hourly Audited Trending Solana Tokens

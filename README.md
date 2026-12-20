@@ -8,7 +8,7 @@
 > **🧪 Test 1s Rug Guard Demo in DM First (Zero Risk)**: https://t.me/u10_shield_bot?start=try_gh
 > **Free `<1s` Telegram CA Scanner (S0 Open)**: https://t.me/u10_shield_bot?start=try_gh
 > **100% Non-Custodial Live Proof Channel (S0 Open)**: https://t.me/u10_lab
-> **Last Synced**: `2026-12-20 23:38 UTC+8`
+> **Last Synced**: `2026-12-20 23:44 UTC+8`
 
 ---
 
@@ -83,11 +83,11 @@ Run a Solana, Pump.fun, or Meme Telegram community? Protect your group from rugs
 | **ANY** | 机器人盘 | Bot 58.7% | `DQtvnhEi24v1iw1pXYuqhaZKspADT6aTVzV71GtFpump` | [Ave.ai](https://ave.ai/token/DQtvnhEi24v1iw1pXYuqhaZKspADT6aTVzV71GtFpump-solana) / [Pump.fun](https://pump.fun/coin/DQtvnhEi24v1iw1pXYuqhaZKspADT6aTVzV71GtFpump) |
 | **DECLAUDE** | 毕业腰斩 | 高点跌80%·Bot53%·发495币 | `BfKeWTEyDnwz2bhiQjZq2zSFHhghak7AcnrUDFUepump` | [Ave.ai](https://ave.ai/token/BfKeWTEyDnwz2bhiQjZq2zSFHhghak7AcnrUDFUepump-solana) / [Pump.fun](https://pump.fun/coin/BfKeWTEyDnwz2bhiQjZq2zSFHhghak7AcnrUDFUepump) |
 | **NOSAAS** | 毕业腰斩 | 高点跌72%·Bot30%·发73币 | `3rFBrPBDwpxtQHsqsvtQCegRWNrpcHPo5RzJWNY9pump` | [Ave.ai](https://ave.ai/token/3rFBrPBDwpxtQHsqsvtQCegRWNrpcHPo5RzJWNY9pump-solana) / [Pump.fun](https://pump.fun/coin/3rFBrPBDwpxtQHsqsvtQCegRWNrpcHPo5RzJWNY9pump) |
-| **DOGEMAS** | 毕业腰斩 | 高点跌74%·Bot46%·发1113币 | `DoGeMaSGhwNXEEz1DZzY9V7dm5EQs5dfyb1iPzRjxdGn` | [Ave.ai](https://ave.ai/token/DoGeMaSGhwNXEEz1DZzY9V7dm5EQs5dfyb1iPzRjxdGn-solana) / [Pump.fun](https://pump.fun/coin/DoGeMaSGhwNXEEz1DZzY9V7dm5EQs5dfyb1iPzRjxdGn) |
+| **DOGEMAS** | 毕业腰斩 | 高点跌74%·Bot44%·发1113币 | `DoGeMaSGhwNXEEz1DZzY9V7dm5EQs5dfyb1iPzRjxdGn` | [Ave.ai](https://ave.ai/token/DoGeMaSGhwNXEEz1DZzY9V7dm5EQs5dfyb1iPzRjxdGn-solana) / [Pump.fun](https://pump.fun/coin/DoGeMaSGhwNXEEz1DZzY9V7dm5EQs5dfyb1iPzRjxdGn) |
 | **3301** | 毕业腰斩 | 高点跌69%·Bot59% | `GbXQrgXqt7HApdJGAm18RGWWjjDzYmXQ7vxkRMpF33o1` | [Ave.ai](https://ave.ai/token/GbXQrgXqt7HApdJGAm18RGWWjjDzYmXQ7vxkRMpF33o1-solana) / [Pump.fun](https://pump.fun/coin/GbXQrgXqt7HApdJGAm18RGWWjjDzYmXQ7vxkRMpF33o1) |
 | **WORK** | 毕业腰斩 | 高点跌69%·Bot50% | `95mreM9HL2rZnsbLBhMoC54bzAi4tctsAwuFQ386pump` | [Ave.ai](https://ave.ai/token/95mreM9HL2rZnsbLBhMoC54bzAi4tctsAwuFQ386pump-solana) / [Pump.fun](https://pump.fun/coin/95mreM9HL2rZnsbLBhMoC54bzAi4tctsAwuFQ386pump) |
 | **PQC** | 毕业腰斩 | 高点跌68%·Bot33%·发71币 | `7TF5JjP7y7nWDK8Hw4VokbusgjrcH9HLxebgJDvEpump` | [Ave.ai](https://ave.ai/token/7TF5JjP7y7nWDK8Hw4VokbusgjrcH9HLxebgJDvEpump-solana) / [Pump.fun](https://pump.fun/coin/7TF5JjP7y7nWDK8Hw4VokbusgjrcH9HLxebgJDvEpump) |
-| **MUSK1000** | 毕业腰斩 | 高点跌62%·Bot74%·98%刷量·发6311币 | `36isQmV6am9nYNDcTJuB9P4L7cnfH6ZQwzRRSp7Xpump` | [Ave.ai](https://ave.ai/token/36isQmV6am9nYNDcTJuB9P4L7cnfH6ZQwzRRSp7Xpump-solana) / [Pump.fun](https://pump.fun/coin/36isQmV6am9nYNDcTJuB9P4L7cnfH6ZQwzRRSp7Xpump) |
+| **MUSK1000** | 毕业腰斩 | 高点跌62%·Bot74%·97%刷量·发6311币 | `36isQmV6am9nYNDcTJuB9P4L7cnfH6ZQwzRRSp7Xpump` | [Ave.ai](https://ave.ai/token/36isQmV6am9nYNDcTJuB9P4L7cnfH6ZQwzRRSp7Xpump-solana) / [Pump.fun](https://pump.fun/coin/36isQmV6am9nYNDcTJuB9P4L7cnfH6ZQwzRRSp7Xpump) |
 | **MULLIGAN** | 毕业腰斩 | 高点跌77%·Bot35% | `ELG4Q7ED2AFdSqxZmTX2yVJNcuziGiUUVb5jk9vspump` | [Ave.ai](https://ave.ai/token/ELG4Q7ED2AFdSqxZmTX2yVJNcuziGiUUVb5jk9vspump-solana) / [Pump.fun](https://pump.fun/coin/ELG4Q7ED2AFdSqxZmTX2yVJNcuziGiUUVb5jk9vspump) |
 ---
 
