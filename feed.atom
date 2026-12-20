@@ -21,10 +21,10 @@
   </entry>
   <entry>
     <id>https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-santamouse-f64mz8.html</id>
-    <title>$SANTAMOUSE Solana Audit — CLEANER POOL (Risk 24/100)</title>
+    <title>$SANTAMOUSE Solana Audit — CLEANER POOL (Risk 12/100)</title>
     <link href="https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-santamouse-f64mz8.html" rel="alternate"/>
     <updated>2026-12-21T02:05:00+08:00</updated>
-    <summary>Solana CA: F64mz8r4YeykNwdVzMU8uLQJkHrDPjLNJnxi13W9JQxr. Verdict: CLEANER POOL (24/100). Full on-chain report: https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-santamouse-f64mz8.html</summary>
+    <summary>Solana CA: F64mz8r4YeykNwdVzMU8uLQJkHrDPjLNJnxi13W9JQxr. Verdict: CLEANER POOL (12/100). Full on-chain report: https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-santamouse-f64mz8.html</summary>
   </entry>
   <entry>
     <id>https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-usff-86kfid.html</id>
@@ -48,13 +48,6 @@
     <summary>Solana CA: DoGeMaSGhwNXEEz1DZzY9V7dm5EQs5dfyb1iPzRjxdGn. Verdict: HIGH RISK (98/100). Full on-chain report: https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-dogemas-dogema.html</summary>
   </entry>
   <entry>
-    <id>https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-r3d-cnizo6.html</id>
-    <title>$R3D Solana Audit — HIGH RISK (Risk 98/100)</title>
-    <link href="https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-r3d-cnizo6.html" rel="alternate"/>
-    <updated>2026-12-21T02:05:00+08:00</updated>
-    <summary>Solana CA: CNizo6kSPGojsZhMbP5rVkPCRvwRW3ZEzFhzWtUuR3D. Verdict: HIGH RISK (98/100). Full on-chain report: https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-r3d-cnizo6.html</summary>
-  </entry>
-  <entry>
     <id>https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-mimic-fwjf4n.html</id>
     <title>$MIMIC Solana Audit — HIGH RISK (Risk 98/100)</title>
     <link href="https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-mimic-fwjf4n.html" rel="alternate"/>
@@ -62,10 +55,17 @@
     <summary>Solana CA: FWjF4NC9E4ekUoPXWAR1jJ7HcEcwhExGDTgC1ytdpump. Verdict: HIGH RISK (98/100). Full on-chain report: https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-mimic-fwjf4n.html</summary>
   </entry>
   <entry>
-    <id>https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-cbucks-dtcicp.html</id>
-    <title>$CBUCKS Solana Audit — CLEANER POOL (Risk 12/100)</title>
-    <link href="https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-cbucks-dtcicp.html" rel="alternate"/>
+    <id>https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-misanthropic-fsdva1.html</id>
+    <title>$MISANTHROPIC Solana Audit — HIGH RISK (Risk 80/100)</title>
+    <link href="https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-misanthropic-fsdva1.html" rel="alternate"/>
     <updated>2026-12-21T02:05:00+08:00</updated>
-    <summary>Solana CA: DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump. Verdict: CLEANER POOL (12/100). Full on-chain report: https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-cbucks-dtcicp.html</summary>
+    <summary>Solana CA: FSdva1ou9MgTwqhsH2X3NwMgukb7xqiJYdRRsJM4pump. Verdict: HIGH RISK (80/100). Full on-chain report: https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-misanthropic-fsdva1.html</summary>
+  </entry>
+  <entry>
+    <id>https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-r3d-cnizo6.html</id>
+    <title>$R3D Solana Audit — HIGH RISK (Risk 98/100)</title>
+    <link href="https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-r3d-cnizo6.html" rel="alternate"/>
+    <updated>2026-12-21T02:05:00+08:00</updated>
+    <summary>Solana CA: CNizo6kSPGojsZhMbP5rVkPCRvwRW3ZEzFhzWtUuR3D. Verdict: HIGH RISK (98/100). Full on-chain report: https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-r3d-cnizo6.html</summary>
   </entry>
 </feed>

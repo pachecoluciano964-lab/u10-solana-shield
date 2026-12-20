@@ -1,14 +1,14 @@
 updated_sgt,source,symbol,mint,verdict,risk_score,bot_pct,wash_vol_pct,dev_mints,evidence
-2026-12-21 02:05,trending_audit,THREE,FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump,CLEANER POOL,12,,,,Deep liquidity ($144.1K) & no critical RugCheck danger
-2026-12-21 02:05,trending_audit,SANTAMOUSE,F64mz8r4YeykNwdVzMU8uLQJkHrDPjLNJnxi13W9JQxr,CLEANER POOL,24,,,,Moderate-Low Liquidity ($29.8K)
-2026-12-21 02:05,trending_audit,USFF,86KFiD5eWSivaPCgQC93wzkXMbZBSJF1GiP795fzpump,CAUTION,42,,,,RugCheck Warning: High market cap per holder; High FDV/Liq Ratio (565x)
+2026-12-21 02:05,trending_audit,THREE,FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump,CLEANER POOL,12,,,,Deep liquidity ($142.6K) & no critical RugCheck danger
+2026-12-21 02:05,trending_audit,SANTAMOUSE,F64mz8r4YeykNwdVzMU8uLQJkHrDPjLNJnxi13W9JQxr,CLEANER POOL,12,,,,Deep liquidity ($34.3K) & no critical RugCheck danger
+2026-12-21 02:05,trending_audit,USFF,86KFiD5eWSivaPCgQC93wzkXMbZBSJF1GiP795fzpump,CAUTION,42,,,,RugCheck Warning: High market cap per holder; High FDV/Liq Ratio (566x)
 2026-12-21 02:05,trending_audit,NOSAAS,3rFBrPBDwpxtQHsqsvtQCegRWNrpcHPo5RzJWNY9pump,HIGH RISK,98,29.8,,73,Flagged by 10U Live Anti-Rug Blacklist; Elevated Bots (30%)
 2026-12-21 02:05,trending_audit,DOGEMAS,DoGeMaSGhwNXEEz1DZzY9V7dm5EQs5dfyb1iPzRjxdGn,HIGH RISK,98,44.0,,1113,Flagged by 10U Live Anti-Rug Blacklist; Bot Holders 44% (Cabal Risk)
-2026-12-21 02:05,trending_audit,R3D,CNizo6kSPGojsZhMbP5rVkPCRvwRW3ZEzFhzWtUuR3D,HIGH RISK,98,52.9,96.3,1,Bot Holders 53% (Cabal Risk); 96% Wash Vol (Only 3.7% Organic)
-2026-12-21 02:05,trending_audit,MIMIC,FWjF4NC9E4ekUoPXWAR1jJ7HcEcwhExGDTgC1ytdpump,HIGH RISK,98,40.7,98.0,1,Bot Holders 41% (Cabal Risk); 98% Wash Vol (Only 2.0% Organic)
-2026-12-21 02:05,trending_audit,CBUCKS,DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump,CLEANER POOL,12,,,,Deep liquidity ($201.9K) & no critical RugCheck danger
+2026-12-21 02:05,trending_audit,MIMIC,FWjF4NC9E4ekUoPXWAR1jJ7HcEcwhExGDTgC1ytdpump,HIGH RISK,98,40.7,96.3,1,Bot Holders 41% (Cabal Risk); 96% Wash Vol (Only 3.7% Organic)
+2026-12-21 02:05,trending_audit,MISANTHROPIC,FSdva1ou9MgTwqhsH2X3NwMgukb7xqiJYdRRsJM4pump,HIGH RISK,80,,,,RugCheck Danger: Low Liquidity; Thin Liquidity ($1.2K)
+2026-12-21 02:05,trending_audit,R3D,CNizo6kSPGojsZhMbP5rVkPCRvwRW3ZEzFhzWtUuR3D,HIGH RISK,98,52.9,95.4,1,Bot Holders 53% (Cabal Risk); 95% Wash Vol (Only 4.6% Organic)
 2026-12-21 02:05,trending_audit,RUNES,Bc7KjEZYsECE3hRap6srVfdHEDneQtQn1bxQewEUETCH,HIGH RISK,98,52.9,93.8,1,Bot Holders 53% (Cabal Risk); 94% Wash Vol (Only 6.2% Organic)
-2026-12-21 02:05,trending_audit,MAOMI,HuYNEnVQmEotTR6XFCrtZQaTTwcTLaesonekkWMapump,HIGH RISK,98,64.6,92.1,3885,Flagged by 10U Live Anti-Rug Blacklist; Bot Holders 65% (Cabal Risk)
+2026-12-21 02:05,trending_audit,CBUCKS,DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump,CLEANER POOL,12,,,,Deep liquidity ($197.9K) & no critical RugCheck danger
 2026-12-21 02:05,live_shield_24h,TSLA1000,E5RXTVEnMx7rezm1YgFo6ZoGacbMfGHRFXLu8PBspump,BLOCKED,90,,,,高点跌88%·Bot59%
 2026-12-21 02:05,live_shield_24h,Wochi,36R11WgPSJFWmGi6XqvB6YcWShyAasNgDSYced8Epump,BLOCKED,90,,,,Bot 58.4%
 2026-12-21 02:05,live_shield_24h,GENERATE,4Lz4TCwkm1FCSStnEC91YV58UfJjAVYQwWW8WS4PETCH,BLOCKED,90,,,,Bot 47.8%
@@ -16,6 +16,7 @@ updated_sgt,source,symbol,mint,verdict,risk_score,bot_pct,wash_vol_pct,dev_mints
 2026-12-21 02:05,live_shield_24h,3301,GbXQrgXqt7HApdJGAm18RGWWjjDzYmXQ7vxkRMpF33o1,BLOCKED,90,,,,高点跌69%·Bot59%
 2026-12-21 02:05,live_shield_24h,WORK,95mreM9HL2rZnsbLBhMoC54bzAi4tctsAwuFQ386pump,BLOCKED,90,,,,高点跌69%·Bot50%
 2026-12-21 02:05,live_shield_24h,PQC,7TF5JjP7y7nWDK8Hw4VokbusgjrcH9HLxebgJDvEpump,BLOCKED,90,,,,高点跌68%·Bot32%·发71币
+2026-12-21 02:05,live_shield_24h,Maomi,HuYNEnVQmEotTR6XFCrtZQaTTwcTLaesonekkWMapump,BLOCKED,90,,,,高点跌66%·Bot65%·91%刷量·发3885币
 2026-12-21 02:05,live_shield_24h,MUSK1000,36isQmV6am9nYNDcTJuB9P4L7cnfH6ZQwzRRSp7Xpump,BLOCKED,90,,,,高点跌62%·Bot74%·发6311币
 2026-12-21 02:05,live_shield_24h,Timothée,F357amVw5QNkU16vshkPmJSAD9zRtFBNmpXVafZypump,BLOCKED,90,,,,高点跌56%·Bot69%·100%刷量·发7007币
 2026-12-21 02:05,live_shield_24h,MULLIGAN,ELG4Q7ED2AFdSqxZmTX2yVJNcuziGiUUVb5jk9vspump,BLOCKED,90,,,,高点跌77%·Bot35%
