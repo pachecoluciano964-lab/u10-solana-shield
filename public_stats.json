@@ -6,7 +6,7 @@
   "challenge_day": 4,
   "closed_trades_total": 9,
   "flywheel_active": true,
-  "flywheel_label": "130U冲刺2.25x · 25% 新高锁利",
+  "flywheel_label": "B档冲刺3.5/8.5U · 25% 新高锁利",
   "ge3x_bulls_total": 0,
   "latest_cases": [
     {
@@ -71,7 +71,7 @@
   "losses_total": 1,
   "max_drawdown_pct": 0.05,
   "open_trades_now": 0,
-  "raw_scale": 2.3179,
+  "raw_scale": 3.5015,
   "realized_pnl_usd": 4.31,
   "release_name": "10U天穹 V6.0",
   "reserve_wallet_masked": "Agir…pMmh",
@@ -98,7 +98,7 @@
   "today_pnl_usd": 0.86,
   "total_withdrawn_usd": 0.0,
   "toxic_ant_bot_24h": 5,
-  "toxic_blocks_24h": 106,
+  "toxic_blocks_24h": 105,
   "toxic_top": [
     {
       "ave_url": "https://ave.ai/token/AsRDTtPK5UiY8y6rjFrGyoJnirLC4VHoDyyZTtbapump-solana",
@@ -125,9 +125,9 @@
       "symbol": "ANY"
     }
   ],
-  "toxic_unique_24h": 76,
-  "updated_sgt": "2026-12-20 12:14",
-  "updated_ts": 1797740049.9,
+  "toxic_unique_24h": 78,
+  "updated_sgt": "2026-12-20 13:14",
+  "updated_ts": 1797743650.1,
   "vault_locked_usd": 1.01,
   "version": "U10-V6.0",
   "vip_active_seats": 0,

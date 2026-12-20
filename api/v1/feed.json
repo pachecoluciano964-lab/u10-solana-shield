@@ -4,127 +4,6 @@
   "channel_username": "@u10_lab",
   "recent_closed_trades": [
     {
-      "ave_url": "https://ave.ai/token/ABzYYUKJrZFSh1CqD9T6rrPaKSJ4w7XEeNdztWV1ETCH-solana",
-      "buy_tx": "https://solscan.io/tx/5g3NpDQGszA59MjCG6dv8VTcw9uyxeh2R97Etk2XEoAsRKmT89fpQEbPQcH4cEAinwoqjtUJi6QMk5mpLbHDECth",
-      "close_ts": 1796976565.0,
-      "lane": "E30",
-      "max_mult": 1.0,
-      "pnl_usd": -0.5637,
-      "pump_url": "https://pump.fun/coin/ABzYYUKJrZFSh1CqD9T6rrPaKSJ4w7XEeNdztWV1ETCH",
-      "symbol": "0X",
-      "token": "ABzYYUKJrZFSh1CqD9T6rrPaKSJ4w7XEeNdztWV1ETCH"
-    },
-    {
-      "ave_url": "https://ave.ai/token/AofQGPTyPPFgSsb4AqUVbhP74zWBEhpAAnvvgtdgpump-solana",
-      "buy_tx": "https://solscan.io/tx/2QduLMNWReD6ynb1yvMko5sdqsYtUYywmhNTaFgcFi2k1aoMrVBFm21U5AmVSkv6q6h775MtxfqyhPNsZZNrPvz9",
-      "close_ts": 1796977863.0,
-      "lane": "L72",
-      "max_mult": 1.0,
-      "pnl_usd": -0.4317,
-      "pump_url": "https://pump.fun/coin/AofQGPTyPPFgSsb4AqUVbhP74zWBEhpAAnvvgtdgpump",
-      "symbol": "feels",
-      "token": "AofQGPTyPPFgSsb4AqUVbhP74zWBEhpAAnvvgtdgpump"
-    },
-    {
-      "ave_url": "https://ave.ai/token/GDR7cNHDRBvA5XM7RqcSY9YspuHLnjZN55GDBFNApump-solana",
-      "buy_tx": "https://solscan.io/tx/4ZKuabwnRRTtaWsZidLp8pppS5Q2EpcGtqfEoysNSTra2VqsNZug5f3U4NVnjTc4aCQHiGLmKBBpC7sgirMacM31",
-      "close_ts": 1797059804.0,
-      "lane": "T1 主卡引擎",
-      "max_mult": 1.0,
-      "pnl_usd": -0.1039,
-      "pump_url": "https://pump.fun/coin/GDR7cNHDRBvA5XM7RqcSY9YspuHLnjZN55GDBFNApump",
-      "symbol": "PayAI",
-      "token": "GDR7cNHDRBvA5XM7RqcSY9YspuHLnjZN55GDBFNApump"
-    },
-    {
-      "ave_url": "https://ave.ai/token/9dGWt39C8p5ESeJ2AUjABWAr1UP49CRKiwBfH1zdpump-solana",
-      "buy_tx": "https://solscan.io/tx/5oWCHMPCSqbBpT7Pqz3xFoqbM9qWW5B1oFcbKDqVji4zTtJnZCrwhPUrhmicKn7iCXmGev1C2BgwKd9Sn8C6X385",
-      "close_ts": 1797092659.0,
-      "lane": "T1 主卡引擎",
-      "max_mult": 5.021,
-      "pnl_usd": 3.9807,
-      "pump_url": "https://pump.fun/coin/9dGWt39C8p5ESeJ2AUjABWAr1UP49CRKiwBfH1zdpump",
-      "symbol": "BEAT",
-      "token": "9dGWt39C8p5ESeJ2AUjABWAr1UP49CRKiwBfH1zdpump"
-    },
-    {
-      "ave_url": "https://ave.ai/token/CYqq3NPX1N2yxCxX1Qy8mV8vgr9e3pHhZp7RSV8Apump-solana",
-      "buy_tx": "https://solscan.io/tx/53qkcuzHCm77EiVFmmjQZKRmAWZv2rZ59wYri17yJNuMWZn5EcM22oAEbd823Kpra69UTCc8QCXxtenRcu9BmpZm",
-      "close_ts": 1797098893.0,
-      "lane": "E30",
-      "max_mult": 1.044,
-      "pnl_usd": -0.0006,
-      "pump_url": "https://pump.fun/coin/CYqq3NPX1N2yxCxX1Qy8mV8vgr9e3pHhZp7RSV8Apump",
-      "symbol": "FOMOCAT",
-      "token": "CYqq3NPX1N2yxCxX1Qy8mV8vgr9e3pHhZp7RSV8Apump"
-    },
-    {
-      "ave_url": "https://ave.ai/token/ESmap9deS3ui78q8gsVTAGEPNTp5uHSPnFRoFy99pump-solana",
-      "buy_tx": "https://solscan.io/tx/47ZB1Qmibo2d3vZHV5Z1FNuWEroY4TwnztEjzQ2gDLSQLGosJgJQ9pXLBGfDZAE4ogEgeewyA9uEj8eiubRVFnAy",
-      "close_ts": 1797100654.0,
-      "lane": "E30",
-      "max_mult": 1.0,
-      "pnl_usd": -0.2818,
-      "pump_url": "https://pump.fun/coin/ESmap9deS3ui78q8gsVTAGEPNTp5uHSPnFRoFy99pump",
-      "symbol": "SERBIA",
-      "token": "ESmap9deS3ui78q8gsVTAGEPNTp5uHSPnFRoFy99pump"
-    },
-    {
-      "ave_url": "https://ave.ai/token/B7jCRMMpsoMkLPTFMCMEKsx1stfxP9QueFuszFP1pump-solana",
-      "buy_tx": "https://solscan.io/tx/3K1X4gUsDBNdRCykYJ2AUUNnpnCcQicLd3vt61gFVTCYiRREWLXnk4cvrpAATvW5Aqak6JQZQRpLeAMyxm4VoMXS",
-      "close_ts": 1797113875.0,
-      "lane": "L72",
-      "max_mult": 1.084,
-      "pnl_usd": -0.2536,
-      "pump_url": "https://pump.fun/coin/B7jCRMMpsoMkLPTFMCMEKsx1stfxP9QueFuszFP1pump",
-      "symbol": "Ultimate",
-      "token": "B7jCRMMpsoMkLPTFMCMEKsx1stfxP9QueFuszFP1pump"
-    },
-    {
-      "ave_url": "https://ave.ai/token/7qQRYFn6xmfiSSVLkxUEtmcrBjoeYVTd7g9TLAC5pump-solana",
-      "buy_tx": "https://solscan.io/tx/5ZC6mmKkj76dY9ZZDW4oUc4yE6DoePwEBevyU4Y5PQrSxQcyLTF53dFbXJDp74kSQHKVmH1zHzyMymSiBTnVG4XQ",
-      "close_ts": 1797110756.0,
-      "lane": "T1 主卡引擎",
-      "max_mult": 1.0,
-      "pnl_usd": -0.3703,
-      "pump_url": "https://pump.fun/coin/7qQRYFn6xmfiSSVLkxUEtmcrBjoeYVTd7g9TLAC5pump",
-      "symbol": "GIFT",
-      "token": "7qQRYFn6xmfiSSVLkxUEtmcrBjoeYVTd7g9TLAC5pump"
-    },
-    {
-      "ave_url": "https://ave.ai/token/7MFoHgMMGUTZib5D91WNGMWYuehthGhiDUpvzNZGpump-solana",
-      "buy_tx": "https://solscan.io/tx/55YAfrMPADHkCBFVKJx5SYtjQVAwMeFBv1E27u7pdcaB8JHh3qmj5oA1VyrcUt5WWii2eDZX3RTHHUZTok9PHbjR",
-      "close_ts": 1797184001.0,
-      "lane": "T1 主卡引擎",
-      "max_mult": 1.321,
-      "pnl_usd": 0.2733,
-      "pump_url": "https://pump.fun/coin/7MFoHgMMGUTZib5D91WNGMWYuehthGhiDUpvzNZGpump",
-      "symbol": "uTHIN",
-      "token": "7MFoHgMMGUTZib5D91WNGMWYuehthGhiDUpvzNZGpump"
-    },
-    {
-      "ave_url": "https://ave.ai/token/ATybjvHrMMr2B1pSVvMZPyoaaC72e9xnrubJAqHKETCH-solana",
-      "buy_tx": "https://solscan.io/tx/5ZZawL1sfRvSYRAF3sYE3fDhZ5GiRd8DGNzvudffqCRbuebfhqY8ZDZxjBk1GSPcS7XW6q63GNnRTdaCEm1CqxjL",
-      "close_ts": 1797186546.0,
-      "lane": "E30",
-      "max_mult": 1.0,
-      "pnl_usd": -0.5236,
-      "pump_url": "https://pump.fun/coin/ATybjvHrMMr2B1pSVvMZPyoaaC72e9xnrubJAqHKETCH",
-      "symbol": "SEALED",
-      "token": "ATybjvHrMMr2B1pSVvMZPyoaaC72e9xnrubJAqHKETCH"
-    },
-    {
-      "ave_url": "https://ave.ai/token/E2eGYgfbszL2gCahC7qMQX74CLgeN6hbGXndF1pcpump-solana",
-      "buy_tx": "https://solscan.io/tx/5PsKNu6bSbTC8MPSeiMSRBjp6cNXeh3Q1TbJU9tQLjK353LocM9zG8wzwvTDcmVYvksLWd63STVTTyUafqAk3XYi",
-      "close_ts": 1797230846.0,
-      "lane": "T1 主卡引擎",
-      "max_mult": 1.0,
-      "pnl_usd": -0.0922,
-      "pump_url": "https://pump.fun/coin/E2eGYgfbszL2gCahC7qMQX74CLgeN6hbGXndF1pcpump",
-      "symbol": "TENEO",
-      "token": "E2eGYgfbszL2gCahC7qMQX74CLgeN6hbGXndF1pcpump"
-    },
-    {
       "ave_url": "https://ave.ai/token/7JJkoGcZp7Kch3uM3mbWynNR1o4G8d9sgziLinWgpump-solana",
       "buy_tx": "https://solscan.io/tx/53NXRL3e5G814a2M3Uhq7JMt5m9Zg3Z4a2cQpdNbLF2W97W2qesmimcFPCNgu3EfS5ZvCKyroxnQ3qi9gjGzMK7H",
       "close_ts": 1797480222.0,
@@ -232,7 +111,7 @@
     "challenge_day": 4,
     "closed_trades_total": 9,
     "flywheel_active": true,
-    "flywheel_label": "130U冲刺2.25x · 25% 新高锁利",
+    "flywheel_label": "B档冲刺3.5/8.5U · 25% 新高锁利",
     "ge3x_bulls_total": 0,
     "latest_cases": [
       {
@@ -297,7 +176,7 @@
     "losses_total": 1,
     "max_drawdown_pct": 0.05,
     "open_trades_now": 0,
-    "raw_scale": 2.3179,
+    "raw_scale": 3.5015,
     "realized_pnl_usd": 4.31,
     "release_name": "10U天穹 V6.0",
     "reserve_wallet_masked": "Agir…pMmh",
@@ -324,7 +203,7 @@
     "today_pnl_usd": 0.86,
     "total_withdrawn_usd": 0.0,
     "toxic_ant_bot_24h": 5,
-    "toxic_blocks_24h": 106,
+    "toxic_blocks_24h": 105,
     "toxic_top": [
       {
         "ave_url": "https://ave.ai/token/AsRDTtPK5UiY8y6rjFrGyoJnirLC4VHoDyyZTtbapump-solana",
@@ -351,9 +230,9 @@
         "symbol": "ANY"
       }
     ],
-    "toxic_unique_24h": 76,
-    "updated_sgt": "2026-12-20 12:14",
-    "updated_ts": 1797740049.9,
+    "toxic_unique_24h": 78,
+    "updated_sgt": "2026-12-20 13:14",
+    "updated_ts": 1797743650.1,
     "vault_locked_usd": 1.01,
     "version": "U10-V6.0",
     "vip_active_seats": 0,
@@ -395,9 +274,9 @@
         "symbol": "ANY"
       }
     ],
-    "total_blocks_24h": 106,
-    "unique_tokens_24h": 76,
-    "updated_sgt": "2026-12-20 12:14",
+    "total_blocks_24h": 105,
+    "unique_tokens_24h": 78,
+    "updated_sgt": "2026-12-20 13:14",
     "version": "U10-V6.0"
   },
   "version": "U10-V6.0"
