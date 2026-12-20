@@ -10,7 +10,23 @@
   "ge3x_bulls_total": 0,
   "latest_cases": [
     {
+      "article_url": "https://pachecoluciano964-lab.github.io/u10-solana-shield/articles/case-babyg-20261220.html",
+      "badge_en": "precision top-take (+37.1%)",
+      "badge_zh": "针尖回本·避-43%阴跌",
+      "case_type": "precision_top_take",
+      "hook_zh": "$BabyG 针尖动态回本 +0.86U (+37.1%) 果断落袋，清仓后跌至 ×0.88（高点回撤 -43%，死拿散户反亏 -12%）",
+      "pnl_usd": 0.856,
+      "roi_pct": 37.1,
+      "slug": "case-babyg-20261220",
+      "symbol": "BabyG",
+      "telegraph_url": "https://telegra.ph/%E5%AE%9E%E6%88%98%E5%A4%8D%E7%9B%98BabyG-%E5%86%B2%E9%AB%98-155-%E5%AE%9E%E7%9B%98%E8%90%BD%E8%A2%8B-086U371%E5%85%A8%E6%B5%81%E7%A8%8B%E6%8B%86%E8%A7%A3-12-20",
+      "title_zh": "实战复盘｜$BabyG 针尖回本 +37.1% 果断落袋，清仓后阴跌 -43% 破发（死拿反亏 -12%）！"
+    },
+    {
       "article_url": "https://pachecoluciano964-lab.github.io/u10-solana-shield/articles/case-dochi-20261218.html",
+      "badge_en": "",
+      "badge_zh": "逃顶躲-96%核弹",
+      "case_type": "escape_before_rug",
       "hook_zh": "$DOCHI 实盘 +1.72U (+38.2%) 精准清仓，10 分钟后暴跌 -96%（池子抽干至 $69）",
       "pnl_usd": 1.718,
       "roi_pct": 38.2,
@@ -109,9 +125,9 @@
       "symbol": "ANY"
     }
   ],
-  "toxic_unique_24h": 73,
-  "updated_sgt": "2026-12-20 11:50",
-  "updated_ts": 1797738609.9,
+  "toxic_unique_24h": 74,
+  "updated_sgt": "2026-12-20 11:56",
+  "updated_ts": 1797738969.9,
   "vault_locked_usd": 1.01,
   "version": "U10-V6.0",
   "vip_active_seats": 0,
