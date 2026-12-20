@@ -231,14 +231,73 @@
       }
     ],
     "toxic_unique_24h": 78,
-    "updated_sgt": "2026-12-20 14:14",
-    "updated_ts": 1797747249.3,
+    "updated_sgt": "2026-12-20 14:23",
+    "updated_ts": 1797747789.3,
     "vault_locked_usd": 1.01,
     "version": "U10-V6.0",
     "vip_active_seats": 0,
-    "vip_max_seats": 9,
+    "vip_max_seats": 20,
     "vip_min_pool_liq_usd": 25000.0,
-    "vip_status": "reserved",
+    "vip_slots": {
+      "early": {
+        "active": 0,
+        "cap": 5,
+        "left": 5,
+        "next_seat": "#004",
+        "open_seats": [
+          "#004",
+          "#005",
+          "#006",
+          "#007",
+          "#008"
+        ],
+        "price_usd": 169,
+        "range": "004–008"
+      },
+      "genesis": {
+        "active": 0,
+        "cap": 3,
+        "left": 3,
+        "next_seat": "#001",
+        "open_seats": [
+          "#001",
+          "#002",
+          "#003"
+        ],
+        "price_usd": 69,
+        "range": "001–003"
+      },
+      "max_total": 20,
+      "next_open_plan_id": "vip_genesis_mo",
+      "next_open_price_usd": 69.0,
+      "next_open_seat": "#001",
+      "next_open_tier": "创世破冰席",
+      "std": {
+        "active": 0,
+        "cap": 12,
+        "left": 12,
+        "next_seat": "#009",
+        "open_seats": [
+          "#009",
+          "#010",
+          "#011",
+          "#012",
+          "#013",
+          "#014",
+          "#015",
+          "#016",
+          "#017",
+          "#018",
+          "#019",
+          "#020"
+        ],
+        "price_usd": 269,
+        "range": "009–020"
+      },
+      "total_active": 0,
+      "total_left": 20
+    },
+    "vip_status": "open",
     "wallet_public": "CTXtPnkUjizVSdaC3QnvKVL69La38AE3sGKTT8LkRZiM",
     "wallet_solscan_url": "https://solscan.io/account/CTXtPnkUjizVSdaC3QnvKVL69La38AE3sGKTT8LkRZiM",
     "win_rate_pct": 88.9,
@@ -276,7 +335,7 @@
     ],
     "total_blocks_24h": 106,
     "unique_tokens_24h": 78,
-    "updated_sgt": "2026-12-20 14:14",
+    "updated_sgt": "2026-12-20 14:23",
     "version": "U10-V6.0"
   },
   "version": "U10-V6.0"
