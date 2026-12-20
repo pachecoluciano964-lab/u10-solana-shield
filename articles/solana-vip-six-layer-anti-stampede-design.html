@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width,initial-scale=1" />
-<title>为什么全网跟单机器人最后都亏钱？拆解 10U天穹 V6.0「六层防踩踏保护」与 S3 席位版限 20 席铁律｜10U天穹 V6.0 量化实验室</title>
-<meta name="description" content="Solana 土狗池子浅，几百人同秒冲进一个 $15k 池子，后排全在帮前排抬轿接盘。10U天穹 V6.0 宁可把 S3 席位版硬锁全球 9 席（001–020），也绝不超卖微盘容量。" />
+<title>【链上实测拆解】为什么跟单群都在帮前排抬轿？拆解天穹「S3 六层智能阶梯防踩踏 + 全球硬限 20 席 + 防追高保护」铁律｜10U天穹 V6.0 量化实验室</title>
+<meta name="description" content="10U天穹 V6.0 公开实盘 Day 5（8/9胜(88.9%·攒样9/20)），近 24h 拦截 85 个高危毒池（103 次风控拒单）。 L1–L2 深池硬隔离：池深低于 $25,000 一律 0 席放行，绝不让付费用户冲浅池互相踩踏。" />
 <style>
   :root{--bg:#070b14;--card:#111a2e;--border:rgba(148,163,184,0.18);--text:#e2e8f0;--muted:#94a3b8;--emerald:#10b981;--cyan:#38bdf8;--amber:#f59e0b}
   *{box-sizing:border-box}
@@ -46,23 +46,24 @@
     </div>
   </nav>
   <article class="wrap">
-    <div class="badge">⚡ 10U 硬核业务逻辑专栏 · 链上实时同步 2026-12-20 01:08</div>
-    <h1>为什么全网跟单机器人最后都亏钱？拆解 10U天穹 V6.0「六层防踩踏保护」与 S3 席位版限 20 席铁律</h1>
-    <div class="lead">Solana 土狗池子浅，几百人同秒冲进一个 $15k 池子，后排全在帮前排抬轿接盘。10U天穹 V6.0 宁可把 S3 席位版硬锁全球 9 席（001–020），也绝不超卖微盘容量。</div>
+    <div class="badge">⚡ 10U 硬核业务逻辑专栏 · 链上实时同步 2026-12-21 00:02</div>
+    <h1>【链上实测拆解】为什么跟单群都在帮前排抬轿？拆解天穹「S3 六层智能阶梯防踩踏 + 全球硬限 20 席 + 防追高保护」铁律</h1>
+    <div class="lead">10U天穹 V6.0 公开实盘 Day 5（8/9胜(88.9%·攒样9/20)），近 24h 拦截 85 个高危毒池（103 次风控拒单）。 L1–L2 深池硬隔离：池深低于 $25,000 一律 0 席放行，绝不让付费用户冲浅池互相踩踏。</div>
     <div class="kpis">
-      <div class="kpi"><div class="k">公开实盘进度</div><div class="v">Day 4 · 8 笔</div></div>
-      <div class="kpi"><div class="k">累计净盈亏</div><div class="v em">+3.45 U</div></div>
-      <div class="kpi"><div class="k">24h 风控拦毒</div><div class="v am">78 币 / 118 次</div></div>
+      <div class="kpi"><div class="k">公开实盘进度</div><div class="v">Day 5 · 9 笔</div></div>
+      <div class="kpi"><div class="k">累计净盈亏</div><div class="v em">+4.31 U</div></div>
+      <div class="kpi"><div class="k">24h 风控拦毒</div><div class="v am">85 币 / 103 次</div></div>
     </div>
     <h2>核心机制与实盘拆解</h2>
     <ul>
-      <li>第 1–2 层深池物理隔离：池深低于 $25,000 一律 0 席放行，只留深池优质标的给会员。</li>
-      <li>第 3–5 层预算与错峰：S3 席位总预算 ≤ 1.2% 池深、公平轮转排班、每席 3–5 秒错峰发单防夹子。</li>
-      <li>第 6 层实时滑点熔断：前排实测冲击 &gt; 3% 或价格追高 &gt; 12% 立刻中止后排入场，绝不让会员接飞刀。</li>
+      <li>L1–L2 深池硬隔离：池深低于 $25,000 一律 0 席放行，绝不让付费用户冲浅池互相踩踏。</li>
+      <li>L3–L5 预算帽与错峰：全席总预算 ≤ 1.2% 池深 + 公平轮转排班 + 3–5 秒错峰发单防夹子。</li>
+      <li>L6 实时滑点熔断：前排实测冲击 &gt; 3% 或追高 &gt; 12% 立即中止后排，且强制实盘满 14 天 20 笔才开席。</li>
+      <li>公开验真：000 主席位 100% Solscan 可查，关注 @u10_lab 看每日 13:00 毒池黑榜与 21:30 透明总账。</li>
     </ul>
     <div class="cta">
-      <a class="btn btn-p" href="https://t.me/u10_lab" target="_blank" rel="noopener">📡 免费加入 @u10_lab（13:00 避坑 + 21:30 实盘）</a>
-      <a class="btn btn-g" href="https://t.me/u10_shield_bot?start=try_tgph" target="_blank" rel="noopener">🧪 1 秒私聊试玩防撞车查毒（送 30 天 S1 + 25%U）</a>
+      <a class="btn btn-p" href="https://t.me/u10_shield_bot?start=try_tgph" target="_blank" rel="noopener">🧪 1 秒私聊试玩防撞车查毒（送 30 天 S1 + 25%U）</a>
+      <a class="btn btn-g" href="https://t.me/u10_lab" target="_blank" rel="noopener">📡 免费加入 @u10_lab（13:00 避坑 + 21:30 实盘）</a>
       <a class="btn btn-g" href="https://t.me/u10_shield_bot?start=vip" target="_blank" rel="noopener">💎 1 秒自助订阅 S1–S3</a>
       <a class="btn btn-g" href="https://t.me/u10_shield_bot?start=ask" target="_blank" rel="noopener">💬 在线留言咨询</a>
     </div>
