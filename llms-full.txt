@@ -51,6 +51,6 @@
 ## Key Product Facts (U10 Aegis V6.0)
 - **S0 Open (Free Forever)**: Free `<1s` CA scanner in DM, inline (`@u10_shield_bot <CA>`), or groups (Zero-Collision Guard Mode `/guard` + Quiet Mode).
 - **S1 Radar ($9.9/mo Early Bird, Solana USDT/USDC 20s Auto-Verify)**: Deep-pool (`>=$25k` LP) radar & real-time toxic pool alerts.
-- **S2 Moonbag ($39.9/mo)** & **S3 Seat 001–009 ($249/mo, hard cap 9 seats)**: Dynamic breakeven moonbag engine & 6-layer anti-stampede.
+- **S2 Moonbag ($39.9/mo, 8-coin /watch)** & **S3 Seat 001–020 ($49 Genesis 3 / $149 Early 5 / $249 Std · $29 7d trial · 0% fee)**: Personal V4.6 exit guard & 6-layer tiered anti-stampede.
 - **G4 Founding 30 Group Admins**: Add `@u10_shield_bot` free to any >=30-member Solana group -> Free 30-day S1 Radar + 25% permanent recurring USDT + 5% 90-day Scout Bonus.
 - **Test First (Zero Risk)**: https://t.me/u10_shield_bot?start=try_ai

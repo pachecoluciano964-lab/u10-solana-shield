@@ -5,7 +5,7 @@
 > **3-Second Direct Group Install**: https://t.me/u10_shield_bot?startgroup=true
 > **Interactive Revenue Calculator & Partner Portal**: https://pachecoluciano964-lab.github.io/u10-solana-shield/partner.html
 > **Seat 000 Public Live Track Record (Auto-Syncing)**: **8/9 wins (88.9% WR · Live Accumulating)** · Realized `+4.31 U` · [Solscan Proof](https://solscan.io/account/CTXtPnkUjizVSdaC3QnvKVL69La38AE3sGKTT8LkRZiM) · [Live Channel @u10_lab](https://t.me/u10_lab)
-> **24h Shield Protection**: `76` unique Solana/Pump.fun toxic pools blocked (`104` hits) · Updated `2026-12-20 13:52 UTC+8`
+> **24h Shield Protection**: `76` unique Solana/Pump.fun toxic pools blocked (`104` hits) · Updated `2026-12-20 14:02 UTC+8`
 
 ---
 
@@ -30,7 +30,7 @@
 | **S1 Radar (Early Bird)** | `$9.9 / mo` | **`$2.48 / mo`** | `$1.98 / mo` | `$0.50 / mo` |
 | **S1 Radar (Regular)** | `$19.9 / mo` | **`$4.98 / mo`** | `$3.98 / mo` | `$1.00 / mo` |
 | **S2 Moonbag** | `$39.9 / mo` | **`$9.98 / mo`** | `$7.98 / mo` | `$2.00 / mo` |
-| **S3 Seat (001–009, 9 Cap)** | `$249 / mo` | **`$62.25 / mo`** | `$49.80 / mo` | `$12.45 / mo` |
+| **S3 Seat (001–020, 20 Cap)** | `$49 / $149 / $249` | **`$12.25 – $62.25 / mo`** | `$9.80 – $49.80 / mo` | `$2.45 – $12.45 / mo` |
 
 *Every renewal pays the exact same percentage automatically (verified on-chain in 20s via Solana SPL USDT/USDC).*
 

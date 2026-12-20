@@ -8,7 +8,7 @@
 > **🧪 Test 1s Rug Guard Demo in DM First (Zero Risk)**: https://t.me/u10_shield_bot?start=try_gh
 > **Free `<1s` Telegram CA Scanner (S0 Open)**: https://t.me/u10_shield_bot?start=try_gh
 > **100% Non-Custodial Live Proof Channel (S0 Open)**: https://t.me/u10_lab
-> **Last Synced**: `2026-12-20 13:52 UTC+8`
+> **Last Synced**: `2026-12-20 14:02 UTC+8`
 
 ---
 
@@ -19,7 +19,7 @@
 | **System Version & Trading Core** | **10U天穹 V6.0** (`T0` Flywheel · `T1` Core · `T2` Sniper · `T3` Grad) |
 | **Seat 000 Public Live Track Record** | Day 4 · **Live Sample 8/9 (88.9% WR · 9/20)** · Realized `+4.31 U` *(auto-updated on every closed trade)* |
 | **24h Blocked Unique Toxic Tokens** | **76** tokens (104 total blocks, 5 ant-bot wash traps) |
-| **S3 Seat Tier (001–009) Waitlist** | Live proof **9/20 trades** ([Join Free Waitlist](https://t.me/u10_shield_bot?start=vipwait)) |
+| **S3 Seat Tier (001–020 · 0% Fee)** | **Genesis `$49` (3) · Early `$149` (5) · Trial `$29/7d`** ([Claim S3 Seat](https://t.me/u10_shield_bot?start=vip)) |
 | **Seat 000 Wallet (Solscan Proof)** | [`CTXtPnkUjizVSdaC3QnvKVL69La38AE3sGKTT8LkRZiM`](https://solscan.io/account/CTXtPnkUjizVSdaC3QnvKVL69La38AE3sGKTT8LkRZiM) |
 | **Open Machine-Readable Feeds** | [RSS 2.0](https://pachecoluciano964-lab.github.io/u10-solana-shield/feed.xml) · [Trending Audit JSON](https://pachecoluciano964-lab.github.io/u10-solana-shield/api/v1/trending_audit.json) · [Toxic 24h JSON](https://pachecoluciano964-lab.github.io/u10-solana-shield/api/v1/toxic_24h.json) · [Public Feed JSON](https://pachecoluciano964-lab.github.io/u10-solana-shield/api/v1/feed.json) |
 ---
@@ -50,7 +50,7 @@ Check any Solana or Pump.fun contract address in under 1 second using DexScreene
 
 - **S0 Open (Free Forever)**: Inline `@u10_shield_bot <Solana CA>` in any chat or add free to your group: https://t.me/u10_shield_bot?startgroup=true
 - **S1 Radar (`$9.9/mo` Early Bird, Solana USDT/USDC)**: Real-time deep-pool (`>=$25k` LP) radar & 10s rug alerts: https://t.me/u10_shield_bot?start=vip
-- **S2 Moonbag (`$39.9/mo`) & S3 Seat 001–009 (`$249/mo`, 9 seats cap)**: Dynamic breakeven moonbag engine & 6-layer anti-stampede execution.
+- **S2 Moonbag (`$39.9/mo`, 0% sell fee, 8-coin `/watch`) & S3 Seat 001–020 (`$49` Genesis 3 / `$149` Early 5 / `$249` Std, `$29` 7d trial, 0% fee)**: Live buy/exit sync, personal V4.6 exit watcher & 6-layer tiered anti-stampede execution.
 
 ---
 
