@@ -1,10 +1,10 @@
 {
   "active_cap_usd": 600.0,
-  "active_equity_usd": 102.34,
+  "active_equity_usd": 103.02,
   "best_mult_total": 1.56,
   "can_execute": false,
   "challenge_day": 4,
-  "closed_trades_total": 8,
+  "closed_trades_total": 9,
   "flywheel_active": true,
   "flywheel_label": "130U冲刺2.25x · 25% 新高锁利",
   "ge3x_bulls_total": 0,
@@ -54,13 +54,13 @@
   ],
   "losses_total": 1,
   "max_drawdown_pct": 0.05,
-  "open_trades_now": 1,
-  "raw_scale": 2.3027,
-  "realized_pnl_usd": 3.45,
+  "open_trades_now": 0,
+  "raw_scale": 2.3179,
+  "realized_pnl_usd": 4.31,
   "release_name": "10U天穹 V6.0",
   "reserve_wallet_masked": "Agir…pMmh",
   "sol_domain_milestone": {
-    "current_usd": 102.34,
+    "current_usd": 103.02,
     "reached": false,
     "status": "deferred_until_120u",
     "target_usd": 120.0
@@ -68,12 +68,21 @@
   "telegraph_bot_guide_url": "https://telegra.ph/%E5%85%8D%E8%B4%B9-Solana--Pumpfun-%E7%BE%A4%E9%98%B2%E9%AA%97%E4%B8%8E%E6%AF%92%E6%B1%A0%E4%BD%93%E6%A3%80%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%AE%89%E8%A3%85%E6%8C%87%E5%8D%97u10-shield-bot-12-18",
   "telegraph_daily_toxic_url": "https://telegra.ph/Solana--Pumpfun-%E9%93%BE%E4%B8%8A%E6%AF%92%E6%B1%A0%E9%81%BF%E5%9D%91%E9%BB%91%E6%A6%9C-2026-12-2010U-%E5%AE%9E%E6%97%B6%E9%A3%8E%E6%8E%A7%E6%8B%A6%E6%88%AA-12-19",
   "telegraph_hub_url": "https://telegra.ph/10U-%E6%88%98%E7%A5%9ESolana-%E9%87%8F%E5%8C%96%E5%85%AC%E5%BC%80%E5%AE%9E%E7%9B%98%E6%9C%88%E8%B4%B9%E8%AE%A2%E9%98%85%E4%B8%8E%E5%85%8D%E8%B4%B9%E6%AF%92%E6%B1%A0%E4%BD%93%E6%A3%80%E6%9C%BA%E5%99%A8%E4%BA%BA-12-18",
-  "today_closed_count": 0,
-  "today_closed_trades": [],
-  "today_pnl_usd": 0,
+  "today_closed_count": 1,
+  "today_closed_trades": [
+    {
+      "close_ts": 1797726757.0,
+      "closed": true,
+      "lane": "V5P",
+      "max_mult": 1.538,
+      "pnl_usd": 0.8559,
+      "symbol": "BabyG"
+    }
+  ],
+  "today_pnl_usd": 0.86,
   "total_withdrawn_usd": 0.0,
   "toxic_ant_bot_24h": 5,
-  "toxic_blocks_24h": 102,
+  "toxic_blocks_24h": 103,
   "toxic_top": [
     {
       "ave_url": "https://ave.ai/token/AsRDTtPK5UiY8y6rjFrGyoJnirLC4VHoDyyZTtbapump-solana",
@@ -100,10 +109,10 @@
       "symbol": "ANY"
     }
   ],
-  "toxic_unique_24h": 70,
-  "updated_sgt": "2026-12-20 08:14",
-  "updated_ts": 1797725649.3,
-  "vault_locked_usd": 0.78,
+  "toxic_unique_24h": 72,
+  "updated_sgt": "2026-12-20 09:14",
+  "updated_ts": 1797729249.5,
+  "vault_locked_usd": 1.01,
   "version": "U10-V6.0",
   "vip_active_seats": 0,
   "vip_max_seats": 9,
@@ -111,6 +120,6 @@
   "vip_status": "reserved",
   "wallet_public": "CTXtPnkUjizVSdaC3QnvKVL69La38AE3sGKTT8LkRZiM",
   "wallet_solscan_url": "https://solscan.io/account/CTXtPnkUjizVSdaC3QnvKVL69La38AE3sGKTT8LkRZiM",
-  "win_rate_pct": 87.5,
-  "wins_total": 7
+  "win_rate_pct": 88.9,
+  "wins_total": 8
 }
