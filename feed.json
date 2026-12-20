@@ -52,6 +52,17 @@
       ]
     },
     {
+      "id": "u10-trend-Bc7KjEZYsECE",
+      "url": "https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-runes-bc7kje.html",
+      "title": "🔴 Trending Solana Audit: $RUNES — HIGH RISK (98/100)",
+      "content_text": "Solana CA: Bc7KjEZYsECE3hRap6srVfdHEDneQtQn1bxQewEUETCH. Instant <1s Telegram scan: https://t.me/u10_shield_bot?start=ca_Bc7KjEZYsECE3hRap6srVfdHEDneQtQn1bxQewEUETCH · Test 1s Group Guard Demo: https://t.me/u10_shield_bot?start=try_json",
+      "tags": [
+        "solana",
+        "audit",
+        "runes"
+      ]
+    },
+    {
       "id": "u10-trend-3rFBrPBDwpxt",
       "url": "https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-nosaas-3rfbrp.html",
       "title": "🔴 Trending Solana Audit: $NOSAAS — HIGH RISK (98/100)",
@@ -74,25 +85,14 @@
       ]
     },
     {
-      "id": "u10-trend-Bc7KjEZYsECE",
-      "url": "https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-runes-bc7kje.html",
-      "title": "🔴 Trending Solana Audit: $RUNES — HIGH RISK (86/100)",
-      "content_text": "Solana CA: Bc7KjEZYsECE3hRap6srVfdHEDneQtQn1bxQewEUETCH. Instant <1s Telegram scan: https://t.me/u10_shield_bot?start=ca_Bc7KjEZYsECE3hRap6srVfdHEDneQtQn1bxQewEUETCH · Test 1s Group Guard Demo: https://t.me/u10_shield_bot?start=try_json",
+      "id": "u10-trend-6mfa9HkjJAKo",
+      "url": "https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-frogboy-6mfa9h.html",
+      "title": "🔴 Trending Solana Audit: $FROGBOY — HIGH RISK (98/100)",
+      "content_text": "Solana CA: 6mfa9HkjJAKo3nBWhyffauGRXw5G1ayAVfyerL96pump. Instant <1s Telegram scan: https://t.me/u10_shield_bot?start=ca_6mfa9HkjJAKo3nBWhyffauGRXw5G1ayAVfyerL96pump · Test 1s Group Guard Demo: https://t.me/u10_shield_bot?start=try_json",
       "tags": [
         "solana",
         "audit",
-        "runes"
-      ]
-    },
-    {
-      "id": "u10-trend-8QDZr3GrfCaw",
-      "url": "https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-flywheel-8qdzr3.html",
-      "title": "🔴 Trending Solana Audit: $FLYWHEEL — HIGH RISK (98/100)",
-      "content_text": "Solana CA: 8QDZr3GrfCaw1QRdvpqRhYo8aM2B33TsvvF6Xjovpump. Instant <1s Telegram scan: https://t.me/u10_shield_bot?start=ca_8QDZr3GrfCaw1QRdvpqRhYo8aM2B33TsvvF6Xjovpump · Test 1s Group Guard Demo: https://t.me/u10_shield_bot?start=try_json",
-      "tags": [
-        "solana",
-        "audit",
-        "flywheel"
+        "frogboy"
       ]
     }
   ]
