@@ -43,23 +43,12 @@
     {
       "id": "u10-trend-GF3XUJD3cCBj",
       "url": "https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-claudnt-gf3xuj.html",
-      "title": "🟢 Trending Solana Audit: $CLAUDNT — CLEANER POOL (24/100)",
+      "title": "🟡 Trending Solana Audit: $CLAUDNT — CAUTION (42/100)",
       "content_text": "Solana CA: GF3XUJD3cCBjBW48mC9m6sNfYGjBHDaPFG9Ae6yWpump. Instant <1s Telegram scan: https://t.me/u10_shield_bot?start=ca_GF3XUJD3cCBjBW48mC9m6sNfYGjBHDaPFG9Ae6yWpump · Test 1s Group Guard Demo: https://t.me/u10_shield_bot?start=try_json",
       "tags": [
         "solana",
         "audit",
         "claudnt"
-      ]
-    },
-    {
-      "id": "u10-trend-EyA6CRknJtAA",
-      "url": "https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-santana-eya6cr.html",
-      "title": "🔴 Trending Solana Audit: $SANTANA — HIGH RISK (80/100)",
-      "content_text": "Solana CA: EyA6CRknJtAASQnP4U3Kst2KoxQpSzcYfvzygGYopump. Instant <1s Telegram scan: https://t.me/u10_shield_bot?start=ca_EyA6CRknJtAASQnP4U3Kst2KoxQpSzcYfvzygGYopump · Test 1s Group Guard Demo: https://t.me/u10_shield_bot?start=try_json",
-      "tags": [
-        "solana",
-        "audit",
-        "santana"
       ]
     },
     {
@@ -74,6 +63,17 @@
       ]
     },
     {
+      "id": "u10-trend-EyA6CRknJtAA",
+      "url": "https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-santana-eya6cr.html",
+      "title": "🔴 Trending Solana Audit: $SANTANA — HIGH RISK (80/100)",
+      "content_text": "Solana CA: EyA6CRknJtAASQnP4U3Kst2KoxQpSzcYfvzygGYopump. Instant <1s Telegram scan: https://t.me/u10_shield_bot?start=ca_EyA6CRknJtAASQnP4U3Kst2KoxQpSzcYfvzygGYopump · Test 1s Group Guard Demo: https://t.me/u10_shield_bot?start=try_json",
+      "tags": [
+        "solana",
+        "audit",
+        "santana"
+      ]
+    },
+    {
       "id": "u10-trend-C4KLpyAgKL65",
       "url": "https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-eopt-c4klpy.html",
       "title": "🟡 Trending Solana Audit: $EOPT — CAUTION (42/100)",
@@ -85,14 +85,14 @@
       ]
     },
     {
-      "id": "u10-trend-HaYVwAmXZbzB",
-      "url": "https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-donut-hayvwa.html",
-      "title": "🟡 Trending Solana Audit: $DONUT — CAUTION (49/100)",
-      "content_text": "Solana CA: HaYVwAmXZbzBNSGTttk5M7kfx8wfA2mXPX1egXXrpump. Instant <1s Telegram scan: https://t.me/u10_shield_bot?start=ca_HaYVwAmXZbzBNSGTttk5M7kfx8wfA2mXPX1egXXrpump · Test 1s Group Guard Demo: https://t.me/u10_shield_bot?start=try_json",
+      "id": "u10-trend-7CoHYmreUpTL",
+      "url": "https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-santarally-7cohym.html",
+      "title": "🟢 Trending Solana Audit: $SANTARALLY — CLEANER POOL (24/100)",
+      "content_text": "Solana CA: 7CoHYmreUpTLEL4Sif2AU72gk21UMeSGQnaYaxRUpump. Instant <1s Telegram scan: https://t.me/u10_shield_bot?start=ca_7CoHYmreUpTLEL4Sif2AU72gk21UMeSGQnaYaxRUpump · Test 1s Group Guard Demo: https://t.me/u10_shield_bot?start=try_json",
       "tags": [
         "solana",
         "audit",
-        "donut"
+        "santarally"
       ]
     }
   ]
