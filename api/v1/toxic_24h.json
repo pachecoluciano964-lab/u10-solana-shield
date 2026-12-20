@@ -1,5 +1,5 @@
 {
-  "ant_bot_blocks_24h": 1,
+  "ant_bot_blocks_24h": 0,
   "can_execute": false,
   "channel_url": "https://t.me/u10_lab",
   "top": [
@@ -28,8 +28,8 @@
       "symbol": "Wochi"
     }
   ],
-  "total_blocks_24h": 106,
-  "unique_tokens_24h": 83,
-  "updated_sgt": "2026-12-21 02:32",
+  "total_blocks_24h": 104,
+  "unique_tokens_24h": 82,
+  "updated_sgt": "2026-12-21 02:59",
   "version": "U10-V6.0"
 }
