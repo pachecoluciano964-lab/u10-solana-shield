@@ -1,10 +1,10 @@
 {
   "active_cap_usd": 600.0,
-  "active_equity_usd": 102.05,
+  "active_equity_usd": 103.44,
   "best_mult_total": 1.56,
   "can_execute": false,
   "challenge_day": 5,
-  "closed_trades_total": 11,
+  "closed_trades_total": 12,
   "expansion_engines": {
     "probe_stake_usd": 1.0,
     "probe_status": "ok",
@@ -37,6 +37,19 @@
   "flywheel_label": "B档冲刺3.5/8.5U · 25% 新高锁利",
   "ge3x_bulls_total": 0,
   "latest_cases": [
+    {
+      "article_url": "https://pachecoluciano964-lab.github.io/u10-solana-shield/articles/case-anthropic-20261221.html",
+      "badge_en": "dodged -76% rug",
+      "badge_zh": "逃顶躲-76%核弹",
+      "case_type": "escape_before_rug",
+      "hook_zh": "$Anthropic 实盘 +1.48U (+42.6%) 精准清仓，2 分钟后暴跌 -76%（池子抽干至 $1791）",
+      "pnl_usd": 1.478,
+      "roi_pct": 42.6,
+      "slug": "case-anthropic-20261221",
+      "symbol": "Anthropic",
+      "telegraph_url": "https://telegra.ph/%E5%AE%9E%E6%88%98%E5%A4%8D%E7%9B%98Anthropic-%E5%AE%9E%E7%9B%98%E5%87%80%E8%B5%9A-426-%E7%B2%BE%E5%87%86%E6%B8%85%E4%BB%932-%E5%88%86%E9%92%9F%E5%90%8E%E6%9A%B4%E8%B7%8C--76-%E6%B1%A0%E5%AD%90%E5%BD%92%E9%9B%B6-12-21",
+      "title_zh": "实战复盘｜$Anthropic 实盘净赚 +42.6% 精准清仓，2 分钟后暴跌 -76% 池子归零！"
+    },
     {
       "article_url": "https://pachecoluciano964-lab.github.io/u10-solana-shield/articles/case-babyg-20261220.html",
       "badge_en": "precision top-take (+37.1%)",
@@ -98,13 +111,13 @@
   ],
   "losses_total": 2,
   "max_drawdown_pct": 1.26,
-  "open_trades_now": 1,
-  "raw_scale": 3.4687,
-  "realized_pnl_usd": 3.25,
+  "open_trades_now": 0,
+  "raw_scale": 3.5158,
+  "realized_pnl_usd": 4.73,
   "release_name": "10U天穹 V6.0",
   "reserve_wallet_masked": "Agir…pMmh",
   "sol_domain_milestone": {
-    "current_usd": 102.05,
+    "current_usd": 103.44,
     "reached": false,
     "status": "deferred_until_120u",
     "target_usd": 120.0
@@ -112,7 +125,7 @@
   "telegraph_bot_guide_url": "https://telegra.ph/%E5%85%8D%E8%B4%B9-Solana--Pumpfun-%E7%BE%A4%E9%98%B2%E9%AA%97%E4%B8%8E%E6%AF%92%E6%B1%A0%E4%BD%93%E6%A3%80%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%AE%89%E8%A3%85%E6%8C%87%E5%8D%97u10-shield-bot-12-18",
   "telegraph_daily_toxic_url": "https://telegra.ph/Solana--Pumpfun-%E9%93%BE%E4%B8%8A%E6%AF%92%E6%B1%A0%E9%81%BF%E5%9D%91%E9%BB%91%E6%A6%9C-2026-12-2110U-%E5%AE%9E%E6%97%B6%E9%A3%8E%E6%8E%A7%E6%8B%A6%E6%88%AA-12-20",
   "telegraph_hub_url": "https://telegra.ph/10U-%E6%88%98%E7%A5%9ESolana-%E9%87%8F%E5%8C%96%E5%85%AC%E5%BC%80%E5%AE%9E%E7%9B%98%E6%9C%88%E8%B4%B9%E8%AE%A2%E9%98%85%E4%B8%8E%E5%85%8D%E8%B4%B9%E6%AF%92%E6%B1%A0%E4%BD%93%E6%A3%80%E6%9C%BA%E5%99%A8%E4%BA%BA-12-18",
-  "today_closed_count": 2,
+  "today_closed_count": 3,
   "today_closed_trades": [
     {
       "close_ts": 1797783685.0,
@@ -129,12 +142,20 @@
       "max_mult": 1.086,
       "pnl_usd": 0.2532,
       "symbol": "LORE"
+    },
+    {
+      "close_ts": 1797839476.0,
+      "closed": true,
+      "lane": "S4",
+      "max_mult": 1.505,
+      "pnl_usd": 1.4778,
+      "symbol": "Anthropic"
     }
   ],
-  "today_pnl_usd": -1.06,
+  "today_pnl_usd": 0.42,
   "total_withdrawn_usd": 0.0,
   "toxic_ant_bot_24h": 2,
-  "toxic_blocks_24h": 121,
+  "toxic_blocks_24h": 119,
   "toxic_top": [
     {
       "ave_url": "https://ave.ai/token/982mRGgvnvTLgrJ7aLdHPUkgT9axNiX8HWD92LM7ETCH-solana",
@@ -161,10 +182,10 @@
       "symbol": "KISS"
     }
   ],
-  "toxic_unique_24h": 84,
-  "updated_sgt": "2026-12-21 15:29",
-  "updated_ts": 1797838149.7,
-  "vault_locked_usd": 1.01,
+  "toxic_unique_24h": 82,
+  "updated_sgt": "2026-12-21 16:02",
+  "updated_ts": 1797840129.8,
+  "vault_locked_usd": 1.15,
   "version": "U10-V6.0",
   "vip_active_seats": 0,
   "vip_max_seats": 20,
@@ -231,6 +252,6 @@
   "vip_status": "open",
   "wallet_public": "CTXtPnkUjizVSdaC3QnvKVL69La38AE3sGKTT8LkRZiM",
   "wallet_solscan_url": "https://solscan.io/account/CTXtPnkUjizVSdaC3QnvKVL69La38AE3sGKTT8LkRZiM",
-  "win_rate_pct": 81.8,
-  "wins_total": 9
+  "win_rate_pct": 83.3,
+  "wins_total": 10
 }
