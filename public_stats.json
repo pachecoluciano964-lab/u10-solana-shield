@@ -134,7 +134,7 @@
   "today_pnl_usd": -1.06,
   "total_withdrawn_usd": 0.0,
   "toxic_ant_bot_24h": 2,
-  "toxic_blocks_24h": 111,
+  "toxic_blocks_24h": 114,
   "toxic_top": [
     {
       "ave_url": "https://ave.ai/token/DeSpDvi6sZBgS1mtrZBFVohxcGWN5dT14zaa2cuhpump-solana",
@@ -161,9 +161,9 @@
       "symbol": "Wochi"
     }
   ],
-  "toxic_unique_24h": 78,
-  "updated_sgt": "2026-12-21 12:32",
-  "updated_ts": 1797827529.3,
+  "toxic_unique_24h": 81,
+  "updated_sgt": "2026-12-21 12:59",
+  "updated_ts": 1797829149.4,
   "vault_locked_usd": 1.01,
   "version": "U10-V6.0",
   "vip_active_seats": 0,
