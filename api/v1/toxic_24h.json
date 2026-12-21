@@ -5,7 +5,7 @@
   "top": [
     {
       "ave_url": "https://ave.ai/token/F9Vf9dVjicYLocwzeANz9f3S5yXtZ8Hw8TnT5kjQpump-solana",
-      "evidence": "Bot 34.9%",
+      "evidence": "Bot 34.9%·98%刷量",
       "kind": "机器人盘",
       "mint": "F9Vf9dVjicYLocwzeANz9f3S5yXtZ8Hw8TnT5kjQpump",
       "pump_url": "https://pump.fun/coin/F9Vf9dVjicYLocwzeANz9f3S5yXtZ8Hw8TnT5kjQpump",
@@ -13,7 +13,7 @@
     },
     {
       "ave_url": "https://ave.ai/token/JA1uNPm5Fc6VDaAaEU8H1Unx8UgaUt6AJJMLku8rB3s6-solana",
-      "evidence": "高点跌91%·Bot42%·99%刷量·发200364币",
+      "evidence": "高点跌91%·Bot42%·发200369币",
       "kind": "毕业腰斩",
       "mint": "JA1uNPm5Fc6VDaAaEU8H1Unx8UgaUt6AJJMLku8rB3s6",
       "pump_url": "https://pump.fun/coin/JA1uNPm5Fc6VDaAaEU8H1Unx8UgaUt6AJJMLku8rB3s6",
@@ -21,15 +21,15 @@
     },
     {
       "ave_url": "https://ave.ai/token/uJi4Sp98JQHmh3seihHrFA8Rh4ViKXuMnxgKjTapump-solana",
-      "evidence": "Bot 33.3%·98%刷量",
+      "evidence": "Bot 33.3%·100%刷量",
       "kind": "机器人盘",
       "mint": "uJi4Sp98JQHmh3seihHrFA8Rh4ViKXuMnxgKjTapump",
       "pump_url": "https://pump.fun/coin/uJi4Sp98JQHmh3seihHrFA8Rh4ViKXuMnxgKjTapump",
       "symbol": "SHIBMAS"
     }
   ],
-  "total_blocks_24h": 121,
-  "unique_tokens_24h": 78,
-  "updated_sgt": "2026-12-22 05:14",
+  "total_blocks_24h": 124,
+  "unique_tokens_24h": 79,
+  "updated_sgt": "2026-12-22 05:38",
   "version": "U10-V6.0"
 }
