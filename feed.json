@@ -8,8 +8,8 @@
     {
       "id": "u10-toxic-2026-12-21",
       "url": "https://pachecoluciano964-lab.github.io/u10-solana-shield/toxic.html",
-      "title": "🚨 U10 Aegis V6.0 Solana 24h Blocked Toxic Pools (82 Flagged / 118 Hits)",
-      "content_text": "Live 24h Solana & Pump.fun toxic pool interceptions: 82 unique tokens (118 blocks). Test 1s Zero-Collision Rug Guard Demo in DM: https://t.me/u10_shield_bot?start=try_json",
+      "title": "🚨 U10 Aegis V6.0 Solana 24h Blocked Toxic Pools (84 Flagged / 121 Hits)",
+      "content_text": "Live 24h Solana & Pump.fun toxic pool interceptions: 84 unique tokens (121 blocks). Test 1s Zero-Collision Rug Guard Demo in DM: https://t.me/u10_shield_bot?start=try_json",
       "tags": [
         "solana",
         "pumpfun",
@@ -30,9 +30,20 @@
       ]
     },
     {
+      "id": "u10-trend-BRCgfoHZxkqc",
+      "url": "https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-misanthropic-brcgfo.html",
+      "title": "🟢 Trending Solana Audit: $MISANTHROPIC — CLEANER POOL (12/100)",
+      "content_text": "Solana CA: BRCgfoHZxkqcayiL9BBCmPZp7sGCYRWJMBg5xKehpump. Instant <1s Telegram scan: https://t.me/u10_shield_bot?start=ca_BRCgfoHZxkqcayiL9BBCmPZp7sGCYRWJMBg5xKehpump · Test 1s Group Guard Demo: https://t.me/u10_shield_bot?start=try_json",
+      "tags": [
+        "solana",
+        "audit",
+        "misanthropic"
+      ]
+    },
+    {
       "id": "u10-trend-6mfa9HkjJAKo",
       "url": "https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-frogboy-6mfa9h.html",
-      "title": "🔴 Trending Solana Audit: $FROGBOY — HIGH RISK (98/100)",
+      "title": "🔴 Trending Solana Audit: $FROGBOY — HIGH RISK (74/100)",
       "content_text": "Solana CA: 6mfa9HkjJAKo3nBWhyffauGRXw5G1ayAVfyerL96pump. Instant <1s Telegram scan: https://t.me/u10_shield_bot?start=ca_6mfa9HkjJAKo3nBWhyffauGRXw5G1ayAVfyerL96pump · Test 1s Group Guard Demo: https://t.me/u10_shield_bot?start=try_json",
       "tags": [
         "solana",
@@ -63,6 +74,17 @@
       ]
     },
     {
+      "id": "u10-trend-2Qy95bnh9fSf",
+      "url": "https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-spepe-2qy95b.html",
+      "title": "🟢 Trending Solana Audit: $SPEPE — CLEANER POOL (12/100)",
+      "content_text": "Solana CA: 2Qy95bnh9fSfLLpdA7bF9yjL2LWoMYzJWz8LSbiLpump. Instant <1s Telegram scan: https://t.me/u10_shield_bot?start=ca_2Qy95bnh9fSfLLpdA7bF9yjL2LWoMYzJWz8LSbiLpump · Test 1s Group Guard Demo: https://t.me/u10_shield_bot?start=try_json",
+      "tags": [
+        "solana",
+        "audit",
+        "spepe"
+      ]
+    },
+    {
       "id": "u10-trend-4eJtsex8gPGA",
       "url": "https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-fuckdario-4ejtse.html",
       "title": "🔴 Trending Solana Audit: $FUCKDARIO — HIGH RISK (67/100)",
@@ -71,28 +93,6 @@
         "solana",
         "audit",
         "fuckdario"
-      ]
-    },
-    {
-      "id": "u10-trend-37un1jTQkUjw",
-      "url": "https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-anima-37un1j.html",
-      "title": "🔴 Trending Solana Audit: $ANIMA — HIGH RISK (98/100)",
-      "content_text": "Solana CA: 37un1jTQkUjwYgc34Q2W8wrv6fWKSDBQY11Y4aMsjPLF. Instant <1s Telegram scan: https://t.me/u10_shield_bot?start=ca_37un1jTQkUjwYgc34Q2W8wrv6fWKSDBQY11Y4aMsjPLF · Test 1s Group Guard Demo: https://t.me/u10_shield_bot?start=try_json",
-      "tags": [
-        "solana",
-        "audit",
-        "anima"
-      ]
-    },
-    {
-      "id": "u10-trend-AKbtu4RFj7wY",
-      "url": "https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-swan-akbtu4.html",
-      "title": "🔴 Trending Solana Audit: $SWAN — HIGH RISK (98/100)",
-      "content_text": "Solana CA: AKbtu4RFj7wYHEN6oGC1DTBEdCasbcpJzZSF7pW3pump. Instant <1s Telegram scan: https://t.me/u10_shield_bot?start=ca_AKbtu4RFj7wYHEN6oGC1DTBEdCasbcpJzZSF7pW3pump · Test 1s Group Guard Demo: https://t.me/u10_shield_bot?start=try_json",
-      "tags": [
-        "solana",
-        "audit",
-        "swan"
       ]
     }
   ]

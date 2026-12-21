@@ -98,7 +98,7 @@
   ],
   "losses_total": 2,
   "max_drawdown_pct": 1.26,
-  "open_trades_now": 0,
+  "open_trades_now": 1,
   "raw_scale": 3.4687,
   "realized_pnl_usd": 3.25,
   "release_name": "10U天穹 V6.0",
@@ -134,11 +134,11 @@
   "today_pnl_usd": -1.06,
   "total_withdrawn_usd": 0.0,
   "toxic_ant_bot_24h": 2,
-  "toxic_blocks_24h": 118,
+  "toxic_blocks_24h": 121,
   "toxic_top": [
     {
       "ave_url": "https://ave.ai/token/982mRGgvnvTLgrJ7aLdHPUkgT9axNiX8HWD92LM7ETCH-solana",
-      "evidence": "Bot 47.7%·94%刷量",
+      "evidence": "Bot 47.7%",
       "kind": "机器人盘",
       "mint": "982mRGgvnvTLgrJ7aLdHPUkgT9axNiX8HWD92LM7ETCH",
       "pump_url": "https://pump.fun/coin/982mRGgvnvTLgrJ7aLdHPUkgT9axNiX8HWD92LM7ETCH",
@@ -161,9 +161,9 @@
       "symbol": "KISS"
     }
   ],
-  "toxic_unique_24h": 82,
-  "updated_sgt": "2026-12-21 14:38",
-  "updated_ts": 1797835089.6,
+  "toxic_unique_24h": 84,
+  "updated_sgt": "2026-12-21 15:29",
+  "updated_ts": 1797838149.7,
   "vault_locked_usd": 1.01,
   "version": "U10-V6.0",
   "vip_active_seats": 0,
