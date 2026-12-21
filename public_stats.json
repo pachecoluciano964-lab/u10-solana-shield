@@ -42,6 +42,18 @@
   "flywheel_active": true,
   "flywheel_label": "B档冲刺3.5/8.5U · 25% 新高锁利",
   "ge3x_bulls_total": 0,
+  "growth_ab": {
+    "web_hero_cta": {
+      "challenger": "B",
+      "challenger_cta_en": "🚀 Free 48h Anti-Rug Radar (83% Live Solscan WR)",
+      "challenger_cta_zh": "🚀 免费白用 48h 排雷雷达（实盘 83% 胜率可验）",
+      "champion": "A",
+      "champion_cta_en": "🎁 Claim Free 48h S1 Radar Trial (1x · $0)",
+      "champion_cta_zh": "🎁 免费领 48h S1 雷达体验（0押金）",
+      "experiment_id": "web_hero_cta",
+      "split_pct": 50
+    }
+  },
   "latest_cases": [
     {
       "article_url": "https://pachecoluciano964-lab.github.io/u10-solana-shield/articles/case-anthropic-20261221.html",
@@ -139,20 +151,20 @@
   "toxic_blocks_24h": 135,
   "toxic_top": [
     {
+      "ave_url": "https://ave.ai/token/Eu44uSXA3FFqFgZubefbHUP9qqesEz2cY4tiTZ5Qpump-solana",
+      "evidence": "高点跌93%·Bot31%·92%刷量",
+      "kind": "毕业腰斩",
+      "mint": "Eu44uSXA3FFqFgZubefbHUP9qqesEz2cY4tiTZ5Qpump",
+      "pump_url": "https://pump.fun/coin/Eu44uSXA3FFqFgZubefbHUP9qqesEz2cY4tiTZ5Qpump",
+      "symbol": "QBIT"
+    },
+    {
       "ave_url": "https://ave.ai/token/uJi4Sp98JQHmh3seihHrFA8Rh4ViKXuMnxgKjTapump-solana",
       "evidence": "Bot 33.3%·100%刷量",
       "kind": "机器人盘",
       "mint": "uJi4Sp98JQHmh3seihHrFA8Rh4ViKXuMnxgKjTapump",
       "pump_url": "https://pump.fun/coin/uJi4Sp98JQHmh3seihHrFA8Rh4ViKXuMnxgKjTapump",
       "symbol": "SHIBMAS"
-    },
-    {
-      "ave_url": "https://ave.ai/token/Eu44uSXA3FFqFgZubefbHUP9qqesEz2cY4tiTZ5Qpump-solana",
-      "evidence": "高点跌88%·Bot31%·95%刷量",
-      "kind": "毕业腰斩",
-      "mint": "Eu44uSXA3FFqFgZubefbHUP9qqesEz2cY4tiTZ5Qpump",
-      "pump_url": "https://pump.fun/coin/Eu44uSXA3FFqFgZubefbHUP9qqesEz2cY4tiTZ5Qpump",
-      "symbol": "QBIT"
     },
     {
       "ave_url": "https://ave.ai/token/5JdLcZ8FFhNyWU7LYt5ziDJyyXxvnhEGLDXpj3yPpump-solana",
@@ -163,15 +175,21 @@
       "symbol": "WoW"
     }
   ],
-  "toxic_unique_24h": 93,
-  "updated_sgt": "2026-12-22 00:38",
-  "updated_ts": 1797871090.2,
+  "toxic_unique_24h": 92,
+  "updated_sgt": "2026-12-22 00:59",
+  "updated_ts": 1797872350.3,
   "vault_locked_usd": 1.15,
   "version": "U10-V6.0",
   "vip_active_seats": 0,
   "vip_max_seats": 20,
   "vip_min_pool_liq_usd": 25000.0,
   "vip_slots": {
+    "batched_release": {
+      "active_batch": "genesis",
+      "early_unlocked": false,
+      "genesis_unlocked": true,
+      "std_unlocked": false
+    },
     "early": {
       "active": 0,
       "cap": 5,
@@ -185,26 +203,43 @@
         "#008"
       ],
       "price_usd": 169,
-      "range": "004–008"
+      "range": "004–008",
+      "reserved_seats": [],
+      "unlocked": false
     },
     "genesis": {
       "active": 0,
       "cap": 3,
-      "left": 3,
-      "next_seat": "#001",
+      "left": 2,
+      "next_seat": "#002",
       "open_seats": [
-        "#001",
         "#002",
         "#003"
       ],
       "price_usd": 69,
-      "range": "001–003"
+      "public_cap": 2,
+      "range": "001–003",
+      "reserved_seats": [
+        "#001"
+      ],
+      "unlocked": true
     },
     "max_total": 20,
     "next_open_plan_id": "vip_genesis_mo",
     "next_open_price_usd": 69.0,
-    "next_open_seat": "#001",
+    "next_open_seat": "#002",
     "next_open_tier": "创世破冰席",
+    "paid_active": 0,
+    "seat_000_anchor": {
+      "label_en": "Official Seat #000 Live Proof (Solscan)",
+      "label_zh": "官方主实盘席位（Solscan 实时可查）",
+      "seat": "#000",
+      "status": "live"
+    },
+    "seed_partner_active": 0,
+    "seed_reserved_seats": [
+      "#001"
+    ],
     "std": {
       "active": 0,
       "cap": 12,
@@ -225,10 +260,14 @@
         "#020"
       ],
       "price_usd": 269,
-      "range": "009–020"
+      "range": "009–020",
+      "reserved_seats": [],
+      "unlocked": false
     },
     "total_active": 0,
-    "total_left": 20
+    "total_left": 19,
+    "trial7_usd": 29,
+    "vip_batched_display": true
   },
   "vip_status": "open",
   "wallet_public": "CTXtPnkUjizVSdaC3QnvKVL69La38AE3sGKTT8LkRZiM",
