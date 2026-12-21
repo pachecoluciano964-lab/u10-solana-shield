@@ -147,14 +147,14 @@
       "probe_stake_usd": 1.0,
       "probe_status": "ok",
       "t4_non_pump": {
-        "buys": 2,
+        "buys": 3,
         "days_collected": 3,
         "locked_pnl_usd": 0.4456,
         "mode": "1U_live_probe+8gate",
-        "open": 1,
+        "open": 2,
         "pnl_usd": 0.4456,
-        "total_pnl_usd": 0.2131,
-        "unique_spl_mints": 68
+        "total_pnl_usd": 0.0858,
+        "unique_spl_mints": 82
       },
       "t5_second_wave": {
         "buys": 0,
@@ -299,11 +299,11 @@
     "today_pnl_usd": 0.42,
     "total_withdrawn_usd": 0.0,
     "toxic_ant_bot_24h": 2,
-    "toxic_blocks_24h": 129,
+    "toxic_blocks_24h": 131,
     "toxic_top": [
       {
         "ave_url": "https://ave.ai/token/5JdLcZ8FFhNyWU7LYt5ziDJyyXxvnhEGLDXpj3yPpump-solana",
-        "evidence": "高点跌89%·Bot72%·98%刷量·发435币",
+        "evidence": "高点跌89%·Bot72%·发435币",
         "kind": "毕业腰斩",
         "mint": "5JdLcZ8FFhNyWU7LYt5ziDJyyXxvnhEGLDXpj3yPpump",
         "pump_url": "https://pump.fun/coin/5JdLcZ8FFhNyWU7LYt5ziDJyyXxvnhEGLDXpj3yPpump",
@@ -311,7 +311,7 @@
       },
       {
         "ave_url": "https://ave.ai/token/HC3DC4b86h1ar1nJMBrfH8uWk8kbmRxoGEcAafC1pump-solana",
-        "evidence": "Bot 49.4%·96%刷量·发77币",
+        "evidence": "Bot 49.4%·93%刷量·发77币",
         "kind": "机器人盘",
         "mint": "HC3DC4b86h1ar1nJMBrfH8uWk8kbmRxoGEcAafC1pump",
         "pump_url": "https://pump.fun/coin/HC3DC4b86h1ar1nJMBrfH8uWk8kbmRxoGEcAafC1pump",
@@ -326,9 +326,9 @@
         "symbol": "RUNEY"
       }
     ],
-    "toxic_unique_24h": 87,
-    "updated_sgt": "2026-12-21 21:44",
-    "updated_ts": 1797860649.8,
+    "toxic_unique_24h": 89,
+    "updated_sgt": "2026-12-21 22:32",
+    "updated_ts": 1797863529.9,
     "vault_locked_usd": 1.15,
     "version": "U10-V6.0",
     "vip_active_seats": 0,
@@ -406,7 +406,7 @@
     "top": [
       {
         "ave_url": "https://ave.ai/token/5JdLcZ8FFhNyWU7LYt5ziDJyyXxvnhEGLDXpj3yPpump-solana",
-        "evidence": "高点跌89%·Bot72%·98%刷量·发435币",
+        "evidence": "高点跌89%·Bot72%·发435币",
         "kind": "毕业腰斩",
         "mint": "5JdLcZ8FFhNyWU7LYt5ziDJyyXxvnhEGLDXpj3yPpump",
         "pump_url": "https://pump.fun/coin/5JdLcZ8FFhNyWU7LYt5ziDJyyXxvnhEGLDXpj3yPpump",
@@ -414,7 +414,7 @@
       },
       {
         "ave_url": "https://ave.ai/token/HC3DC4b86h1ar1nJMBrfH8uWk8kbmRxoGEcAafC1pump-solana",
-        "evidence": "Bot 49.4%·96%刷量·发77币",
+        "evidence": "Bot 49.4%·93%刷量·发77币",
         "kind": "机器人盘",
         "mint": "HC3DC4b86h1ar1nJMBrfH8uWk8kbmRxoGEcAafC1pump",
         "pump_url": "https://pump.fun/coin/HC3DC4b86h1ar1nJMBrfH8uWk8kbmRxoGEcAafC1pump",
@@ -429,9 +429,9 @@
         "symbol": "RUNEY"
       }
     ],
-    "total_blocks_24h": 129,
-    "unique_tokens_24h": 87,
-    "updated_sgt": "2026-12-21 21:44",
+    "total_blocks_24h": 131,
+    "unique_tokens_24h": 89,
+    "updated_sgt": "2026-12-21 22:32",
     "version": "U10-V6.0"
   },
   "version": "U10-V6.0"
