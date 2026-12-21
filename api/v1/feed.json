@@ -149,11 +149,11 @@
       "t4_non_pump": {
         "buys": 3,
         "days_collected": 3,
-        "locked_pnl_usd": 0.4456,
+        "locked_pnl_usd": 0.0108,
         "mode": "1U_live_probe+8gate",
-        "open": 2,
-        "pnl_usd": 0.4456,
-        "total_pnl_usd": 0.2811,
+        "open": 1,
+        "pnl_usd": 0.0108,
+        "total_pnl_usd": -0.2595,
         "unique_spl_mints": 82
       },
       "t5_second_wave": {
@@ -299,7 +299,7 @@
     "today_pnl_usd": 0.42,
     "total_withdrawn_usd": 0.0,
     "toxic_ant_bot_24h": 2,
-    "toxic_blocks_24h": 130,
+    "toxic_blocks_24h": 133,
     "toxic_top": [
       {
         "ave_url": "https://ave.ai/token/5JdLcZ8FFhNyWU7LYt5ziDJyyXxvnhEGLDXpj3yPpump-solana",
@@ -326,9 +326,9 @@
         "symbol": "RUNEY"
       }
     ],
-    "toxic_unique_24h": 89,
-    "updated_sgt": "2026-12-21 22:59",
-    "updated_ts": 1797865150.0,
+    "toxic_unique_24h": 92,
+    "updated_sgt": "2026-12-21 23:23",
+    "updated_ts": 1797866590.0,
     "vault_locked_usd": 1.15,
     "version": "U10-V6.0",
     "vip_active_seats": 0,
@@ -429,9 +429,9 @@
         "symbol": "RUNEY"
       }
     ],
-    "total_blocks_24h": 130,
-    "unique_tokens_24h": 89,
-    "updated_sgt": "2026-12-21 22:59",
+    "total_blocks_24h": 133,
+    "unique_tokens_24h": 92,
+    "updated_sgt": "2026-12-21 23:23",
     "version": "U10-V6.0"
   },
   "version": "U10-V6.0"
