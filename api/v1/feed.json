@@ -112,24 +112,35 @@
       "pump_url": "https://pump.fun/coin/GmccRz2ziSpb1tYyPysMyb7c3LYdAhijoKurpmcypump",
       "symbol": "BRC",
       "token": "GmccRz2ziSpb1tYyPysMyb7c3LYdAhijoKurpmcypump"
+    },
+    {
+      "ave_url": "https://ave.ai/token/A6bx3MwY6VXYDShofgAwnupdbXkpMfyXNhzg7aSHpump-solana",
+      "buy_tx": "https://solscan.io/tx/4LSKr9qpLfeQi7mqHZh1vLhxRBBYE1ij8wAaKxG4E83fCbopMHPR1gMgXeczKyBRs4bz9R8UHXWz5H48T7UHE3Qi",
+      "close_ts": 1797817240.0,
+      "lane": "T1 主卡引擎",
+      "max_mult": 1.086,
+      "pnl_usd": 0.2532,
+      "pump_url": "https://pump.fun/coin/A6bx3MwY6VXYDShofgAwnupdbXkpMfyXNhzg7aSHpump",
+      "symbol": "LORE",
+      "token": "A6bx3MwY6VXYDShofgAwnupdbXkpMfyXNhzg7aSHpump"
     }
   ],
   "stats": {
     "active_cap_usd": 600.0,
-    "active_equity_usd": 101.75,
+    "active_equity_usd": 102.05,
     "best_mult_total": 1.56,
     "can_execute": false,
     "challenge_day": 5,
-    "closed_trades_total": 10,
+    "closed_trades_total": 11,
     "expansion_engines": {
       "probe_stake_usd": 1.0,
       "probe_status": "ok",
       "t4_non_pump": {
         "buys": 0,
-        "days_collected": 2,
+        "days_collected": 3,
         "mode": "1U_live_probe+8gate",
         "pnl_usd": 0.0,
-        "unique_spl_mints": 33
+        "unique_spl_mints": 68
       },
       "t5_second_wave": {
         "buys": 0,
@@ -214,13 +225,13 @@
     ],
     "losses_total": 2,
     "max_drawdown_pct": 1.26,
-    "open_trades_now": 1,
-    "raw_scale": 3.4586,
-    "realized_pnl_usd": 3.0,
+    "open_trades_now": 0,
+    "raw_scale": 3.4687,
+    "realized_pnl_usd": 3.25,
     "release_name": "10U天穹 V6.0",
     "reserve_wallet_masked": "Agir…pMmh",
     "sol_domain_milestone": {
-      "current_usd": 101.75,
+      "current_usd": 102.05,
       "reached": false,
       "status": "deferred_until_120u",
       "target_usd": 120.0
@@ -228,7 +239,7 @@
     "telegraph_bot_guide_url": "https://telegra.ph/%E5%85%8D%E8%B4%B9-Solana--Pumpfun-%E7%BE%A4%E9%98%B2%E9%AA%97%E4%B8%8E%E6%AF%92%E6%B1%A0%E4%BD%93%E6%A3%80%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%AE%89%E8%A3%85%E6%8C%87%E5%8D%97u10-shield-bot-12-18",
     "telegraph_daily_toxic_url": "https://telegra.ph/Solana--Pumpfun-%E9%93%BE%E4%B8%8A%E6%AF%92%E6%B1%A0%E9%81%BF%E5%9D%91%E9%BB%91%E6%A6%9C-2026-12-2110U-%E5%AE%9E%E6%97%B6%E9%A3%8E%E6%8E%A7%E6%8B%A6%E6%88%AA-12-20",
     "telegraph_hub_url": "https://telegra.ph/10U-%E6%88%98%E7%A5%9ESolana-%E9%87%8F%E5%8C%96%E5%85%AC%E5%BC%80%E5%AE%9E%E7%9B%98%E6%9C%88%E8%B4%B9%E8%AE%A2%E9%98%85%E4%B8%8E%E5%85%8D%E8%B4%B9%E6%AF%92%E6%B1%A0%E4%BD%93%E6%A3%80%E6%9C%BA%E5%99%A8%E4%BA%BA-12-18",
-    "today_closed_count": 1,
+    "today_closed_count": 2,
     "today_closed_trades": [
       {
         "close_ts": 1797783685.0,
@@ -237,16 +248,24 @@
         "max_mult": 1.0,
         "pnl_usd": -1.3083,
         "symbol": "BRC"
+      },
+      {
+        "close_ts": 1797817240.0,
+        "closed": true,
+        "lane": "V5P",
+        "max_mult": 1.086,
+        "pnl_usd": 0.2532,
+        "symbol": "LORE"
       }
     ],
-    "today_pnl_usd": -1.31,
+    "today_pnl_usd": -1.06,
     "total_withdrawn_usd": 0.0,
-    "toxic_ant_bot_24h": 1,
-    "toxic_blocks_24h": 101,
+    "toxic_ant_bot_24h": 2,
+    "toxic_blocks_24h": 106,
     "toxic_top": [
       {
         "ave_url": "https://ave.ai/token/DeSpDvi6sZBgS1mtrZBFVohxcGWN5dT14zaa2cuhpump-solana",
-        "evidence": "Bot 55.9%·99%刷量",
+        "evidence": "Bot 55.9%·96%刷量",
         "kind": "机器人盘",
         "mint": "DeSpDvi6sZBgS1mtrZBFVohxcGWN5dT14zaa2cuhpump",
         "pump_url": "https://pump.fun/coin/DeSpDvi6sZBgS1mtrZBFVohxcGWN5dT14zaa2cuhpump",
@@ -269,9 +288,9 @@
         "symbol": "Wochi"
       }
     ],
-    "toxic_unique_24h": 76,
-    "updated_sgt": "2026-12-21 09:38",
-    "updated_ts": 1797817089.8,
+    "toxic_unique_24h": 77,
+    "updated_sgt": "2026-12-21 10:29",
+    "updated_ts": 1797820150.0,
     "vault_locked_usd": 1.01,
     "version": "U10-V6.0",
     "vip_active_seats": 0,
@@ -339,17 +358,17 @@
     "vip_status": "open",
     "wallet_public": "CTXtPnkUjizVSdaC3QnvKVL69La38AE3sGKTT8LkRZiM",
     "wallet_solscan_url": "https://solscan.io/account/CTXtPnkUjizVSdaC3QnvKVL69La38AE3sGKTT8LkRZiM",
-    "win_rate_pct": 80.0,
-    "wins_total": 8
+    "win_rate_pct": 81.8,
+    "wins_total": 9
   },
   "toxic_24h": {
-    "ant_bot_blocks_24h": 1,
+    "ant_bot_blocks_24h": 2,
     "can_execute": false,
     "channel_url": "https://t.me/u10_lab",
     "top": [
       {
         "ave_url": "https://ave.ai/token/DeSpDvi6sZBgS1mtrZBFVohxcGWN5dT14zaa2cuhpump-solana",
-        "evidence": "Bot 55.9%·99%刷量",
+        "evidence": "Bot 55.9%·96%刷量",
         "kind": "机器人盘",
         "mint": "DeSpDvi6sZBgS1mtrZBFVohxcGWN5dT14zaa2cuhpump",
         "pump_url": "https://pump.fun/coin/DeSpDvi6sZBgS1mtrZBFVohxcGWN5dT14zaa2cuhpump",
@@ -372,9 +391,9 @@
         "symbol": "Wochi"
       }
     ],
-    "total_blocks_24h": 101,
-    "unique_tokens_24h": 76,
-    "updated_sgt": "2026-12-21 09:38",
+    "total_blocks_24h": 106,
+    "unique_tokens_24h": 77,
+    "updated_sgt": "2026-12-21 10:29",
     "version": "U10-V6.0"
   },
   "version": "U10-V6.0"
