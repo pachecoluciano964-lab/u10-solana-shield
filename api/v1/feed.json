@@ -147,7 +147,7 @@
       "probe_stake_usd": 1.0,
       "probe_status": "ok",
       "t4_non_pump": {
-        "buys": 0,
+        "buys": 1,
         "days_collected": 3,
         "mode": "1U_live_probe+8gate",
         "pnl_usd": 0.0,
@@ -293,7 +293,7 @@
     "today_pnl_usd": 0.42,
     "total_withdrawn_usd": 0.0,
     "toxic_ant_bot_24h": 2,
-    "toxic_blocks_24h": 126,
+    "toxic_blocks_24h": 127,
     "toxic_top": [
       {
         "ave_url": "https://ave.ai/token/982mRGgvnvTLgrJ7aLdHPUkgT9axNiX8HWD92LM7ETCH-solana",
@@ -320,9 +320,9 @@
         "symbol": "KISS"
       }
     ],
-    "toxic_unique_24h": 85,
-    "updated_sgt": "2026-12-21 17:32",
-    "updated_ts": 1797845530.0,
+    "toxic_unique_24h": 86,
+    "updated_sgt": "2026-12-21 17:59",
+    "updated_ts": 1797847150.1,
     "vault_locked_usd": 1.15,
     "version": "U10-V6.0",
     "vip_active_seats": 0,
@@ -423,9 +423,9 @@
         "symbol": "KISS"
       }
     ],
-    "total_blocks_24h": 126,
-    "unique_tokens_24h": 85,
-    "updated_sgt": "2026-12-21 17:32",
+    "total_blocks_24h": 127,
+    "unique_tokens_24h": 86,
+    "updated_sgt": "2026-12-21 17:59",
     "version": "U10-V6.0"
   },
   "version": "U10-V6.0"
