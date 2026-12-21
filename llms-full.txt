@@ -25,15 +25,15 @@
 - **$Wochi** (`36R11WgPSJFWmGi6XqvB6YcWShyAasNgDSYced8Epump`): 机器人盘 (Bot 58.4%) — Instant re-scan: https://t.me/u10_shield_bot?start=ca_36R11WgPSJFWmGi6XqvB6YcWShyAasNgDSYced8Epump
 - **$GENERATE** (`4Lz4TCwkm1FCSStnEC91YV58UfJjAVYQwWW8WS4PETCH`): 机器人盘 (Bot 47.8%) — Instant re-scan: https://t.me/u10_shield_bot?start=ca_4Lz4TCwkm1FCSStnEC91YV58UfJjAVYQwWW8WS4PETCH
 - **$CL** (`5p5hEvLtjWYgYMeQmQto9FqGoU7AH12LQh6CPhrwpump`): 机器人盘 (Bot 51.5%) — Instant re-scan: https://t.me/u10_shield_bot?start=ca_5p5hEvLtjWYgYMeQmQto9FqGoU7AH12LQh6CPhrwpump
-- **$Timothée** (`8q6YXf92iCDoq55dj58zhsPxiLvY3cfi9wfzFn1Ypump`): 毕业腰斩 (高点跌84%·Bot77%·94%刷量·发504币) — Instant re-scan: https://t.me/u10_shield_bot?start=ca_8q6YXf92iCDoq55dj58zhsPxiLvY3cfi9wfzFn1Ypump
+- **$Timothée** (`8q6YXf92iCDoq55dj58zhsPxiLvY3cfi9wfzFn1Ypump`): 毕业腰斩 (高点跌84%·Bot77%·95%刷量·发504币) — Instant re-scan: https://t.me/u10_shield_bot?start=ca_8q6YXf92iCDoq55dj58zhsPxiLvY3cfi9wfzFn1Ypump
 - **$Grem** (`6RLLf386kpDSMNdNhDVwktqjjAVknh4m7xQ7hhBGpump`): 毕业腰斩 (高点跌83%·Bot62%·发92币) — Instant re-scan: https://t.me/u10_shield_bot?start=ca_6RLLf386kpDSMNdNhDVwktqjjAVknh4m7xQ7hhBGpump
-- **$bork** (`rJk4CABLdUEPtKvEYGZ7b7bnhg1vR61z3qaiBu4pump`): 毕业腰斩 (高点跌81%·Bot50%) — Instant re-scan: https://t.me/u10_shield_bot?start=ca_rJk4CABLdUEPtKvEYGZ7b7bnhg1vR61z3qaiBu4pump
+- **$bork** (`rJk4CABLdUEPtKvEYGZ7b7bnhg1vR61z3qaiBu4pump`): 毕业腰斩 (高点跌81%·Bot44%) — Instant re-scan: https://t.me/u10_shield_bot?start=ca_rJk4CABLdUEPtKvEYGZ7b7bnhg1vR61z3qaiBu4pump
 - **$BETKOIN** (`iFHG2KY1CxqmmsjYww7poGz5RLVXYmLVFXiASU2pump`): 毕业腰斩 (高点跌79%·Bot66%·发96币) — Instant re-scan: https://t.me/u10_shield_bot?start=ca_iFHG2KY1CxqmmsjYww7poGz5RLVXYmLVFXiASU2pump
-- **$EIM1** (`Hp56YGabYso9dFNNbUM8sxBTc6kzt1GkJE7FvjPWpump`): 毕业腰斩 (高点跌73%·Bot61%·99%刷量) — Instant re-scan: https://t.me/u10_shield_bot?start=ca_Hp56YGabYso9dFNNbUM8sxBTc6kzt1GkJE7FvjPWpump
-- **$updog** (`Dyv6cKX4ZDhRxWBc8oYCFBXt11oc9mjn8SGLHygypump`): 毕业腰斩 (高点跌74%·Bot67%·98%刷量·发174币) — Instant re-scan: https://t.me/u10_shield_bot?start=ca_Dyv6cKX4ZDhRxWBc8oYCFBXt11oc9mjn8SGLHygypump
-- **$SO** (`BHLERutKH1b6LGKBF6C6hMCWpR85miWuD5AoL3rQpump`): 毕业腰斩 (高点跌69%·Bot65%·94%刷量·发326币) — Instant re-scan: https://t.me/u10_shield_bot?start=ca_BHLERutKH1b6LGKBF6C6hMCWpR85miWuD5AoL3rQpump
-- **$OPENFACE** (`Er9NvZiLxsS2AHp15esdGd6s7Mbf2Tut9sBWm4AEpump`): 毕业腰斩 (高点跌71%·Bot63%·发73币) — Instant re-scan: https://t.me/u10_shield_bot?start=ca_Er9NvZiLxsS2AHp15esdGd6s7Mbf2Tut9sBWm4AEpump
-- **$neuron** (`75na7a7JFngGw4q2zThgVvpfgjiKkpLrtn36zEDJpump`): 毕业腰斩 (高点跌80%·Bot37%) — Instant re-scan: https://t.me/u10_shield_bot?start=ca_75na7a7JFngGw4q2zThgVvpfgjiKkpLrtn36zEDJpump
+- **$EIM1** (`Hp56YGabYso9dFNNbUM8sxBTc6kzt1GkJE7FvjPWpump`): 毕业腰斩 (高点跌73%·Bot61%) — Instant re-scan: https://t.me/u10_shield_bot?start=ca_Hp56YGabYso9dFNNbUM8sxBTc6kzt1GkJE7FvjPWpump
+- **$updog** (`Dyv6cKX4ZDhRxWBc8oYCFBXt11oc9mjn8SGLHygypump`): 毕业腰斩 (高点跌74%·Bot67%·97%刷量·发174币) — Instant re-scan: https://t.me/u10_shield_bot?start=ca_Dyv6cKX4ZDhRxWBc8oYCFBXt11oc9mjn8SGLHygypump
+- **$SO** (`BHLERutKH1b6LGKBF6C6hMCWpR85miWuD5AoL3rQpump`): 毕业腰斩 (高点跌69%·Bot65%·发326币) — Instant re-scan: https://t.me/u10_shield_bot?start=ca_BHLERutKH1b6LGKBF6C6hMCWpR85miWuD5AoL3rQpump
+- **$OPENFACE** (`Er9NvZiLxsS2AHp15esdGd6s7Mbf2Tut9sBWm4AEpump`): 毕业腰斩 (高点跌71%·Bot39%·发73币) — Instant re-scan: https://t.me/u10_shield_bot?start=ca_Er9NvZiLxsS2AHp15esdGd6s7Mbf2Tut9sBWm4AEpump
+- **$neuron** (`75na7a7JFngGw4q2zThgVvpfgjiKkpLrtn36zEDJpump`): 毕业腰斩 (高点跌80%·Bot29%) — Instant re-scan: https://t.me/u10_shield_bot?start=ca_75na7a7JFngGw4q2zThgVvpfgjiKkpLrtn36zEDJpump
 
 ## Current Hourly Audited Trending Solana Tokens
 
