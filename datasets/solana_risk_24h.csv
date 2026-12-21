@@ -1,50 +1,50 @@
 updated_sgt,source,symbol,mint,verdict,risk_score,bot_pct,wash_vol_pct,dev_mints,evidence
-2026-12-21 09:13,trending_audit,FROGBOY,6mfa9HkjJAKo3nBWhyffauGRXw5G1ayAVfyerL96pump,HIGH RISK,98,46.4,92.9,1,Flagged by 10U Live Anti-Rug Blacklist; Bot Holders 46% (Cabal Risk)
-2026-12-21 09:13,trending_audit,MISANTHROPIC,BRCgfoHZxkqcayiL9BBCmPZp7sGCYRWJMBg5xKehpump,CLEANER POOL,12,,,,Deep liquidity ($62.4K) & no critical RugCheck danger
-2026-12-21 09:13,trending_audit,GOOSE,8ysmkti5zQbEQrFxgXHYXeVNXP83uG7Azbg4BLGtpump,HIGH RISK,98,0.2,99.9,209,100% Wash Vol (Only 0.1% Organic); Serial Dev (209 Mints)
-2026-12-21 09:13,trending_audit,SCLAUDE,7mYmWMVN53AyMfCVTf73W1GKFPyRzVmP7fd6xnxzpump,CLEANER POOL,12,,,,Deep liquidity ($31.3K) & no critical RugCheck danger
-2026-12-21 09:13,trending_audit,DARIOWA,Gw9xJG3sUqYY91bLxv1HubPHQKiEGDd1oqoYiqPDpump,CLEANER POOL,24,,,,Moderate-Low Liquidity ($27.2K)
-2026-12-21 09:13,trending_audit,ETHCH,J3pn2shiyV5hAgHqTTdLGR93LwgAhg9o1VWT54PKUETH,HIGH RISK,86,79.5,93.4,1,Bot Holders 80% (Cabal Risk); 93% Wash Vol (Only 6.6% Organic)
-2026-12-21 09:13,trending_audit,RUNES,Bc7KjEZYsECE3hRap6srVfdHEDneQtQn1bxQewEUETCH,HIGH RISK,98,52.9,93.1,1,Bot Holders 53% (Cabal Risk); 93% Wash Vol (Only 6.9% Organic)
-2026-12-21 09:13,trending_audit,CHEESE,5kMez1eEsZ8FVTaukwrn2vyuGLEXGBCpfK5SRkqPpump,CLEANER POOL,12,,,,Deep liquidity ($32.2K) & no critical RugCheck danger
-2026-12-21 09:13,trending_audit,MOUSE,ERNjroUijM8GBfJThTzxX9Fqhe9j62EuHJXhZRiGpz3i,CLEANER POOL,24,,,,Moderate-Low Liquidity ($15.9K)
-2026-12-21 09:13,trending_audit,PUMPMAS,5wPonZgFnxwxHHvkfzjfrbMS4T1uM5jMCerDk3aqpump,HIGH RISK,80,,,,RugCheck Danger: Low Liquidity; Thin Liquidity ($2.3K)
-2026-12-21 09:13,live_shield_24h,Hoppy,DeSpDvi6sZBgS1mtrZBFVohxcGWN5dT14zaa2cuhpump,BLOCKED,90,,,,Bot 55.9%·99%刷量
-2026-12-21 09:13,live_shield_24h,KISS,BBp1AvSAw6a828LGXPNSh8ogzQR1yr8dLZTHMbBzpump,BLOCKED,90,,,,Bot 67.6%
-2026-12-21 09:13,live_shield_24h,Wochi,36R11WgPSJFWmGi6XqvB6YcWShyAasNgDSYced8Epump,BLOCKED,90,,,,Bot 58.4%
-2026-12-21 09:13,live_shield_24h,GENERATE,4Lz4TCwkm1FCSStnEC91YV58UfJjAVYQwWW8WS4PETCH,BLOCKED,90,,,,Bot 47.8%
-2026-12-21 09:13,live_shield_24h,CL,5p5hEvLtjWYgYMeQmQto9FqGoU7AH12LQh6CPhrwpump,BLOCKED,90,,,,Bot 51.5%
-2026-12-21 09:13,live_shield_24h,canvas,BJiG1kbUbvhmJ1vnkNouG4HPAbpjiyYKxQBbfzJipump,BLOCKED,90,,,,高点跌77%·Bot62%·发97币
-2026-12-21 09:13,live_shield_24h,EIM1,85PRHH3u46AbMake4jLF4rq1zesQaXH5BAoenUzLpump,BLOCKED,90,,,,高点跌67%·Bot64%·97%刷量·发1930币
-2026-12-21 09:13,live_shield_24h,Timothée,F357amVw5QNkU16vshkPmJSAD9zRtFBNmpXVafZypump,BLOCKED,90,,,,高点跌56%·Bot35%·发7022币
-2026-12-21 09:13,live_shield_24h,TSLA1000,E5RXTVEnMx7rezm1YgFo6ZoGacbMfGHRFXLu8PBspump,BLOCKED,90,,,,高点跌88%
-2026-12-21 09:13,live_shield_24h,SUX,3j7u2hHQLf2nfSWxiUCxtc9X9WMQQnqYGhXfjq9LSixM,BLOCKED,90,,,,高点跌53%·Bot44%
-2026-12-21 09:13,live_shield_24h,CHEMO,BQ73megkiVyncsbfvkUG6ajerzUtsi63LZGQ3XEYpump,BLOCKED,90,,,,高点跌86%
-2026-12-21 09:13,live_shield_24h,Imagine,7e2mR8Y6V2h1JY7711BbjAQ2ccgUxY1M8Stn4ygKpump,BLOCKED,90,,,,高点跌85%
-2026-12-21 09:13,live_shield_24h,Bullmas,HjdYCN1NYDuBUEox9XkBqQYLc9kMdiyYM9uqfyeHpump,BLOCKED,90,,,,Rug高危·Bot54%·100%刷量·发26币
-2026-12-21 09:13,live_shield_24h,Monchy,GXD7JcqKMyy87ec1owTekM16wik4eXrPKAUZRYn8pump,BLOCKED,90,,,,高点跌48%·Bot59%·96%刷量
-2026-12-21 09:13,live_shield_24h,ETCHED,DHNZ7NKQbrW1gxpiaxBYWovJA1uZjp6pyFWeAaSEpump,BLOCKED,90,,,,Rug高危·Bot52%·98%刷量·发1116币
-2026-12-21 09:13,live_shield_24h,daughter,EGH7qTewmfWHM9xh6uPugQ5DgL87tjzWez5ZV6Zcpump,BLOCKED,90,,,,高点跌51%·Bot77%·99%刷量·发18566币
-2026-12-21 09:13,live_shield_24h,MATE,AjgAcqCQFyRgXZFBNvsJtbr3PMhcHYViKyt2TPWqpump,BLOCKED,90,,,,高点跌51%·Bot62%
-2026-12-21 09:13,live_shield_24h,Ethch,3VzLxCsjAaq6Vr2fgR4uWdzd29th28vaNWRXxJu3pump,BLOCKED,90,,,,Rug高危·Bot55%·98%刷量·发848币
-2026-12-21 09:13,live_shield_24h,MIMIC,FWjF4NC9E4ekUoPXWAR1jJ7HcEcwhExGDTgC1ytdpump,BLOCKED,90,,,,高点跌80%
-2026-12-21 09:13,live_shield_24h,AIDEN,9G6EdZ9Kz789YtGikT8qRGDsDmBi4Q3yPAKkWtoAiden,BLOCKED,90,,,,Rug高危·Bot51%
-2026-12-21 09:13,live_shield_24h,DECLAUDE,BfKeWTEyDnwz2bhiQjZq2zSFHhghak7AcnrUDFUepump,BLOCKED,90,,,,高点跌80%
-2026-12-21 09:13,live_shield_24h,SOLC,9Dhqtqn6CbMobNBcEZVDD6MUNJjsxdx4RNrtKWAUSoLC,BLOCKED,90,,,,高点跌45%·Bot60%·97%刷量
-2026-12-21 09:13,live_shield_24h,AUTONOMOUS,6WQwF9Yp1qHitTJf3q3qCiMhnEhd5fChyQCq7yftpump,BLOCKED,90,,,,高点跌64%·发2300币
-2026-12-21 09:13,live_shield_24h,Maomi,HuYNEnVQmEotTR6XFCrtZQaTTwcTLaesonekkWMapump,BLOCKED,90,,,,高点跌66%·发3885币
-2026-12-21 09:13,live_shield_24h,MULLIGAN,ELG4Q7ED2AFdSqxZmTX2yVJNcuziGiUUVb5jk9vspump,BLOCKED,90,,,,高点跌77%
-2026-12-21 09:13,live_shield_24h,Croissant,4ntAML5BoXg4QJkem7F8taR74Siz2ZopuqCrygd9pump,BLOCKED,90,,,,回撤>70%·Bot53%·发468币
-2026-12-21 09:13,live_shield_24h,Artcoin,2Sp85b951GztvTXCnco3fPWHckUGCpzmejNRDWkWpump,BLOCKED,90,,,,回撤>70%·Bot57%·发2300币
-2026-12-21 09:13,live_shield_24h,Wanwan,Fm83TBahN7AxUftNQDKegf7kHG7v42TWPJXsuBo6pump,BLOCKED,90,,,,高点跌40%·Bot70%·发7476币
-2026-12-21 09:13,live_shield_24h,Chaser,GXBVNoEgt9p1d5yc5Nji9fmEagZAQ6vpUcbzzMEgpump,BLOCKED,90,,,,回撤>70%·Bot40%·发778币
-2026-12-21 09:13,live_shield_24h,CARDONE,GtXV7VhKv9mnwD3AAPXnQzLpTXJSm8pcqWSmbcjypump,BLOCKED,90,,,,回撤>70%·Bot60%·发3118币
-2026-12-21 09:13,live_shield_24h,FWOGBOY,29555nqsGe26JNdWaZoZ7sUSgJ2GS5h3p2ajAvNjpump,BLOCKED,90,,,,回撤>70%·Bot47%·发288币
-2026-12-21 09:13,live_shield_24h,ARMOR,9nH4LcMHfVDYYdwxv3bfuQ3jDFfh1wewpkqbzKsWETCH,BLOCKED,90,,,,回撤>70%·Bot31%·发200102币
-2026-12-21 09:13,live_shield_24h,NOSAAS,3rFBrPBDwpxtQHsqsvtQCegRWNrpcHPo5RzJWNY9pump,BLOCKED,90,,,,高点跌72%
-2026-12-21 09:13,live_shield_24h,DOGEMAS,DoGeMaSGhwNXEEz1DZzY9V7dm5EQs5dfyb1iPzRjxdGn,BLOCKED,90,,,,高点跌74%
-2026-12-21 09:13,live_shield_24h,3301,GbXQrgXqt7HApdJGAm18RGWWjjDzYmXQ7vxkRMpF33o1,BLOCKED,90,,,,高点跌69%
-2026-12-21 09:13,live_shield_24h,WORK,95mreM9HL2rZnsbLBhMoC54bzAi4tctsAwuFQ386pump,BLOCKED,90,,,,高点跌69%
-2026-12-21 09:13,live_shield_24h,PQC,7TF5JjP7y7nWDK8Hw4VokbusgjrcH9HLxebgJDvEpump,BLOCKED,90,,,,高点跌68%
-2026-12-21 09:13,live_shield_24h,ROTATE,8LaiRf4mnAKjzySzk1VUqfPxpDT89NTLkVLKVmpWpump,BLOCKED,90,,,,高点跌70%
-2026-12-21 09:13,live_shield_24h,BOB,BPhNC1AaVhZYPv3Qjpi3gnhQ5j8Lmb1aLCzjq7k8pump,BLOCKED,90,,,,高点跌52%·Bot27%
+2026-12-21 09:38,trending_audit,FROGBOY,6mfa9HkjJAKo3nBWhyffauGRXw5G1ayAVfyerL96pump,HIGH RISK,98,46.4,94.7,1,Flagged by 10U Live Anti-Rug Blacklist; Bot Holders 46% (Cabal Risk)
+2026-12-21 09:38,trending_audit,MISANTHROPIC,BRCgfoHZxkqcayiL9BBCmPZp7sGCYRWJMBg5xKehpump,CLEANER POOL,12,,,,Deep liquidity ($57.1K) & no critical RugCheck danger
+2026-12-21 09:38,trending_audit,SCLAUDE,7mYmWMVN53AyMfCVTf73W1GKFPyRzVmP7fd6xnxzpump,CLEANER POOL,12,,,,Deep liquidity ($43.0K) & no critical RugCheck danger
+2026-12-21 09:38,trending_audit,DARIOWA,Gw9xJG3sUqYY91bLxv1HubPHQKiEGDd1oqoYiqPDpump,CLEANER POOL,12,,,,Deep liquidity ($34.1K) & no critical RugCheck danger
+2026-12-21 09:38,trending_audit,ETHCH,J3pn2shiyV5hAgHqTTdLGR93LwgAhg9o1VWT54PKUETH,HIGH RISK,86,79.5,93.4,1,Bot Holders 80% (Cabal Risk); 93% Wash Vol (Only 6.6% Organic)
+2026-12-21 09:38,trending_audit,RUNES,Bc7KjEZYsECE3hRap6srVfdHEDneQtQn1bxQewEUETCH,HIGH RISK,98,52.9,93.1,1,Bot Holders 53% (Cabal Risk); 93% Wash Vol (Only 6.9% Organic)
+2026-12-21 09:38,trending_audit,CHEESE,5kMez1eEsZ8FVTaukwrn2vyuGLEXGBCpfK5SRkqPpump,CLEANER POOL,12,,,,Deep liquidity ($37.2K) & no critical RugCheck danger
+2026-12-21 09:38,trending_audit,BUTTHOLE,5TS8b4q7WrTJMUPLZFSGXz4MnAVY5PxHYWFYDsu8pump,HIGH RISK,80,,,,RugCheck Danger: Low Liquidity; Thin Liquidity ($1.3K)
+2026-12-21 09:38,trending_audit,PUMPMAS,5wPonZgFnxwxHHvkfzjfrbMS4T1uM5jMCerDk3aqpump,HIGH RISK,80,,,,RugCheck Danger: Low Liquidity; Thin Liquidity ($1.8K)
+2026-12-21 09:38,trending_audit,FUCKDARIO,4eJtsex8gPGAnZGEPTsNicidwakmaGMeJPfoYHEopump,HIGH RISK,67,,,,RugCheck Warning: Low Liquidity; Thin Liquidity ($5.9K)
+2026-12-21 09:38,live_shield_24h,Hoppy,DeSpDvi6sZBgS1mtrZBFVohxcGWN5dT14zaa2cuhpump,BLOCKED,90,,,,Bot 55.9%·99%刷量
+2026-12-21 09:38,live_shield_24h,KISS,BBp1AvSAw6a828LGXPNSh8ogzQR1yr8dLZTHMbBzpump,BLOCKED,90,,,,Bot 67.6%
+2026-12-21 09:38,live_shield_24h,Wochi,36R11WgPSJFWmGi6XqvB6YcWShyAasNgDSYced8Epump,BLOCKED,90,,,,Bot 58.4%
+2026-12-21 09:38,live_shield_24h,GENERATE,4Lz4TCwkm1FCSStnEC91YV58UfJjAVYQwWW8WS4PETCH,BLOCKED,90,,,,Bot 47.8%
+2026-12-21 09:38,live_shield_24h,CL,5p5hEvLtjWYgYMeQmQto9FqGoU7AH12LQh6CPhrwpump,BLOCKED,90,,,,Bot 51.5%
+2026-12-21 09:38,live_shield_24h,canvas,BJiG1kbUbvhmJ1vnkNouG4HPAbpjiyYKxQBbfzJipump,BLOCKED,90,,,,高点跌77%·Bot62%·发97币
+2026-12-21 09:38,live_shield_24h,EIM1,85PRHH3u46AbMake4jLF4rq1zesQaXH5BAoenUzLpump,BLOCKED,90,,,,高点跌67%·Bot64%·96%刷量·发1930币
+2026-12-21 09:38,live_shield_24h,SOLANA,AsGboNnJ56b98kBjVTtaQ4LypZ2VPbybRkNggntnpump,BLOCKED,90,,,,高点跌61%·Bot73%·97%刷量·发2480币
+2026-12-21 09:38,live_shield_24h,Timothée,F357amVw5QNkU16vshkPmJSAD9zRtFBNmpXVafZypump,BLOCKED,90,,,,高点跌56%·Bot35%·发7022币
+2026-12-21 09:38,live_shield_24h,TSLA1000,E5RXTVEnMx7rezm1YgFo6ZoGacbMfGHRFXLu8PBspump,BLOCKED,90,,,,高点跌88%
+2026-12-21 09:38,live_shield_24h,SUX,3j7u2hHQLf2nfSWxiUCxtc9X9WMQQnqYGhXfjq9LSixM,BLOCKED,90,,,,高点跌53%·Bot44%
+2026-12-21 09:38,live_shield_24h,CHEMO,BQ73megkiVyncsbfvkUG6ajerzUtsi63LZGQ3XEYpump,BLOCKED,90,,,,高点跌86%
+2026-12-21 09:38,live_shield_24h,Imagine,7e2mR8Y6V2h1JY7711BbjAQ2ccgUxY1M8Stn4ygKpump,BLOCKED,90,,,,高点跌85%
+2026-12-21 09:38,live_shield_24h,OPENFACE,Er9NvZiLxsS2AHp15esdGd6s7Mbf2Tut9sBWm4AEpump,BLOCKED,90,,,,高点跌48%·Bot66%·98%刷量·发73币
+2026-12-21 09:38,live_shield_24h,Bullmas,HjdYCN1NYDuBUEox9XkBqQYLc9kMdiyYM9uqfyeHpump,BLOCKED,90,,,,Rug高危·Bot54%·100%刷量·发26币
+2026-12-21 09:38,live_shield_24h,Monchy,GXD7JcqKMyy87ec1owTekM16wik4eXrPKAUZRYn8pump,BLOCKED,90,,,,高点跌48%·Bot59%·97%刷量
+2026-12-21 09:38,live_shield_24h,ETCHED,DHNZ7NKQbrW1gxpiaxBYWovJA1uZjp6pyFWeAaSEpump,BLOCKED,90,,,,Rug高危·Bot52%·99%刷量·发1116币
+2026-12-21 09:38,live_shield_24h,daughter,EGH7qTewmfWHM9xh6uPugQ5DgL87tjzWez5ZV6Zcpump,BLOCKED,90,,,,高点跌51%·Bot77%·94%刷量·发18567币
+2026-12-21 09:38,live_shield_24h,MATE,AjgAcqCQFyRgXZFBNvsJtbr3PMhcHYViKyt2TPWqpump,BLOCKED,90,,,,高点跌51%·Bot62%
+2026-12-21 09:38,live_shield_24h,Ethch,3VzLxCsjAaq6Vr2fgR4uWdzd29th28vaNWRXxJu3pump,BLOCKED,90,,,,Rug高危·Bot55%·96%刷量·发848币
+2026-12-21 09:38,live_shield_24h,MIMIC,FWjF4NC9E4ekUoPXWAR1jJ7HcEcwhExGDTgC1ytdpump,BLOCKED,90,,,,高点跌80%
+2026-12-21 09:38,live_shield_24h,AIDEN,9G6EdZ9Kz789YtGikT8qRGDsDmBi4Q3yPAKkWtoAiden,BLOCKED,90,,,,Rug高危·Bot50%
+2026-12-21 09:38,live_shield_24h,DECLAUDE,BfKeWTEyDnwz2bhiQjZq2zSFHhghak7AcnrUDFUepump,BLOCKED,90,,,,高点跌80%
+2026-12-21 09:38,live_shield_24h,SOLC,9Dhqtqn6CbMobNBcEZVDD6MUNJjsxdx4RNrtKWAUSoLC,BLOCKED,90,,,,高点跌45%·Bot60%·95%刷量
+2026-12-21 09:38,live_shield_24h,AUTONOMOUS,6WQwF9Yp1qHitTJf3q3qCiMhnEhd5fChyQCq7yftpump,BLOCKED,90,,,,高点跌64%·发2300币
+2026-12-21 09:38,live_shield_24h,Maomi,HuYNEnVQmEotTR6XFCrtZQaTTwcTLaesonekkWMapump,BLOCKED,90,,,,高点跌66%·发3885币
+2026-12-21 09:38,live_shield_24h,MULLIGAN,ELG4Q7ED2AFdSqxZmTX2yVJNcuziGiUUVb5jk9vspump,BLOCKED,90,,,,高点跌77%
+2026-12-21 09:38,live_shield_24h,PAID,FurCfpFs6Ad3iAANrsw7dT4J6zNKLhryZ6jHmbyatXN4,BLOCKED,90,,,,回撤>70%·Bot49%·96%刷量
+2026-12-21 09:38,live_shield_24h,Croissant,4ntAML5BoXg4QJkem7F8taR74Siz2ZopuqCrygd9pump,BLOCKED,90,,,,回撤>70%·Bot53%·发468币
+2026-12-21 09:38,live_shield_24h,Artcoin,2Sp85b951GztvTXCnco3fPWHckUGCpzmejNRDWkWpump,BLOCKED,90,,,,回撤>70%·Bot57%·发2300币
+2026-12-21 09:38,live_shield_24h,Wanwan,Fm83TBahN7AxUftNQDKegf7kHG7v42TWPJXsuBo6pump,BLOCKED,90,,,,高点跌40%·Bot70%·96%刷量·发7476币
+2026-12-21 09:38,live_shield_24h,Chaser,GXBVNoEgt9p1d5yc5Nji9fmEagZAQ6vpUcbzzMEgpump,BLOCKED,90,,,,回撤>70%·Bot40%·发778币
+2026-12-21 09:38,live_shield_24h,CARDONE,GtXV7VhKv9mnwD3AAPXnQzLpTXJSm8pcqWSmbcjypump,BLOCKED,90,,,,回撤>70%·Bot60%·发3118币
+2026-12-21 09:38,live_shield_24h,FWOGBOY,29555nqsGe26JNdWaZoZ7sUSgJ2GS5h3p2ajAvNjpump,BLOCKED,90,,,,回撤>70%·Bot47%·发288币
+2026-12-21 09:38,live_shield_24h,ARMOR,9nH4LcMHfVDYYdwxv3bfuQ3jDFfh1wewpkqbzKsWETCH,BLOCKED,90,,,,回撤>70%·Bot31%·发200102币
+2026-12-21 09:38,live_shield_24h,NOSAAS,3rFBrPBDwpxtQHsqsvtQCegRWNrpcHPo5RzJWNY9pump,BLOCKED,90,,,,高点跌72%
+2026-12-21 09:38,live_shield_24h,DOGEMAS,DoGeMaSGhwNXEEz1DZzY9V7dm5EQs5dfyb1iPzRjxdGn,BLOCKED,90,,,,高点跌74%
+2026-12-21 09:38,live_shield_24h,3301,GbXQrgXqt7HApdJGAm18RGWWjjDzYmXQ7vxkRMpF33o1,BLOCKED,90,,,,高点跌69%
+2026-12-21 09:38,live_shield_24h,WORK,95mreM9HL2rZnsbLBhMoC54bzAi4tctsAwuFQ386pump,BLOCKED,90,,,,高点跌69%
