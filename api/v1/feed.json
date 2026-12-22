@@ -218,11 +218,11 @@
         "mode": "read_only_8gate",
         "unique_tokens": 160
       },
-      "v46_frozen_sha": "eea1a316c81f5cb3",
+      "v46_frozen_sha": "a32a3ba3b9028710",
       "v46_zero_touch_law": true
     },
     "flywheel_active": true,
-    "flywheel_label": "B档冲刺3.5/8.5U · 25% 新高锁利",
+    "flywheel_label": "M4狙击14/16/24U · 25% 新高锁利",
     "ge3x_bulls_total": 0,
     "growth_ab": {
       "web_hero_cta": {
@@ -376,11 +376,11 @@
     "today_pnl_usd": -1.38,
     "total_withdrawn_usd": 0.0,
     "toxic_ant_bot_24h": 2,
-    "toxic_blocks_24h": 128,
+    "toxic_blocks_24h": 130,
     "toxic_top": [
       {
         "ave_url": "https://ave.ai/token/Gkwr6C1Hh6YiJJSxKszdGMFPBBrLa5bseLXvzx1gpump-solana",
-        "evidence": "Bot 36.0%·97%刷量",
+        "evidence": "Bot 36.0%·98%刷量",
         "kind": "机器人盘",
         "mint": "Gkwr6C1Hh6YiJJSxKszdGMFPBBrLa5bseLXvzx1gpump",
         "pump_url": "https://pump.fun/coin/Gkwr6C1Hh6YiJJSxKszdGMFPBBrLa5bseLXvzx1gpump",
@@ -403,9 +403,9 @@
         "symbol": "RATCOL"
       }
     ],
-    "toxic_unique_24h": 86,
-    "updated_sgt": "2026-12-22 18:59",
-    "updated_ts": 1797937150.0,
+    "toxic_unique_24h": 88,
+    "updated_sgt": "2026-12-22 19:47",
+    "updated_ts": 1797940030.1,
     "vault_locked_usd": 2.04,
     "version": "U10-V7.0",
     "vip_active_seats": 0,
@@ -510,7 +510,7 @@
     "top": [
       {
         "ave_url": "https://ave.ai/token/Gkwr6C1Hh6YiJJSxKszdGMFPBBrLa5bseLXvzx1gpump-solana",
-        "evidence": "Bot 36.0%·97%刷量",
+        "evidence": "Bot 36.0%·98%刷量",
         "kind": "机器人盘",
         "mint": "Gkwr6C1Hh6YiJJSxKszdGMFPBBrLa5bseLXvzx1gpump",
         "pump_url": "https://pump.fun/coin/Gkwr6C1Hh6YiJJSxKszdGMFPBBrLa5bseLXvzx1gpump",
@@ -533,9 +533,9 @@
         "symbol": "RATCOL"
       }
     ],
-    "total_blocks_24h": 128,
-    "unique_tokens_24h": 86,
-    "updated_sgt": "2026-12-22 18:59",
+    "total_blocks_24h": 130,
+    "unique_tokens_24h": 88,
+    "updated_sgt": "2026-12-22 19:47",
     "version": "U10-V7.0"
   },
   "version": "U10-V7.0"
