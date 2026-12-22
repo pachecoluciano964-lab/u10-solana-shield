@@ -1,10 +1,10 @@
-# U10 Aegis V6.0 (10U天穹 V6.0) — Solana & Pump.fun Anti-Rug Shield
+# U10 Aegis V7.0 (10U天穹 V7.0) — Solana & Pump.fun Anti-Rug Shield
 
 > Free `<1s` Solana & Pump.fun contract address anti-rug Telegram bot (`@u10_shield_bot`) with Zero-Collision Guard Mode (`/guard` — 100% silent on safe coins alongside Rick/Phanes/GMGN), 24h live toxic pool blacklist, 100% non-custodial Solscan-verified track record, and G4 Founding 30 Group Admin Partner Program (Free 30-day S1 Radar + 25% recurring USDT).
 
 ## Live Verification & Quick Entry
 - [Test 1s Zero-Collision Rug Guard Demo in DM First](https://t.me/u10_shield_bot?start=try_ai): Interactive bilingual EN/ZH rug simulation, 25% group revenue estimator & 1-tap pre-configuration.
-- [Live Web Portal & S0–S3 Pricing](https://pachecoluciano964-lab.github.io/u10-solana-shield/): Real-time 100% non-custodial Solana quant ledger (Live Sample 10/12 (83.3% WR · 12/20), 86 toxic pools / 133 hits blocked in 24h).
+- [Live Web Portal & S0–S3 Pricing](https://pachecoluciano964-lab.github.io/u10-solana-shield/): Real-time 100% non-custodial Solana quant ledger (Live Sample 11/13 (84.6% WR · 13/20), 83 toxic pools / 130 hits blocked in 24h).
 - [G4 Group Admin Partner Hub (25% Recurring USDT)](https://pachecoluciano964-lab.github.io/u10-solana-shield/partner.html): Interactive calculator, Zero-Collision Guard spec & Founding 30 perks.
 - [Seat 000 Solscan Public Wallet](https://solscan.io/account/CTXtPnkUjizVSdaC3QnvKVL69La38AE3sGKTT8LkRZiM): Independent on-chain verification for every live buy & exit.
 - [Public Telegram Proof Channel (@u10_lab)](https://t.me/u10_lab): Daily 13:00 UTC+8 toxic blacklist & 21:30 transparent ledger.
