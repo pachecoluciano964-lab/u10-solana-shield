@@ -376,7 +376,7 @@
     "today_pnl_usd": -1.38,
     "total_withdrawn_usd": 0.0,
     "toxic_ant_bot_24h": 2,
-    "toxic_blocks_24h": 128,
+    "toxic_blocks_24h": 131,
     "toxic_top": [
       {
         "ave_url": "https://ave.ai/token/C33TcchZARZxy3aVxV3U3TY2USX5AWRawEfUXLK9pump-solana",
@@ -403,9 +403,9 @@
         "symbol": "SHIBMAS"
       }
     ],
-    "toxic_unique_24h": 85,
-    "updated_sgt": "2026-12-22 15:14",
-    "updated_ts": 1797923649.4,
+    "toxic_unique_24h": 88,
+    "updated_sgt": "2026-12-22 15:38",
+    "updated_ts": 1797925089.4,
     "vault_locked_usd": 2.04,
     "version": "U10-V7.0",
     "vip_active_seats": 0,
@@ -533,9 +533,9 @@
         "symbol": "SHIBMAS"
       }
     ],
-    "total_blocks_24h": 128,
-    "unique_tokens_24h": 85,
-    "updated_sgt": "2026-12-22 15:14",
+    "total_blocks_24h": 131,
+    "unique_tokens_24h": 88,
+    "updated_sgt": "2026-12-22 15:38",
     "version": "U10-V7.0"
   },
   "version": "U10-V7.0"
