@@ -376,7 +376,7 @@
     "today_pnl_usd": -1.38,
     "total_withdrawn_usd": 0.0,
     "toxic_ant_bot_24h": 4,
-    "toxic_blocks_24h": 130,
+    "toxic_blocks_24h": 128,
     "toxic_top": [
       {
         "ave_url": "https://ave.ai/token/Gkwr6C1Hh6YiJJSxKszdGMFPBBrLa5bseLXvzx1gpump-solana",
@@ -403,9 +403,9 @@
         "symbol": "RATCOL"
       }
     ],
-    "toxic_unique_24h": 86,
-    "updated_sgt": "2026-12-22 23:08",
-    "updated_ts": 1797952089.6,
+    "toxic_unique_24h": 84,
+    "updated_sgt": "2026-12-22 23:32",
+    "updated_ts": 1797953529.8,
     "vault_locked_usd": 2.04,
     "version": "U10-V7.0",
     "vip_active_seats": 0,
@@ -533,9 +533,9 @@
         "symbol": "RATCOL"
       }
     ],
-    "total_blocks_24h": 130,
-    "unique_tokens_24h": 86,
-    "updated_sgt": "2026-12-22 23:08",
+    "total_blocks_24h": 128,
+    "unique_tokens_24h": 84,
+    "updated_sgt": "2026-12-22 23:32",
     "version": "U10-V7.0"
   },
   "version": "U10-V7.0"
