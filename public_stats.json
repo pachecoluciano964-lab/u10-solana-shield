@@ -194,7 +194,7 @@
   "today_pnl_usd": -1.38,
   "total_withdrawn_usd": 0.0,
   "toxic_ant_bot_24h": 2,
-  "toxic_blocks_24h": 127,
+  "toxic_blocks_24h": 124,
   "toxic_top": [
     {
       "ave_url": "https://ave.ai/token/C33TcchZARZxy3aVxV3U3TY2USX5AWRawEfUXLK9pump-solana",
@@ -221,9 +221,9 @@
       "symbol": "SHIBMAS"
     }
   ],
-  "toxic_unique_24h": 87,
-  "updated_sgt": "2026-12-22 16:53",
-  "updated_ts": 1797929589.7,
+  "toxic_unique_24h": 84,
+  "updated_sgt": "2026-12-22 17:17",
+  "updated_ts": 1797931029.7,
   "vault_locked_usd": 2.04,
   "version": "U10-V7.0",
   "vip_active_seats": 0,
