@@ -292,6 +292,11 @@
     ],
     "latest_stories": [
       {
+        "slug": "telegram-group-admin-20pct-usdt-partner",
+        "tg_url": "https://telegra.ph/%E5%A4%A9%E7%A9%B9%E6%9E%B6%E6%9E%84%E6%97%A5%E5%BF%97Solana-%E6%89%93%E7%8B%97%E7%BE%A4%E4%B8%BB%E9%9B%B6%E6%88%90%E6%9C%AC%E5%8F%98%E7%8E%B0%E6%96%B9%E6%A1%88%E5%85%8D%E8%B4%B9%E8%A3%85%E9%98%B2%E9%AA%97-Bot-%E9%80%81-30-%E5%A4%A9-S1--%E6%B0%B8%E4%B9%85%E4%BA%AB-25-USDT-%E8%87%AA%E5%8A%A8%E5%88%86%E6%B6%A6-12-20",
+        "title": "【天穹架构日志】Solana 打狗群主零成本变现方案：免费装防骗 Bot 送 30 天 S1 + 永久享 25% USDT 自动分润"
+      },
+      {
         "slug": "monetize-solana-meme-telegram-group-25pct-usdt",
         "tg_url": "https://telegra.ph/%E4%B8%BA%E4%BB%80%E4%B9%88%E5%A4%9A%E6%95%B0%E4%BA%BA%E4%BA%8F%E9%92%B1%E4%B8%8D%E6%8E%A5%E5%9C%9F%E7%8B%97%E9%AA%97%E5%AD%90%E5%B9%BF%E5%91%8A%E4%B9%9F%E8%83%BD%E6%9C%88%E8%B5%9A-USDT%E7%AE%97%E6%B8%85-300-%E4%BA%BA-Solana-%E6%89%93%E7%8B%97%E7%BE%A4%E8%A3%85%E5%85%8D%E8%B4%B9%E9%98%B2%E9%AA%97-Bot-%E7%9A%84-25-%E6%B0%B8%E4%B9%85%E7%BB%AD%E8%B4%B9%E8%B4%A6-12-22",
         "title": "【为什么多数人亏钱】不接土狗骗子广告也能月赚 USDT？算清 300 人 Solana 打狗群装免费防骗 Bot 的 25% 永久续费账"
@@ -315,11 +320,6 @@
         "slug": "v9-self-evolution-shadow-horserace",
         "tg_url": "https://telegra.ph/%E6%8B%92%E7%BB%9D%E5%96%8A%E5%8D%95%E9%BB%91%E7%AE%B1%E7%AD%96%E7%95%A5%E4%B8%8D%E4%BC%9A%E4%B8%80%E6%88%90%E4%B8%8D%E5%8F%98%E6%8F%AD%E7%A7%98-10U%E5%A4%A9%E7%A9%B9-V60-%E8%87%AA%E8%BF%9B%E5%8C%96%E9%97%AD%E7%8E%AF--M1M5-%E4%BA%94%E6%A1%A3%E5%90%8C%E5%8F%B0%E9%9B%B6%E7%9C%9F%E9%87%91%E5%BD%B1%E5%AD%90%E8%B5%9B%E9%A9%AC-12-21",
         "title": "【拒绝喊单黑箱】策略不会一成不变：揭秘 10U天穹 V6.0 自进化闭环 + M1–M5 五档同台零真金影子赛马"
-      },
-      {
-        "slug": "solana-anti-rug-toxic-shield",
-        "tg_url": "https://telegra.ph/%E4%B8%BA%E4%BB%80%E4%B9%88%E5%A4%9A%E6%95%B0%E4%BA%BA%E4%BA%8F%E9%92%B124h-%E5%AE%9E%E6%B5%8B%E6%8B%A6%E6%88%AA-92-%E4%B8%AA%E6%AF%92%E6%B1%A0%E5%90%AB%E8%9A%82%E8%9A%81%E5%88%B7%E5%8D%95-2-%E6%AC%A1%E6%8F%AD%E7%A7%98-Pumpfun-%E5%88%B7%E5%8D%95%E5%81%87%E8%B1%A1%E4%B8%8E%E4%B8%89%E9%87%8D%E7%A1%AC%E6%8E%92%E9%9B%B7-12-21",
-        "title": "【为什么多数人亏钱】24h 实测拦截 92 个毒池（含蚂蚁刷单 2 次）：揭秘 Pump.fun 刷单假象与三重硬排雷"
       }
     ],
     "losses_total": 4,
@@ -376,11 +376,11 @@
     "today_pnl_usd": -1.38,
     "total_withdrawn_usd": 0.0,
     "toxic_ant_bot_24h": 2,
-    "toxic_blocks_24h": 130,
+    "toxic_blocks_24h": 129,
     "toxic_top": [
       {
         "ave_url": "https://ave.ai/token/Gkwr6C1Hh6YiJJSxKszdGMFPBBrLa5bseLXvzx1gpump-solana",
-        "evidence": "Bot 36.0%·98%刷量",
+        "evidence": "Bot 36.0%",
         "kind": "机器人盘",
         "mint": "Gkwr6C1Hh6YiJJSxKszdGMFPBBrLa5bseLXvzx1gpump",
         "pump_url": "https://pump.fun/coin/Gkwr6C1Hh6YiJJSxKszdGMFPBBrLa5bseLXvzx1gpump",
@@ -403,9 +403,9 @@
         "symbol": "RATCOL"
       }
     ],
-    "toxic_unique_24h": 88,
-    "updated_sgt": "2026-12-22 19:47",
-    "updated_ts": 1797940030.1,
+    "toxic_unique_24h": 87,
+    "updated_sgt": "2026-12-22 20:14",
+    "updated_ts": 1797941650.2,
     "vault_locked_usd": 2.04,
     "version": "U10-V7.0",
     "vip_active_seats": 0,
@@ -510,7 +510,7 @@
     "top": [
       {
         "ave_url": "https://ave.ai/token/Gkwr6C1Hh6YiJJSxKszdGMFPBBrLa5bseLXvzx1gpump-solana",
-        "evidence": "Bot 36.0%·98%刷量",
+        "evidence": "Bot 36.0%",
         "kind": "机器人盘",
         "mint": "Gkwr6C1Hh6YiJJSxKszdGMFPBBrLa5bseLXvzx1gpump",
         "pump_url": "https://pump.fun/coin/Gkwr6C1Hh6YiJJSxKszdGMFPBBrLa5bseLXvzx1gpump",
@@ -533,9 +533,9 @@
         "symbol": "RATCOL"
       }
     ],
-    "total_blocks_24h": 130,
-    "unique_tokens_24h": 88,
-    "updated_sgt": "2026-12-22 19:47",
+    "total_blocks_24h": 129,
+    "unique_tokens_24h": 87,
+    "updated_sgt": "2026-12-22 20:14",
     "version": "U10-V7.0"
   },
   "version": "U10-V7.0"
