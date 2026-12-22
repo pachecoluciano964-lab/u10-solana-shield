@@ -16,7 +16,7 @@
       "open": 0,
       "pnl_usd": -0.8171,
       "total_pnl_usd": -0.8171,
-      "unique_spl_mints": 109
+      "unique_spl_mints": 118
     },
     "t5_second_wave": {
       "buys": 0,
@@ -45,8 +45,8 @@
   "growth_ab": {
     "web_hero_cta": {
       "challenger": "B",
-      "challenger_cta_en": "🚀 Free 48h Anti-Rug Radar (83% Live Solscan WR)",
-      "challenger_cta_zh": "🚀 免费白用 48h 排雷雷达（实盘 83% 胜率可验）",
+      "challenger_cta_en": "🚀 Free 48h Anti-Rug Radar (On-Chain Verified)",
+      "challenger_cta_zh": "🚀 免费白用 48h 排雷雷达（全链上实盘可验）",
       "champion": "A",
       "champion_cta_en": "🎁 Claim Free 48h S1 Radar Trial (1x · $0)",
       "champion_cta_zh": "🎁 免费领 48h S1 雷达体验（0押金）",
@@ -193,8 +193,8 @@
   ],
   "today_pnl_usd": -1.38,
   "total_withdrawn_usd": 0.0,
-  "toxic_ant_bot_24h": 3,
-  "toxic_blocks_24h": 127,
+  "toxic_ant_bot_24h": 4,
+  "toxic_blocks_24h": 130,
   "toxic_top": [
     {
       "ave_url": "https://ave.ai/token/Gkwr6C1Hh6YiJJSxKszdGMFPBBrLa5bseLXvzx1gpump-solana",
@@ -221,9 +221,9 @@
       "symbol": "RATCOL"
     }
   ],
-  "toxic_unique_24h": 85,
-  "updated_sgt": "2026-12-22 21:53",
-  "updated_ts": 1797947589.4,
+  "toxic_unique_24h": 86,
+  "updated_sgt": "2026-12-22 22:44",
+  "updated_ts": 1797950649.6,
   "vault_locked_usd": 2.04,
   "version": "U10-V7.0",
   "vip_active_seats": 0,
