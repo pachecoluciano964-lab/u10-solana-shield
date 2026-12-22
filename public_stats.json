@@ -161,7 +161,7 @@
   "today_pnl_usd": 0,
   "total_withdrawn_usd": 0.0,
   "toxic_ant_bot_24h": 4,
-  "toxic_blocks_24h": 106,
+  "toxic_blocks_24h": 107,
   "toxic_top": [
     {
       "ave_url": "https://ave.ai/token/Gkwr6C1Hh6YiJJSxKszdGMFPBBrLa5bseLXvzx1gpump-solana",
@@ -172,25 +172,25 @@
       "symbol": "Milk"
     },
     {
-      "ave_url": "https://ave.ai/token/C33TcchZARZxy3aVxV3U3TY2USX5AWRawEfUXLK9pump-solana",
-      "evidence": "Bot 43.5%",
-      "kind": "机器人盘",
-      "mint": "C33TcchZARZxy3aVxV3U3TY2USX5AWRawEfUXLK9pump",
-      "pump_url": "https://pump.fun/coin/C33TcchZARZxy3aVxV3U3TY2USX5AWRawEfUXLK9pump",
-      "symbol": "WISHMAS"
+      "ave_url": "https://ave.ai/token/6KPSUxSUYfZ9kQETjt5u4s9Rwqo4sHaJGBtNQq3Fpump-solana",
+      "evidence": "Rug高危·Bot46%·99%刷量",
+      "kind": "安检高危",
+      "mint": "6KPSUxSUYfZ9kQETjt5u4s9Rwqo4sHaJGBtNQq3Fpump",
+      "pump_url": "https://pump.fun/coin/6KPSUxSUYfZ9kQETjt5u4s9Rwqo4sHaJGBtNQq3Fpump",
+      "symbol": "SI"
     },
     {
-      "ave_url": "https://ave.ai/token/3gm5dRBN4QDj8BH24SZuGj8aU6Gh9V5s8FC1w2qwpump-solana",
-      "evidence": "Rug高危·Bot51%·99%刷量",
+      "ave_url": "https://ave.ai/token/EjWr6Zsq5Vyapxo8c6LjvVfHe8yENV2aGFiDBMG2pump-solana",
+      "evidence": "Rug高危·Bot30%·99%刷量",
       "kind": "安检高危",
-      "mint": "3gm5dRBN4QDj8BH24SZuGj8aU6Gh9V5s8FC1w2qwpump",
-      "pump_url": "https://pump.fun/coin/3gm5dRBN4QDj8BH24SZuGj8aU6Gh9V5s8FC1w2qwpump",
-      "symbol": "ZBANK"
+      "mint": "EjWr6Zsq5Vyapxo8c6LjvVfHe8yENV2aGFiDBMG2pump",
+      "pump_url": "https://pump.fun/coin/EjWr6Zsq5Vyapxo8c6LjvVfHe8yENV2aGFiDBMG2pump",
+      "symbol": "PUMPC"
     }
   ],
-  "toxic_unique_24h": 73,
-  "updated_sgt": "2026-12-23 05:47",
-  "updated_ts": 1797976029.6,
+  "toxic_unique_24h": 74,
+  "updated_sgt": "2026-12-23 06:38",
+  "updated_ts": 1797979089.8,
   "vault_locked_usd": 2.04,
   "version": "U10-V7.0",
   "vip_active_seats": 0,
