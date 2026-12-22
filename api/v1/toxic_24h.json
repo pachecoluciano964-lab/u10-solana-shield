@@ -4,14 +4,6 @@
   "channel_url": "https://t.me/u10_lab",
   "top": [
     {
-      "ave_url": "https://ave.ai/token/3kPG1iyicruoVHJMBSXtA18oPsJABzgkBvrgToLupump-solana",
-      "evidence": "高点跌94%·Bot26%·发5772币",
-      "kind": "毕业腰斩",
-      "mint": "3kPG1iyicruoVHJMBSXtA18oPsJABzgkBvrgToLupump",
-      "pump_url": "https://pump.fun/coin/3kPG1iyicruoVHJMBSXtA18oPsJABzgkBvrgToLupump",
-      "symbol": "MN"
-    },
-    {
       "ave_url": "https://ave.ai/token/C33TcchZARZxy3aVxV3U3TY2USX5AWRawEfUXLK9pump-solana",
       "evidence": "Bot 43.5%",
       "kind": "机器人盘",
@@ -26,10 +18,18 @@
       "mint": "F9Vf9dVjicYLocwzeANz9f3S5yXtZ8Hw8TnT5kjQpump",
       "pump_url": "https://pump.fun/coin/F9Vf9dVjicYLocwzeANz9f3S5yXtZ8Hw8TnT5kjQpump",
       "symbol": "RATCOL"
+    },
+    {
+      "ave_url": "https://ave.ai/token/uJi4Sp98JQHmh3seihHrFA8Rh4ViKXuMnxgKjTapump-solana",
+      "evidence": "Bot 33.3%",
+      "kind": "机器人盘",
+      "mint": "uJi4Sp98JQHmh3seihHrFA8Rh4ViKXuMnxgKjTapump",
+      "pump_url": "https://pump.fun/coin/uJi4Sp98JQHmh3seihHrFA8Rh4ViKXuMnxgKjTapump",
+      "symbol": "SHIBMAS"
     }
   ],
-  "total_blocks_24h": 130,
-  "unique_tokens_24h": 86,
-  "updated_sgt": "2026-12-22 14:47",
+  "total_blocks_24h": 128,
+  "unique_tokens_24h": 85,
+  "updated_sgt": "2026-12-22 15:14",
   "version": "U10-V7.0"
 }
