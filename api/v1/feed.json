@@ -242,13 +242,13 @@
         "badge_en": "dodged -97% rug",
         "badge_zh": "逃顶躲-97%核弹",
         "case_type": "escape_before_rug",
-        "hook_zh": "$8imYwi 实盘 +1.96U (+23.1%) 精准清仓，3 分钟后暴跌 -97%（池子抽干至 $77）",
+        "hook_zh": "$Trump 实盘 +1.96U (+23.1%) 精准清仓，3 分钟后暴跌 -97%（池子抽干至 $77）",
         "pnl_usd": 1.964,
         "roi_pct": 23.1,
         "slug": "case-8imywi-20261222",
-        "symbol": "8imYwi",
+        "symbol": "Trump",
         "telegraph_url": "https://telegra.ph/%E5%AE%9E%E6%88%98%E5%A4%8D%E7%9B%988imYwi-%E5%AE%9E%E7%9B%98%E5%87%80%E8%B5%9A-231-%E7%B2%BE%E5%87%86%E6%B8%85%E4%BB%933-%E5%88%86%E9%92%9F%E5%90%8E%E6%9A%B4%E8%B7%8C--97-%E6%B1%A0%E5%AD%90%E5%BD%92%E9%9B%B6-12-22",
-        "title_zh": "实战复盘｜$8imYwi 实盘净赚 +23.1% 精准清仓，3 分钟后暴跌 -97% 池子归零！"
+        "title_zh": "实战复盘｜$Trump 实盘净赚 +23.1% 精准清仓，3 分钟后暴跌 -97% 池子归零！"
       },
       {
         "article_url": "https://pachecoluciano964-lab.github.io/u10-solana-shield/articles/case-anthropic-20261221.html",
@@ -404,8 +404,8 @@
       }
     ],
     "toxic_unique_24h": 84,
-    "updated_sgt": "2026-12-22 17:17",
-    "updated_ts": 1797931029.7,
+    "updated_sgt": "2026-12-22 17:59",
+    "updated_ts": 1797933549.8,
     "vault_locked_usd": 2.04,
     "version": "U10-V7.0",
     "vip_active_seats": 0,
@@ -535,7 +535,7 @@
     ],
     "total_blocks_24h": 124,
     "unique_tokens_24h": 84,
-    "updated_sgt": "2026-12-22 17:17",
+    "updated_sgt": "2026-12-22 17:59",
     "version": "U10-V7.0"
   },
   "version": "U10-V7.0"

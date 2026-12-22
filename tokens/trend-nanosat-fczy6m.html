@@ -105,5 +105,8 @@ function applyTL(){var d=tLang==="zh"?T_ZH:T_EN;document.documentElement.lang=tL
 function toggleLang(){tLang=tLang==="zh"?"en":"zh";try{localStorage.setItem("u10_lang",tLang);}catch(_){}applyTL();}
 applyTL();
 </script>
+
+<!-- u10-web-telemetry-v1 -->
+<script>(function(){try{var ua=navigator.userAgent||'';if(navigator.webdriver||/bot|crawl|spider|headless|slurp|bingpreview|facebookexternalhit|curl|wget|python|lighthouse|pagespeed|go-http-client/i.test(ua))return;var ns='u10-solana-shield-v71',api='https://abacus.jasoncameron.dev/hit/'+ns+'/';var d=new Date(Date.now()+28800000).toISOString().slice(0,10).replace(/-/g,'');var k='u10_uv_'+d;if(!sessionStorage.getItem(k)){sessionStorage.setItem(k,'1');fetch(api+'uv_total',{mode:'cors',keepalive:true}).catch(function(){});fetch(api+'uv_day_'+d,{mode:'cors',keepalive:true}).catch(function(){});fetch(api+'uv_pg_webtoken',{mode:'cors',keepalive:true}).catch(function(){});}document.addEventListener('click',function(e){var a=e.target&&e.target.closest?e.target.closest('a[href]'):null;if(!a)return;var h=a.getAttribute('href')||'';if(h.indexOf('t.me/u10_shield_bot')!==-1||h.indexOf('t.me/u10_lab')!==-1){fetch(api+'bot_clicks_total',{mode:'cors',keepalive:true}).catch(function(){});fetch(api+'bot_clicks_day_'+d,{mode:'cors',keepalive:true}).catch(function(){});}},true);}catch(_){}})();</script>
 </body>
 </html>
