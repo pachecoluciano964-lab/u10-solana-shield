@@ -52,6 +52,28 @@
       ]
     },
     {
+      "id": "u10-trend-EZw3SQjyjeST",
+      "url": "https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-santadoge-ezw3sq.html",
+      "title": "🟢 Trending Solana Audit: $SANTADOGE — CLEANER POOL (12/100)",
+      "content_text": "Solana CA: EZw3SQjyjeSTbeSQUoPf5cYSrMyBhffbU5ih9sfppump. Instant <1s Telegram scan: https://t.me/u10_shield_bot?start=ca_EZw3SQjyjeSTbeSQUoPf5cYSrMyBhffbU5ih9sfppump · Test 1s Group Guard Demo: https://t.me/u10_shield_bot?start=try_json",
+      "tags": [
+        "solana",
+        "audit",
+        "santadoge"
+      ]
+    },
+    {
+      "id": "u10-trend-83DJ7MgtxmKs",
+      "url": "https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-pilly-83dj7m.html",
+      "title": "🟢 Trending Solana Audit: $PILLY — CLEANER POOL (24/100)",
+      "content_text": "Solana CA: 83DJ7MgtxmKs9D7Vo4ZxVe7D8vzYKcPEF48jRFSGpump. Instant <1s Telegram scan: https://t.me/u10_shield_bot?start=ca_83DJ7MgtxmKs9D7Vo4ZxVe7D8vzYKcPEF48jRFSGpump · Test 1s Group Guard Demo: https://t.me/u10_shield_bot?start=try_json",
+      "tags": [
+        "solana",
+        "audit",
+        "pilly"
+      ]
+    },
+    {
       "id": "u10-trend-9FfrEi3qVHNP",
       "url": "https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-fiesta-9ffrei.html",
       "title": "🔴 Trending Solana Audit: $FIESTA — HIGH RISK (98/100)",
@@ -71,28 +93,6 @@
         "solana",
         "audit",
         "oli"
-      ]
-    },
-    {
-      "id": "u10-trend-c5FpNBRc5sXe",
-      "url": "https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-jesus-c5fpnb.html",
-      "title": "🟢 Trending Solana Audit: $JESUS — CLEANER POOL (24/100)",
-      "content_text": "Solana CA: c5FpNBRc5sXeg9Sfnh1qGGW61dRjkS1AM4WTwgTpump. Instant <1s Telegram scan: https://t.me/u10_shield_bot?start=ca_c5FpNBRc5sXeg9Sfnh1qGGW61dRjkS1AM4WTwgTpump · Test 1s Group Guard Demo: https://t.me/u10_shield_bot?start=try_json",
-      "tags": [
-        "solana",
-        "audit",
-        "jesus"
-      ]
-    },
-    {
-      "id": "u10-trend-83DJ7MgtxmKs",
-      "url": "https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-pilly-83dj7m.html",
-      "title": "🟢 Trending Solana Audit: $PILLY — CLEANER POOL (12/100)",
-      "content_text": "Solana CA: 83DJ7MgtxmKs9D7Vo4ZxVe7D8vzYKcPEF48jRFSGpump. Instant <1s Telegram scan: https://t.me/u10_shield_bot?start=ca_83DJ7MgtxmKs9D7Vo4ZxVe7D8vzYKcPEF48jRFSGpump · Test 1s Group Guard Demo: https://t.me/u10_shield_bot?start=try_json",
-      "tags": [
-        "solana",
-        "audit",
-        "pilly"
       ]
     }
   ]
