@@ -12,24 +12,24 @@
       "symbol": "SOLucky"
     },
     {
+      "ave_url": "https://ave.ai/token/BdddDUoKioHkktoHMYByUkBv62ogs62Mrb7RAh7ipump-solana",
+      "evidence": "Rug高危·Bot49%·97%刷量·发2185币",
+      "kind": "安检高危",
+      "mint": "BdddDUoKioHkktoHMYByUkBv62ogs62Mrb7RAh7ipump",
+      "pump_url": "https://pump.fun/coin/BdddDUoKioHkktoHMYByUkBv62ogs62Mrb7RAh7ipump",
+      "symbol": "Pillino"
+    },
+    {
       "ave_url": "https://ave.ai/token/E5CrvrKDBLDREPVbPsLNgykkATSMVza4iyYQxM9Jpump-solana",
-      "evidence": "Rug高危·Bot60%·72%刷量·发172币",
+      "evidence": "Rug高危·Bot60%·75%刷量·发172币",
       "kind": "安检高危",
       "mint": "E5CrvrKDBLDREPVbPsLNgykkATSMVza4iyYQxM9Jpump",
       "pump_url": "https://pump.fun/coin/E5CrvrKDBLDREPVbPsLNgykkATSMVza4iyYQxM9Jpump",
       "symbol": "Treeman"
-    },
-    {
-      "ave_url": "https://ave.ai/token/9G6uxr3zCLGL2kpcgRyvKcHST3zUTDSRrmGSuztzpump-solana",
-      "evidence": "Rug高危·Bot29%",
-      "kind": "安检高危",
-      "mint": "9G6uxr3zCLGL2kpcgRyvKcHST3zUTDSRrmGSuztzpump",
-      "pump_url": "https://pump.fun/coin/9G6uxr3zCLGL2kpcgRyvKcHST3zUTDSRrmGSuztzpump",
-      "symbol": "Hetch"
     }
   ],
-  "total_blocks_24h": 123,
-  "unique_tokens_24h": 92,
-  "updated_sgt": "2026-12-23 23:44",
+  "total_blocks_24h": 129,
+  "unique_tokens_24h": 95,
+  "updated_sgt": "2026-12-24 00:32",
   "version": "U10-V7.0"
 }
