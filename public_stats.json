@@ -171,9 +171,17 @@
   "today_closed_trades": [],
   "today_pnl_usd": 0,
   "total_withdrawn_usd": 0.0,
-  "toxic_ant_bot_24h": 3,
-  "toxic_blocks_24h": 126,
+  "toxic_ant_bot_24h": 2,
+  "toxic_blocks_24h": 127,
   "toxic_top": [
+    {
+      "ave_url": "https://ave.ai/token/FoZeKd2fxzGtT8o8bgAyLqXou9J1pbdncd1Zgayvpump-solana",
+      "evidence": "Bot 31.0%·87%刷量",
+      "kind": "机器人盘",
+      "mint": "FoZeKd2fxzGtT8o8bgAyLqXou9J1pbdncd1Zgayvpump",
+      "pump_url": "https://pump.fun/coin/FoZeKd2fxzGtT8o8bgAyLqXou9J1pbdncd1Zgayvpump",
+      "symbol": "PUMBA"
+    },
     {
       "ave_url": "https://ave.ai/token/6qrMYksfbZsExEkQoHZPYjnvX1cJdmtkAxPPNrtopump-solana",
       "evidence": "Bot 51.3%",
@@ -183,25 +191,17 @@
       "symbol": "SOLucky"
     },
     {
-      "ave_url": "https://ave.ai/token/3kxJXFe9bRhvA5L3R6n76S58FMG344VWxYX1AWg5pump-solana",
-      "evidence": "Rug高危·98%刷量",
+      "ave_url": "https://ave.ai/token/8WEWaT3RYfg4yJxAKkqLWrp1aB6Vc9umBcpqdcfdpump-solana",
+      "evidence": "Rug高危·Bot68%·98%刷量",
       "kind": "安检高危",
-      "mint": "3kxJXFe9bRhvA5L3R6n76S58FMG344VWxYX1AWg5pump",
-      "pump_url": "https://pump.fun/coin/3kxJXFe9bRhvA5L3R6n76S58FMG344VWxYX1AWg5pump",
-      "symbol": "ELF"
-    },
-    {
-      "ave_url": "https://ave.ai/token/BdddDUoKioHkktoHMYByUkBv62ogs62Mrb7RAh7ipump-solana",
-      "evidence": "Rug高危·Bot49%·发2185币",
-      "kind": "安检高危",
-      "mint": "BdddDUoKioHkktoHMYByUkBv62ogs62Mrb7RAh7ipump",
-      "pump_url": "https://pump.fun/coin/BdddDUoKioHkktoHMYByUkBv62ogs62Mrb7RAh7ipump",
-      "symbol": "Pillino"
+      "mint": "8WEWaT3RYfg4yJxAKkqLWrp1aB6Vc9umBcpqdcfdpump",
+      "pump_url": "https://pump.fun/coin/8WEWaT3RYfg4yJxAKkqLWrp1aB6Vc9umBcpqdcfdpump",
+      "symbol": "DROP"
     }
   ],
   "toxic_unique_24h": 95,
-  "updated_sgt": "2026-12-24 01:47",
-  "updated_ts": 1798048029.8,
+  "updated_sgt": "2026-12-24 02:14",
+  "updated_ts": 1798049649.8,
   "vault_locked_usd": 2.04,
   "version": "U10-V7.0",
   "vip_active_seats": 0,
