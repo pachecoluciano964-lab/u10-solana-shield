@@ -161,7 +161,7 @@
   "today_pnl_usd": 0,
   "total_withdrawn_usd": 0.0,
   "toxic_ant_bot_24h": 5,
-  "toxic_blocks_24h": 106,
+  "toxic_blocks_24h": 105,
   "toxic_top": [
     {
       "ave_url": "https://ave.ai/token/Gkwr6C1Hh6YiJJSxKszdGMFPBBrLa5bseLXvzx1gpump-solana",
@@ -188,9 +188,9 @@
       "symbol": "zPOOL"
     }
   ],
-  "toxic_unique_24h": 78,
-  "updated_sgt": "2026-12-23 15:14",
-  "updated_ts": 1798010050.2,
+  "toxic_unique_24h": 77,
+  "updated_sgt": "2026-12-23 15:23",
+  "updated_ts": 1798010590.2,
   "vault_locked_usd": 2.04,
   "version": "U10-V7.0",
   "vip_active_seats": 0,

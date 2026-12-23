@@ -4,7 +4,7 @@
 
 ## Live Verification & Quick Entry
 - [Test 1s Zero-Collision Rug Guard Demo in DM First](https://t.me/u10_shield_bot?start=try_ai): Interactive bilingual EN/ZH rug simulation, 25% group revenue estimator & 1-tap pre-configuration.
-- [Live Web Portal & S0–S3 Pricing](https://pachecoluciano964-lab.github.io/u10-solana-shield/): Real-time 100% non-custodial Solana quant ledger (Live Sample 12/16 (75.0% WR · 16/20), 78 toxic pools / 106 hits blocked in 24h).
+- [Live Web Portal & S0–S3 Pricing](https://pachecoluciano964-lab.github.io/u10-solana-shield/): Real-time 100% non-custodial Solana quant ledger (Live Sample 12/16 (75.0% WR · 16/20), 77 toxic pools / 105 hits blocked in 24h).
 - [G4 Group Admin Partner Hub (25% Recurring USDT)](https://pachecoluciano964-lab.github.io/u10-solana-shield/partner.html): Interactive calculator, Zero-Collision Guard spec & Founding 30 perks.
 - [Seat 000 Solscan Public Wallet](https://solscan.io/account/CTXtPnkUjizVSdaC3QnvKVL69La38AE3sGKTT8LkRZiM): Independent on-chain verification for every live buy & exit.
 - [Public Telegram Proof Channel (@u10_lab)](https://t.me/u10_lab): Daily 13:00 UTC+8 toxic blacklist & 21:30 transparent ledger.
@@ -22,7 +22,6 @@
 - **$Milk** (`Gkwr6C1Hh6YiJJSxKszdGMFPBBrLa5bseLXvzx1gpump`): 机器人盘 (Bot 36.0%) — Instant re-scan: https://t.me/u10_shield_bot?start=ca_Gkwr6C1Hh6YiJJSxKszdGMFPBBrLa5bseLXvzx1gpump
 - **$Zcashed** (`23LbZ4PtgX1rVsL5xQa6jVMdHYeE7PADX78cde1Wpump`): 安检高危 (Rug高危·Bot46%·99%刷量) — Instant re-scan: https://t.me/u10_shield_bot?start=ca_23LbZ4PtgX1rVsL5xQa6jVMdHYeE7PADX78cde1Wpump
 - **$zPOOL** (`Db8DvYcVa9hHDvZmXwKaycwTZhQG6Yw7L3Dcve1vxxxx`): 安检高危 (Rug高危·Bot50%·发4963币) — Instant re-scan: https://t.me/u10_shield_bot?start=ca_Db8DvYcVa9hHDvZmXwKaycwTZhQG6Yw7L3Dcve1vxxxx
-- **$KIN** (`EYtgo8sT6jXmMjJYMQvBmcA45zJ9KjT97h66f5r5pump`): 安检高危 (Rug高危·Bot48%) — Instant re-scan: https://t.me/u10_shield_bot?start=ca_EYtgo8sT6jXmMjJYMQvBmcA45zJ9KjT97h66f5r5pump
 - **$SHIBMAS** (`FqyXQECeRqQA6oSo5YBk24dWUXBycEqDToYqhTzepump`): 安检高危 (Rug高危·发1133币) — Instant re-scan: https://t.me/u10_shield_bot?start=ca_FqyXQECeRqQA6oSo5YBk24dWUXBycEqDToYqhTzepump
 - **$ZEN** (`65WPNMp3LZmx8ckHGAW1gWub9ivezZbegtxqbvSspump`): 安检高危 (Rug高危·发1129币) — Instant re-scan: https://t.me/u10_shield_bot?start=ca_65WPNMp3LZmx8ckHGAW1gWub9ivezZbegtxqbvSspump
 - **$ToldYou** (`RX2ZSaswUtev3ShgMLMKvuzRqp6yVughriUwHiFpump`): 安检高危 (Rug高危·Bot28%·发28币) — Instant re-scan: https://t.me/u10_shield_bot?start=ca_RX2ZSaswUtev3ShgMLMKvuzRqp6yVughriUwHiFpump
@@ -34,6 +33,7 @@
 - **$Santa** (`9MU9ghXZRETRqqD9wBpTbhDBoA3npbHkkRgYfsBipump`): 安检高危 (Rug高危) — Instant re-scan: https://t.me/u10_shield_bot?start=ca_9MU9ghXZRETRqqD9wBpTbhDBoA3npbHkkRgYfsBipump
 - **$SI** (`6KPSUxSUYfZ9kQETjt5u4s9Rwqo4sHaJGBtNQq3Fpump`): 安检高危 (Rug高危) — Instant re-scan: https://t.me/u10_shield_bot?start=ca_6KPSUxSUYfZ9kQETjt5u4s9Rwqo4sHaJGBtNQq3Fpump
 - **$ZELDA** (`HXDeN3DserrQnCrWMB38uybhhtQzTeRsset53We7pump`): 安检高危 (Rug高危) — Instant re-scan: https://t.me/u10_shield_bot?start=ca_HXDeN3DserrQnCrWMB38uybhhtQzTeRsset53We7pump
+- **$CHRISTMAS** (`GZhtLyjrFxif8Q9CbTtvZvJsScnRhkDkcsKH7c1vpump`): 安检高危 (Rug高危) — Instant re-scan: https://t.me/u10_shield_bot?start=ca_GZhtLyjrFxif8Q9CbTtvZvJsScnRhkDkcsKH7c1vpump
 
 ## Current Hourly Audited Trending Solana Tokens
 
