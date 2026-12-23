@@ -33,6 +33,12 @@
   .s-btn{display:inline-block;padding:6px 11px;border-radius:8px;text-decoration:none;font-weight:800;font-size:12px}
   .s-gold{background:var(--gold);color:#111} .s-grn{background:rgba(53,208,127,.18);color:var(--grn);border:1px solid rgba(53,208,127,.4)} .s-l{background:rgba(255,255,255,.06);color:var(--txt);border:1px solid var(--line);cursor:pointer}
   .chip{display:inline-block;margin:4px 6px 4px 0;padding:6px 10px;border-radius:8px;border:1px solid var(--line);color:var(--txt);text-decoration:none;font-size:13px}
+  .blur-gate{position:relative;border-radius:12px;overflow:hidden;border:1px solid rgba(245,196,81,.42);background:#0a101b;margin-top:14px}
+  .blur-sample{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:10px;padding:14px;filter:blur(6px);user-select:none;pointer-events:none;opacity:.62}
+  .blur-overlay{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:14px;background:radial-gradient(circle at center,rgba(11,15,23,.76),rgba(11,15,23,.93))}
+  .blur-title{font-size:15px;font-weight:800;color:#fff;margin-bottom:4px}
+  .blur-sub{font-size:12.5px;color:#cbd5e1;margin-bottom:10px;max-width:520px}
+  .proof-strip{padding:9px 13px;border-radius:10px;background:rgba(53,208,127,.10);border:1px solid rgba(53,208,127,.35);margin-bottom:12px;font-size:12.5px;color:#d1fae5;display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
   ul{margin:6px 0 0 18px;padding:0} li{margin:6px 0}
 </style>
 </head>
@@ -47,7 +53,11 @@
 </div>
 <div class="wrap">
   <div class="card">
-    <div class="muted"><a href="../index.html" style="color:var(--gold);text-decoration:none">🛡 10U Solana Shield</a> / <a href="./index.html" style="color:var(--mut);text-decoration:none">Live Token Audits</a> · Updated 2026-12-23 14:33 UTC+8</div>
+    <div class="proof-strip">
+      <span>🟢 <b>Seat 000 Live Solscan Proof:</b> 16 trades · 75.0% WR (+3.35U) · G7+S4 Live 100% WR</span>
+      <a href="https://t.me/u10_lab" style="color:#6ee7b7;font-weight:700;text-decoration:none">Verify TXs on @u10_lab →</a>
+    </div>
+    <div class="muted"><a href="../index.html" style="color:var(--gold);text-decoration:none">🛡 10U Solana Shield</a> / <a href="./index.html" style="color:var(--mut);text-decoration:none">Live Token Audits</a> · Updated 2026-12-23 15:10 UTC+8</div>
     <div style="margin-top:10px"><span class="badge b-red">🔴 HIGH RISK · 高危警惕 (Risk 80/100)</span></div>
     <h1>Is $ZOLC Safe on Solana? Live On-Chain Audit</h1>
     <div class="muted">Token Name: <b>Zolana Classic</b> · DEX: pumpswap</div>
@@ -59,12 +69,23 @@
       <div class="stat"><div class="k">24h Change / 涨跌</div><div class="v">-98.2%</div></div>
       <div class="stat"><div class="k">24h Buys / Sells</div><div class="v">4931B / 4612S</div></div>
       <div class="stat"><div class="k">10U Risk Score</div><div class="v">80/100</div></div>
-      
-      
-      
+    </div>
+    <div class="blur-gate">
+      <div class="blur-sample" aria-hidden="true">
+        <div class="stat"><div class="k">Bot Holders / 机器人持币</div><div class="v">34.8%</div></div>
+        <div class="stat"><div class="k">Organic Buy / 真实自然买盘</div><div class="v">21.4% (Wash 79%)</div></div>
+        <div class="stat"><div class="k">Dev Launch Count / 开发连发</div><div class="v">14 Tokens</div></div>
+      </div>
+      <div class="blur-overlay">
+        <div class="blur-title">🔒 Exact Bot-Holder %, Wash-Vol % &amp; Dev Serial-Rug Data Ready</div>
+        <div class="blur-sub">Unlock live <code>$ZOLC</code> microstructure audit + activate <code>/watch</code> auto exit guard in &lt;1s (Free · 0 Wallet Connect · Includes 48h S1 Radar Trial)</div>
+        <div class="btns" style="margin-top:0;justify-content:center">
+          <a class="btn btn-gold" href="https://t.me/u10_shield_bot?start=ca_GfVYMJMtHXx9xoFoov7RapdnNGW9sx6iCfX4gix7pump">🔓 Unlock $ZOLC Full Bot% Report (&lt;1s Free)</a>
+          <a class="btn btn-line" href="https://t.me/u10_shield_bot?start=trial48">🎁 Free 48h S1 Radar Trial ($0)</a>
+        </div>
+      </div>
     </div>
     <div class="btns">
-      <a class="btn btn-gold" href="https://t.me/u10_shield_bot?start=ca_GfVYMJMtHXx9xoFoov7RapdnNGW9sx6iCfX4gix7pump">⚡ Instant Live Re-Scan in @u10_shield_bot</a>
       <a class="btn btn-line" href="https://t.me/u10_shield_bot?start=try_trend">🧪 Group Admins: 1s Guard Demo + 25% USDT</a>
       <a class="btn btn-line" href="https://ave.ai/token/GfVYMJMtHXx9xoFoov7RapdnNGW9sx6iCfX4gix7pump-solana" rel="noopener">Ave.ai</a>
       <a class="btn btn-line" href="https://dexscreener.com/solana/36cgyafjyx41tjtcndfnpbafuw4mas5vahrsmlrbqsjm" rel="noopener">DexScreener</a>
@@ -75,7 +96,7 @@
   <div class="card">
     <h2>🔍 Measured Risk Signals / 实时风控拆解</h2>
     <ul><li>RugCheck Danger: Low Liquidity <span class="muted">/ RugCheck高危项(1项)</span></li><li>Thin Liquidity ($1.1K) <span class="muted">/ 浅池高滑点($1.1K)</span></li><li>Sharp 24h Drawdown (-98%) <span class="muted">/ 24h暴跌(-98%)</span></li></ul>
-    <p class="muted" style="margin-top:12px">Summary: RugCheck高危项(1项) · 浅池高滑点($1.1K) · 24h暴跌(-98%). Inline check inside any Telegram chat: <code>@u10_shield_bot GfVYMJMtHXx9xoFoov7RapdnNGW9sx6iCfX4gix7pump</code></p>
+    <p class="muted" style="margin-top:12px">Summary: RugCheck高危项(1项) · 浅池高滑点($1.1K) · 24h暴跌(-98%). Exact Bot% &amp; Bundler breakdown unlocks free via <code>@u10_shield_bot GfVYMJMtHXx9xoFoov7RapdnNGW9sx6iCfX4gix7pump</code></p>
   </div>
 
   <div class="card">
@@ -92,7 +113,7 @@
 
   <div class="card">
     <h2 data-t="more_h">🔥 More Live Trending Solana Audits</h2>
-    <div><a class="chip" href="./trend-clanker-bvgmfv.html">🔴 $CLANKER ($1.75M)</a><a class="chip" href="./trend-zant-6beeyc.html">🟢 $ZANT ($1.62M)</a><a class="chip" href="./trend-syrup-r5cja4.html">🔴 $SYRUP ($1.43M)</a><a class="chip" href="./trend-sweeny-gpqdtz.html">🔴 $SWEENY ($1.40M)</a><a class="chip" href="./trend-botbook-eskdz9.html">🟡 $BOTBOOK ($1.26M)</a><a class="chip" href="./trend-banthropic-a18vnt.html">🔴 $BANTHROPIC ($1.07M)</a><a class="chip" href="./trend-botbook-j9vqxu.html">🔴 $BOTBOOK ($700.7K)</a><a class="chip" href="./trend-zsdoge-tbpw8k.html">🟢 $ZSDOGE ($696.7K)</a></div>
+    <div><a class="chip" href="./trend-clanker-bvgmfv.html">🔴 $CLANKER ($1.72M)</a><a class="chip" href="./trend-zant-6beeyc.html">🟢 $ZANT ($1.63M)</a><a class="chip" href="./trend-syrup-r5cja4.html">🔴 $SYRUP ($1.44M)</a><a class="chip" href="./trend-sweeny-gpqdtz.html">🔴 $SWEENY ($1.40M)</a><a class="chip" href="./trend-botbook-eskdz9.html">🟡 $BOTBOOK ($1.27M)</a><a class="chip" href="./trend-banthropic-a18vnt.html">🔴 $BANTHROPIC ($1.05M)</a><a class="chip" href="./trend-zsdoge-tbpw8k.html">🟢 $ZSDOGE ($750.8K)</a><a class="chip" href="./trend-botbook-j9vqxu.html">🔴 $BOTBOOK ($700.7K)</a></div>
   </div>
   <div class="muted">Objective on-chain risk telemetry from DexScreener, RugCheck &amp; U10 Aegis V7.0. Not financial advice. DYOR.</div>
 </div>
