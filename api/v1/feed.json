@@ -292,6 +292,11 @@
     ],
     "latest_stories": [
       {
+        "slug": "solana-20s-onchain-usdt-auto-subscription",
+        "tg_url": "https://telegra.ph/%E5%A4%A9%E7%A9%B9%E6%9E%B6%E6%9E%84%E6%97%A5%E5%BF%97%E4%B8%BA%E4%BB%80%E4%B9%88%E6%88%91%E4%BB%AC%E4%B8%8D%E5%81%9A%E4%BA%BA%E5%B7%A5%E5%AE%A2%E6%9C%8D%E6%94%B6%E6%AC%BE%E6%8F%AD%E7%A7%98-10U%E5%A4%A9%E7%A9%B9-V7099-%E5%93%91%E9%93%83%E5%AE%9A%E4%BB%B7--Solana-%E5%94%AF%E4%B8%80%E5%B0%8F%E6%95%B0-20-%E7%A7%92%E5%85%A8%E8%87%AA%E5%8A%A8%E5%BC%80%E9%80%9A-12-23",
+        "title": "【天穹架构日志】为什么我们不做人工客服收款？揭秘 10U天穹 V7.0「$9.9 哑铃定价 + Solana 唯一小数 20 秒全自动开通」"
+      },
+      {
         "slug": "solana-group-admin-referral-scout-bonus-5pct",
         "tg_url": "https://telegra.ph/%E6%8B%92%E7%BB%9D%E5%96%8A%E5%8D%95%E9%BB%91%E7%AE%B110U%E5%A4%A9%E7%A9%B9-V70-G4-%E7%BE%A4%E4%B8%BB%E8%81%94%E7%9B%9F%E8%A3%82%E5%8F%98%E6%8E%A8%E8%8D%90%E5%90%8C%E8%A1%8C%E7%BE%A4%E4%B8%BB%E5%85%8D%E8%B4%B9%E8%A3%85%E7%BE%A4%E9%A2%9D%E5%A4%96%E7%99%BD%E6%8B%BF-15-%E5%A4%A9-S1-%E9%9B%B7%E8%BE%BE--%E8%AF%A5%E7%BE%A4-90-%E5%A4%A9%E6%B5%81%E6%B0%B4-5-%E4%BC%AF%E4%B9%90%E5%A5%96-12-23",
         "title": "【拒绝喊单黑箱】10U天穹 V7.0 G4 群主联盟裂变：推荐同行群主免费装群，额外白拿 +15 天 S1 雷达 + 该群 90 天流水 5% 伯乐奖"
@@ -315,11 +320,6 @@
         "slug": "monetize-solana-meme-telegram-group-25pct-usdt",
         "tg_url": "https://telegra.ph/%E4%B8%BA%E4%BB%80%E4%B9%88%E5%A4%9A%E6%95%B0%E4%BA%BA%E4%BA%8F%E9%92%B1%E4%B8%8D%E6%8E%A5%E5%9C%9F%E7%8B%97%E9%AA%97%E5%AD%90%E5%B9%BF%E5%91%8A%E4%B9%9F%E8%83%BD%E6%9C%88%E8%B5%9A-USDT%E7%AE%97%E6%B8%85-300-%E4%BA%BA-Solana-%E6%89%93%E7%8B%97%E7%BE%A4%E8%A3%85%E5%85%8D%E8%B4%B9%E9%98%B2%E9%AA%97-Bot-%E7%9A%84-25-%E6%B0%B8%E4%B9%85%E7%BB%AD%E8%B4%B9%E8%B4%A6-12-22",
         "title": "【为什么多数人亏钱】不接土狗骗子广告也能月赚 USDT？算清 300 人 Solana 打狗群装免费防骗 Bot 的 25% 永久续费账"
-      },
-      {
-        "slug": "solana-vip-six-layer-anti-stampede-design",
-        "tg_url": "https://telegra.ph/%E4%B8%BA%E4%BB%80%E4%B9%88%E5%A4%9A%E6%95%B0%E4%BA%BA%E4%BA%8F%E9%92%B1%E4%B8%BA%E4%BB%80%E4%B9%88%E8%B7%9F%E5%8D%95%E7%BE%A4%E9%83%BD%E5%9C%A8%E5%B8%AE%E5%89%8D%E6%8E%92%E6%8A%AC%E8%BD%BF%E6%8B%86%E8%A7%A3%E5%A4%A9%E7%A9%B9S3-%E5%85%AD%E5%B1%82%E6%99%BA%E8%83%BD%E9%98%B6%E6%A2%AF%E9%98%B2%E8%B8%A9%E8%B8%8F--%E5%85%A8%E7%90%83%E7%A1%AC%E9%99%90-20-%E5%B8%AD--%E9%98%B2%E8%BF%BD%E9%AB%98%E4%BF%9D%E6%8A%A4%E9%93%81%E5%BE%8B-12-22",
-        "title": "【为什么多数人亏钱】为什么跟单群都在帮前排抬轿？拆解天穹「S3 六层智能阶梯防踩踏 + 全球硬限 20 席 + 防追高保护」铁律"
       }
     ],
     "losses_total": 4,
@@ -343,7 +343,7 @@
     "today_pnl_usd": 0,
     "total_withdrawn_usd": 0.0,
     "toxic_ant_bot_24h": 5,
-    "toxic_blocks_24h": 100,
+    "toxic_blocks_24h": 102,
     "toxic_top": [
       {
         "ave_url": "https://ave.ai/token/Gkwr6C1Hh6YiJJSxKszdGMFPBBrLa5bseLXvzx1gpump-solana",
@@ -354,25 +354,25 @@
         "symbol": "Milk"
       },
       {
+        "ave_url": "https://ave.ai/token/FqyXQECeRqQA6oSo5YBk24dWUXBycEqDToYqhTzepump-solana",
+        "evidence": "Rug高危·100%刷量·发1131币",
+        "kind": "安检高危",
+        "mint": "FqyXQECeRqQA6oSo5YBk24dWUXBycEqDToYqhTzepump",
+        "pump_url": "https://pump.fun/coin/FqyXQECeRqQA6oSo5YBk24dWUXBycEqDToYqhTzepump",
+        "symbol": "SHIBMAS"
+      },
+      {
         "ave_url": "https://ave.ai/token/Db8DvYcVa9hHDvZmXwKaycwTZhQG6Yw7L3Dcve1vxxxx-solana",
         "evidence": "Rug高危·Bot50%·99%刷量·发4963币",
         "kind": "安检高危",
         "mint": "Db8DvYcVa9hHDvZmXwKaycwTZhQG6Yw7L3Dcve1vxxxx",
         "pump_url": "https://pump.fun/coin/Db8DvYcVa9hHDvZmXwKaycwTZhQG6Yw7L3Dcve1vxxxx",
         "symbol": "zPOOL"
-      },
-      {
-        "ave_url": "https://ave.ai/token/65WPNMp3LZmx8ckHGAW1gWub9ivezZbegtxqbvSspump-solana",
-        "evidence": "Rug高危·Bot49%·发1129币",
-        "kind": "安检高危",
-        "mint": "65WPNMp3LZmx8ckHGAW1gWub9ivezZbegtxqbvSspump",
-        "pump_url": "https://pump.fun/coin/65WPNMp3LZmx8ckHGAW1gWub9ivezZbegtxqbvSspump",
-        "symbol": "ZEN"
       }
     ],
-    "toxic_unique_24h": 73,
-    "updated_sgt": "2026-12-23 12:02",
-    "updated_ts": 1797998529.6,
+    "toxic_unique_24h": 76,
+    "updated_sgt": "2026-12-23 12:29",
+    "updated_ts": 1798000149.7,
     "vault_locked_usd": 2.04,
     "version": "U10-V7.0",
     "vip_active_seats": 0,
@@ -484,25 +484,25 @@
         "symbol": "Milk"
       },
       {
+        "ave_url": "https://ave.ai/token/FqyXQECeRqQA6oSo5YBk24dWUXBycEqDToYqhTzepump-solana",
+        "evidence": "Rug高危·100%刷量·发1131币",
+        "kind": "安检高危",
+        "mint": "FqyXQECeRqQA6oSo5YBk24dWUXBycEqDToYqhTzepump",
+        "pump_url": "https://pump.fun/coin/FqyXQECeRqQA6oSo5YBk24dWUXBycEqDToYqhTzepump",
+        "symbol": "SHIBMAS"
+      },
+      {
         "ave_url": "https://ave.ai/token/Db8DvYcVa9hHDvZmXwKaycwTZhQG6Yw7L3Dcve1vxxxx-solana",
         "evidence": "Rug高危·Bot50%·99%刷量·发4963币",
         "kind": "安检高危",
         "mint": "Db8DvYcVa9hHDvZmXwKaycwTZhQG6Yw7L3Dcve1vxxxx",
         "pump_url": "https://pump.fun/coin/Db8DvYcVa9hHDvZmXwKaycwTZhQG6Yw7L3Dcve1vxxxx",
         "symbol": "zPOOL"
-      },
-      {
-        "ave_url": "https://ave.ai/token/65WPNMp3LZmx8ckHGAW1gWub9ivezZbegtxqbvSspump-solana",
-        "evidence": "Rug高危·Bot49%·发1129币",
-        "kind": "安检高危",
-        "mint": "65WPNMp3LZmx8ckHGAW1gWub9ivezZbegtxqbvSspump",
-        "pump_url": "https://pump.fun/coin/65WPNMp3LZmx8ckHGAW1gWub9ivezZbegtxqbvSspump",
-        "symbol": "ZEN"
       }
     ],
-    "total_blocks_24h": 100,
-    "unique_tokens_24h": 73,
-    "updated_sgt": "2026-12-23 12:02",
+    "total_blocks_24h": 102,
+    "unique_tokens_24h": 76,
+    "updated_sgt": "2026-12-23 12:29",
     "version": "U10-V7.0"
   },
   "version": "U10-V7.0"
