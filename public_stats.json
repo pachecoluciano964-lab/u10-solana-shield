@@ -36,7 +36,7 @@
       "mode": "read_only_8gate",
       "unique_tokens": 240
     },
-    "v46_frozen_sha": "2bf9c35e6b8a8749",
+    "v46_frozen_sha": "c46c5271fe7029b1",
     "v46_zero_touch_law": true
   },
   "flywheel_active": true,
@@ -161,7 +161,7 @@
   "today_pnl_usd": 0,
   "total_withdrawn_usd": 0.0,
   "toxic_ant_bot_24h": 5,
-  "toxic_blocks_24h": 106,
+  "toxic_blocks_24h": 104,
   "toxic_top": [
     {
       "ave_url": "https://ave.ai/token/Gkwr6C1Hh6YiJJSxKszdGMFPBBrLa5bseLXvzx1gpump-solana",
@@ -189,8 +189,8 @@
     }
   ],
   "toxic_unique_24h": 75,
-  "updated_sgt": "2026-12-23 10:32",
-  "updated_ts": 1797993129.3,
+  "updated_sgt": "2026-12-23 10:47",
+  "updated_ts": 1797994029.4,
   "vault_locked_usd": 2.04,
   "version": "U10-V7.0",
   "vip_active_seats": 0,
