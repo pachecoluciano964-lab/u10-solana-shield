@@ -8,8 +8,8 @@
     {
       "id": "u10-toxic-2026-12-24",
       "url": "https://pachecoluciano964-lab.github.io/u10-solana-shield/toxic.html",
-      "title": "🚨 U10 Aegis V7.0 Solana 24h Blocked Toxic Pools (72 Flagged / 101 Hits)",
-      "content_text": "Live 24h Solana & Pump.fun toxic pool interceptions: 72 unique tokens (101 blocks). Test 1s Zero-Collision Rug Guard Demo in DM: https://t.me/u10_shield_bot?start=try_json",
+      "title": "🚨 U10 Aegis V7.0 Solana 24h Blocked Toxic Pools (69 Flagged / 99 Hits)",
+      "content_text": "Live 24h Solana & Pump.fun toxic pool interceptions: 69 unique tokens (99 blocks). Test 1s Zero-Collision Rug Guard Demo in DM: https://t.me/u10_shield_bot?start=try_json",
       "tags": [
         "solana",
         "pumpfun",
@@ -41,17 +41,6 @@
       ]
     },
     {
-      "id": "u10-trend-7bRLMFnPFr6k",
-      "url": "https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-humanso-7brlmf.html",
-      "title": "🔴 Trending Solana Audit: $HUMANSO — HIGH RISK (86/100)",
-      "content_text": "Solana CA: 7bRLMFnPFr6knHUbq9PhUMrXGtbf2nap97h1GUeQpump. Instant <1s Telegram scan: https://t.me/u10_shield_bot?start=ca_7bRLMFnPFr6knHUbq9PhUMrXGtbf2nap97h1GUeQpump · Test 1s Group Guard Demo: https://t.me/u10_shield_bot?start=try_json",
-      "tags": [
-        "solana",
-        "audit",
-        "humanso"
-      ]
-    },
-    {
       "id": "u10-trend-6n6cTtJYF2o3",
       "url": "https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-grinch-6n6ctt.html",
       "title": "🟢 Trending Solana Audit: $GRINCH — CLEANER POOL (12/100)",
@@ -60,6 +49,17 @@
         "solana",
         "audit",
         "grinch"
+      ]
+    },
+    {
+      "id": "u10-trend-6JoK3xvAc9xn",
+      "url": "https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-kekius-6jok3x.html",
+      "title": "🟢 Trending Solana Audit: $KEKIUS — CLEANER POOL (24/100)",
+      "content_text": "Solana CA: 6JoK3xvAc9xn5Tg3yG55kAherNwhTkTER84nyUFzpump. Instant <1s Telegram scan: https://t.me/u10_shield_bot?start=ca_6JoK3xvAc9xn5Tg3yG55kAherNwhTkTER84nyUFzpump · Test 1s Group Guard Demo: https://t.me/u10_shield_bot?start=try_json",
+      "tags": [
+        "solana",
+        "audit",
+        "kekius"
       ]
     },
     {
@@ -85,14 +85,14 @@
       ]
     },
     {
-      "id": "u10-trend-6JoK3xvAc9xn",
-      "url": "https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-kekius-6jok3x.html",
-      "title": "🟢 Trending Solana Audit: $KEKIUS — CLEANER POOL (12/100)",
-      "content_text": "Solana CA: 6JoK3xvAc9xn5Tg3yG55kAherNwhTkTER84nyUFzpump. Instant <1s Telegram scan: https://t.me/u10_shield_bot?start=ca_6JoK3xvAc9xn5Tg3yG55kAherNwhTkTER84nyUFzpump · Test 1s Group Guard Demo: https://t.me/u10_shield_bot?start=try_json",
+      "id": "u10-trend-DiQ2Lom6L6X1",
+      "url": "https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-noclaude-diq2lo.html",
+      "title": "🟢 Trending Solana Audit: $NOCLAUDE — CLEANER POOL (12/100)",
+      "content_text": "Solana CA: DiQ2Lom6L6X1yGzGU8FhrYYcq63NmqduW2hNtzQmpump. Instant <1s Telegram scan: https://t.me/u10_shield_bot?start=ca_DiQ2Lom6L6X1yGzGU8FhrYYcq63NmqduW2hNtzQmpump · Test 1s Group Guard Demo: https://t.me/u10_shield_bot?start=try_json",
       "tags": [
         "solana",
         "audit",
-        "kekius"
+        "noclaude"
       ]
     }
   ]
