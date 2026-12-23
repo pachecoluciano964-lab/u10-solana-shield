@@ -19,21 +19,9 @@
 
 ## Current 24h Blocked High-Risk Solana / Pump.fun Tokens
 
-- **$SOLucky** (`6qrMYksfbZsExEkQoHZPYjnvX1cJdmtkAxPPNrtopump`): 机器人盘 (Bot 51.3%·99%刷量) — Instant re-scan: https://t.me/u10_shield_bot?start=ca_6qrMYksfbZsExEkQoHZPYjnvX1cJdmtkAxPPNrtopump
+- **$SOLucky** (`6qrMYksfbZsExEkQoHZPYjnvX1cJdmtkAxPPNrtopump`): 机器人盘 (Bot 51.3%) — Instant re-scan: https://t.me/u10_shield_bot?start=ca_6qrMYksfbZsExEkQoHZPYjnvX1cJdmtkAxPPNrtopump
 - **$Hetch** (`9G6uxr3zCLGL2kpcgRyvKcHST3zUTDSRrmGSuztzpump`): 安检高危 (Rug高危·Bot57%) — Instant re-scan: https://t.me/u10_shield_bot?start=ca_9G6uxr3zCLGL2kpcgRyvKcHST3zUTDSRrmGSuztzpump
-- **$Treeman** (`E5CrvrKDBLDREPVbPsLNgykkATSMVza4iyYQxM9Jpump`): 安检高危 (Rug高危·Bot67%·96%刷量·发172币) — Instant re-scan: https://t.me/u10_shield_bot?start=ca_E5CrvrKDBLDREPVbPsLNgykkATSMVza4iyYQxM9Jpump
-- **$SHIBMAS** (`FqyXQECeRqQA6oSo5YBk24dWUXBycEqDToYqhTzepump`): 安检高危 (Rug高危·发1133币) — Instant re-scan: https://t.me/u10_shield_bot?start=ca_FqyXQECeRqQA6oSo5YBk24dWUXBycEqDToYqhTzepump
-- **$Zcashed** (`23LbZ4PtgX1rVsL5xQa6jVMdHYeE7PADX78cde1Wpump`): 安检高危 (Rug高危) — Instant re-scan: https://t.me/u10_shield_bot?start=ca_23LbZ4PtgX1rVsL5xQa6jVMdHYeE7PADX78cde1Wpump
-- **$Pilly** (`CSKiKhbDX56ssNLrmEet8fAgX2kQRC2bCXAJcsvkKSST`): 安检高危 (Rug高危) — Instant re-scan: https://t.me/u10_shield_bot?start=ca_CSKiKhbDX56ssNLrmEet8fAgX2kQRC2bCXAJcsvkKSST
-- **$zPOOL** (`Db8DvYcVa9hHDvZmXwKaycwTZhQG6Yw7L3Dcve1vxxxx`): 安检高危 (Rug高危) — Instant re-scan: https://t.me/u10_shield_bot?start=ca_Db8DvYcVa9hHDvZmXwKaycwTZhQG6Yw7L3Dcve1vxxxx
-- **$CHIP LOCK** (`BdgyvfPJsCkvsXCTF45K8iHFZ3rNX3mKJvGarVM9S1Vb`): 安检高危 (Rug高危) — Instant re-scan: https://t.me/u10_shield_bot?start=ca_BdgyvfPJsCkvsXCTF45K8iHFZ3rNX3mKJvGarVM9S1Vb
-- **$SANTA FORCE** (`AMm8ziKJeg7Y8f5MunizaPv5WBAM7duoJjHXRcUupump`): 安检高危 (Rug高危) — Instant re-scan: https://t.me/u10_shield_bot?start=ca_AMm8ziKJeg7Y8f5MunizaPv5WBAM7duoJjHXRcUupump
-- **$Santa** (`9MU9ghXZRETRqqD9wBpTbhDBoA3npbHkkRgYfsBipump`): 安检高危 (Rug高危) — Instant re-scan: https://t.me/u10_shield_bot?start=ca_9MU9ghXZRETRqqD9wBpTbhDBoA3npbHkkRgYfsBipump
-- **$ZEN** (`65WPNMp3LZmx8ckHGAW1gWub9ivezZbegtxqbvSspump`): 安检高危 (Rug高危) — Instant re-scan: https://t.me/u10_shield_bot?start=ca_65WPNMp3LZmx8ckHGAW1gWub9ivezZbegtxqbvSspump
-- **$ToldYou** (`RX2ZSaswUtev3ShgMLMKvuzRqp6yVughriUwHiFpump`): 安检高危 (Rug高危) — Instant re-scan: https://t.me/u10_shield_bot?start=ca_RX2ZSaswUtev3ShgMLMKvuzRqp6yVughriUwHiFpump
-- **$SI** (`6KPSUxSUYfZ9kQETjt5u4s9Rwqo4sHaJGBtNQq3Fpump`): 安检高危 (Rug高危) — Instant re-scan: https://t.me/u10_shield_bot?start=ca_6KPSUxSUYfZ9kQETjt5u4s9Rwqo4sHaJGBtNQq3Fpump
-- **$ZELDA** (`HXDeN3DserrQnCrWMB38uybhhtQzTeRsset53We7pump`): 安检高危 (Rug高危) — Instant re-scan: https://t.me/u10_shield_bot?start=ca_HXDeN3DserrQnCrWMB38uybhhtQzTeRsset53We7pump
-- **$CHRISTMAS** (`GZhtLyjrFxif8Q9CbTtvZvJsScnRhkDkcsKH7c1vpump`): 安检高危 (Rug高危) — Instant re-scan: https://t.me/u10_shield_bot?start=ca_GZhtLyjrFxif8Q9CbTtvZvJsScnRhkDkcsKH7c1vpump
+- **$Treeman** (`E5CrvrKDBLDREPVbPsLNgykkATSMVza4iyYQxM9Jpump`): 安检高危 (Rug高危·Bot67%·97%刷量·发172币) — Instant re-scan: https://t.me/u10_shield_bot?start=ca_E5CrvrKDBLDREPVbPsLNgykkATSMVza4iyYQxM9Jpump
 
 ## Current Hourly Audited Trending Solana Tokens
 
