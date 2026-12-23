@@ -192,13 +192,13 @@
       "probe_status": "ok",
       "t4_non_pump": {
         "buys": 4,
-        "days_collected": 4,
+        "days_collected": 5,
         "locked_pnl_usd": -0.8171,
         "mode": "1U_live_probe+8gate",
         "open": 0,
         "pnl_usd": -0.8171,
         "total_pnl_usd": -0.8171,
-        "unique_spl_mints": 118
+        "unique_spl_mints": 149
       },
       "t5_second_wave": {
         "buys": 0,
@@ -210,13 +210,13 @@
       },
       "t6_crosschain": {
         "by_chain": {
-          "base": 80,
-          "bsc": 80
+          "base": 120,
+          "bsc": 120
         },
-        "days_collected": 3,
+        "days_collected": 4,
         "goplus_coverage_pct": 100.0,
         "mode": "read_only_8gate",
-        "unique_tokens": 160
+        "unique_tokens": 240
       },
       "v46_frozen_sha": "2bf9c35e6b8a8749",
       "v46_zero_touch_law": true
@@ -342,8 +342,8 @@
     "today_closed_trades": [],
     "today_pnl_usd": 0,
     "total_withdrawn_usd": 0.0,
-    "toxic_ant_bot_24h": 4,
-    "toxic_blocks_24h": 108,
+    "toxic_ant_bot_24h": 5,
+    "toxic_blocks_24h": 106,
     "toxic_top": [
       {
         "ave_url": "https://ave.ai/token/Gkwr6C1Hh6YiJJSxKszdGMFPBBrLa5bseLXvzx1gpump-solana",
@@ -354,25 +354,25 @@
         "symbol": "Milk"
       },
       {
+        "ave_url": "https://ave.ai/token/65WPNMp3LZmx8ckHGAW1gWub9ivezZbegtxqbvSspump-solana",
+        "evidence": "Rug高危·Bot49%·发1129币",
+        "kind": "安检高危",
+        "mint": "65WPNMp3LZmx8ckHGAW1gWub9ivezZbegtxqbvSspump",
+        "pump_url": "https://pump.fun/coin/65WPNMp3LZmx8ckHGAW1gWub9ivezZbegtxqbvSspump",
+        "symbol": "ZEN"
+      },
+      {
         "ave_url": "https://ave.ai/token/RX2ZSaswUtev3ShgMLMKvuzRqp6yVughriUwHiFpump-solana",
         "evidence": "Rug高危·Bot56%·发25币",
         "kind": "安检高危",
         "mint": "RX2ZSaswUtev3ShgMLMKvuzRqp6yVughriUwHiFpump",
         "pump_url": "https://pump.fun/coin/RX2ZSaswUtev3ShgMLMKvuzRqp6yVughriUwHiFpump",
         "symbol": "ToldYou"
-      },
-      {
-        "ave_url": "https://ave.ai/token/6KPSUxSUYfZ9kQETjt5u4s9Rwqo4sHaJGBtNQq3Fpump-solana",
-        "evidence": "Rug高危·Bot46%",
-        "kind": "安检高危",
-        "mint": "6KPSUxSUYfZ9kQETjt5u4s9Rwqo4sHaJGBtNQq3Fpump",
-        "pump_url": "https://pump.fun/coin/6KPSUxSUYfZ9kQETjt5u4s9Rwqo4sHaJGBtNQq3Fpump",
-        "symbol": "SI"
       }
     ],
-    "toxic_unique_24h": 76,
-    "updated_sgt": "2026-12-23 08:14",
-    "updated_ts": 1797984850.0,
+    "toxic_unique_24h": 75,
+    "updated_sgt": "2026-12-23 10:32",
+    "updated_ts": 1797993129.3,
     "vault_locked_usd": 2.04,
     "version": "U10-V7.0",
     "vip_active_seats": 0,
@@ -471,7 +471,7 @@
     "wins_total": 12
   },
   "toxic_24h": {
-    "ant_bot_blocks_24h": 4,
+    "ant_bot_blocks_24h": 5,
     "can_execute": false,
     "channel_url": "https://t.me/u10_lab",
     "top": [
@@ -484,25 +484,25 @@
         "symbol": "Milk"
       },
       {
+        "ave_url": "https://ave.ai/token/65WPNMp3LZmx8ckHGAW1gWub9ivezZbegtxqbvSspump-solana",
+        "evidence": "Rug高危·Bot49%·发1129币",
+        "kind": "安检高危",
+        "mint": "65WPNMp3LZmx8ckHGAW1gWub9ivezZbegtxqbvSspump",
+        "pump_url": "https://pump.fun/coin/65WPNMp3LZmx8ckHGAW1gWub9ivezZbegtxqbvSspump",
+        "symbol": "ZEN"
+      },
+      {
         "ave_url": "https://ave.ai/token/RX2ZSaswUtev3ShgMLMKvuzRqp6yVughriUwHiFpump-solana",
         "evidence": "Rug高危·Bot56%·发25币",
         "kind": "安检高危",
         "mint": "RX2ZSaswUtev3ShgMLMKvuzRqp6yVughriUwHiFpump",
         "pump_url": "https://pump.fun/coin/RX2ZSaswUtev3ShgMLMKvuzRqp6yVughriUwHiFpump",
         "symbol": "ToldYou"
-      },
-      {
-        "ave_url": "https://ave.ai/token/6KPSUxSUYfZ9kQETjt5u4s9Rwqo4sHaJGBtNQq3Fpump-solana",
-        "evidence": "Rug高危·Bot46%",
-        "kind": "安检高危",
-        "mint": "6KPSUxSUYfZ9kQETjt5u4s9Rwqo4sHaJGBtNQq3Fpump",
-        "pump_url": "https://pump.fun/coin/6KPSUxSUYfZ9kQETjt5u4s9Rwqo4sHaJGBtNQq3Fpump",
-        "symbol": "SI"
       }
     ],
-    "total_blocks_24h": 108,
-    "unique_tokens_24h": 76,
-    "updated_sgt": "2026-12-23 08:14",
+    "total_blocks_24h": 106,
+    "unique_tokens_24h": 75,
+    "updated_sgt": "2026-12-23 10:32",
     "version": "U10-V7.0"
   },
   "version": "U10-V7.0"
