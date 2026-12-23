@@ -1,12 +1,12 @@
 # 🔥 Live Trending Solana Token Safety Audits (U10 Aegis V7.0 · Hourly Automated)
 
-> **🧪 Test 1s Zero-Collision Rug Guard Demo in DM First**: https://t.me/u10_shield_bot?start=try_trend (Inline: `@u10_shield_bot <CA>`)
+> **🎁 Free 48h S1 Radar Trial + `/watch` 10s Rug-Escape Guard (V4.8 Stealth-Sybil Shield)**: https://t.me/u10_shield_bot?start=trial48 (Inline: `@u10_shield_bot <CA>`)
 > **100% Solscan Public Live Proof (Seat 000)**: https://t.me/u10_lab (`12/18 wins · 66.7% WR` · `-15.12 U`)
-> **💎 Early-Bird Plans (30s Solana USDT Auto-Activation)**: **S1 Radar `$9.9/mo`** · **S2 Dynamic Breakeven Moonbag `$39.9/mo`** -> https://t.me/u10_shield_bot?start=vip
+> **💎 Early-Bird Plans (Native SOL 5s / USDT Auto-Activation)**: **S1 Radar `$9.9/mo`** · **S2 Dynamic Breakeven Moonbag `$29.9/mo` (8-coin `/watch`)** -> https://t.me/u10_shield_bot?start=vip
 > **G4 Solana Group Admins (Founding 30)**: Add `@u10_shield_bot` free -> **Free 30d S1 Radar + 25% Auto Recurring USDT + 5% Scout Bonus** -> https://t.me/u10_shield_bot?start=partner (https://pachecoluciano964-lab.github.io/u10-solana-shield/partner.html)
 > **Portal**: https://pachecoluciano964-lab.github.io/u10-solana-shield/
 
-## 🔥 Live Trending Solana Tokens — Hourly RugCheck & Liquidity Audit (`2026-12-24 00:58 UTC+8`)
+## 🔥 Live Trending Solana Tokens — Hourly RugCheck & Liquidity Audit (`2026-12-24 01:20 UTC+8`)
 
 Auto-audited hourly from live high-volume Solana / Pump.fun pairs (DexScreener + RugCheck + 10U Shield). See full report in [TRENDING_AUDIT.md](./TRENDING_AUDIT.md) or [JSON API](https://pachecoluciano964-lab.github.io/u10-solana-shield/api/v1/trending_audit.json).
 
