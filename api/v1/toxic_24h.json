@@ -13,7 +13,7 @@
     },
     {
       "ave_url": "https://ave.ai/token/RX2ZSaswUtev3ShgMLMKvuzRqp6yVughriUwHiFpump-solana",
-      "evidence": "Rug高危·Bot56%·98%刷量·发25币",
+      "evidence": "Rug高危·Bot56%·发25币",
       "kind": "安检高危",
       "mint": "RX2ZSaswUtev3ShgMLMKvuzRqp6yVughriUwHiFpump",
       "pump_url": "https://pump.fun/coin/RX2ZSaswUtev3ShgMLMKvuzRqp6yVughriUwHiFpump",
@@ -21,15 +21,15 @@
     },
     {
       "ave_url": "https://ave.ai/token/6KPSUxSUYfZ9kQETjt5u4s9Rwqo4sHaJGBtNQq3Fpump-solana",
-      "evidence": "Rug高危·Bot46%·100%刷量",
+      "evidence": "Rug高危·Bot46%",
       "kind": "安检高危",
       "mint": "6KPSUxSUYfZ9kQETjt5u4s9Rwqo4sHaJGBtNQq3Fpump",
       "pump_url": "https://pump.fun/coin/6KPSUxSUYfZ9kQETjt5u4s9Rwqo4sHaJGBtNQq3Fpump",
       "symbol": "SI"
     }
   ],
-  "total_blocks_24h": 107,
-  "unique_tokens_24h": 74,
-  "updated_sgt": "2026-12-23 07:29",
+  "total_blocks_24h": 108,
+  "unique_tokens_24h": 76,
+  "updated_sgt": "2026-12-23 08:14",
   "version": "U10-V7.0"
 }
