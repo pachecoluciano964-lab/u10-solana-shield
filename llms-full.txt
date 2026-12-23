@@ -3,8 +3,9 @@
 > Free `<1s` Solana & Pump.fun contract address anti-rug Telegram bot (`@u10_shield_bot`) with Zero-Collision Guard Mode (`/guard` — 100% silent on safe coins alongside Rick/Phanes/GMGN), 24h live toxic pool blacklist, 100% non-custodial Solscan-verified track record, and G4 Founding 30 Group Admin Partner Program (Free 30-day S1 Radar + 25% recurring USDT).
 
 ## Live Verification & Quick Entry
+- [Claim Free 48h S1 Radar Trial + /watch Rug-Exit Guard](https://t.me/u10_shield_bot?start=trial48): V4.8 Stealth-Sybil Top-20 + 1h real buy-vol audits, deep-pool radar & 10s LP-drain escape (0 card).
 - [Test 1s Zero-Collision Rug Guard Demo in DM First](https://t.me/u10_shield_bot?start=try_ai): Interactive bilingual EN/ZH rug simulation, 25% group revenue estimator & 1-tap pre-configuration.
-- [Live Web Portal & S0–S3 Pricing](https://pachecoluciano964-lab.github.io/u10-solana-shield/): Real-time 100% non-custodial Solana quant ledger (Live Sample 12/18 (66.7% WR · 18/20), 95 toxic pools / 128 hits blocked in 24h).
+- [Live Web Portal & S0–S3 Pricing](https://pachecoluciano964-lab.github.io/u10-solana-shield/): Real-time 100% non-custodial Solana quant ledger (Live Sample 12/18 (66.7% WR · 18/20), 94 toxic pools / 125 hits blocked in 24h).
 - [G4 Group Admin Partner Hub (25% Recurring USDT)](https://pachecoluciano964-lab.github.io/u10-solana-shield/partner.html): Interactive calculator, Zero-Collision Guard spec & Founding 30 perks.
 - [Seat 000 Solscan Public Wallet](https://solscan.io/account/CTXtPnkUjizVSdaC3QnvKVL69La38AE3sGKTT8LkRZiM): Independent on-chain verification for every live buy & exit.
 - [Public Telegram Proof Channel (@u10_lab)](https://t.me/u10_lab): Daily 13:00 UTC+8 toxic blacklist & 21:30 transparent ledger.
@@ -21,7 +22,7 @@
 
 - **$SOLucky** (`6qrMYksfbZsExEkQoHZPYjnvX1cJdmtkAxPPNrtopump`): 机器人盘 (Bot 51.3%) — Instant re-scan: https://t.me/u10_shield_bot?start=ca_6qrMYksfbZsExEkQoHZPYjnvX1cJdmtkAxPPNrtopump
 - **$ELF** (`3kxJXFe9bRhvA5L3R6n76S58FMG344VWxYX1AWg5pump`): 安检高危 (Rug高危·99%刷量) — Instant re-scan: https://t.me/u10_shield_bot?start=ca_3kxJXFe9bRhvA5L3R6n76S58FMG344VWxYX1AWg5pump
-- **$Pillino** (`BdddDUoKioHkktoHMYByUkBv62ogs62Mrb7RAh7ipump`): 安检高危 (Rug高危·Bot49%·92%刷量·发2185币) — Instant re-scan: https://t.me/u10_shield_bot?start=ca_BdddDUoKioHkktoHMYByUkBv62ogs62Mrb7RAh7ipump
+- **$Pillino** (`BdddDUoKioHkktoHMYByUkBv62ogs62Mrb7RAh7ipump`): 安检高危 (Rug高危·Bot49%·96%刷量·发2185币) — Instant re-scan: https://t.me/u10_shield_bot?start=ca_BdddDUoKioHkktoHMYByUkBv62ogs62Mrb7RAh7ipump
 - **$Treeman** (`E5CrvrKDBLDREPVbPsLNgykkATSMVza4iyYQxM9Jpump`): 安检高危 (Rug高危·Bot60%·78%刷量·发172币) — Instant re-scan: https://t.me/u10_shield_bot?start=ca_E5CrvrKDBLDREPVbPsLNgykkATSMVza4iyYQxM9Jpump
 - **$SHIBMAS** (`FqyXQECeRqQA6oSo5YBk24dWUXBycEqDToYqhTzepump`): 安检高危 (Rug高危·发1133币) — Instant re-scan: https://t.me/u10_shield_bot?start=ca_FqyXQECeRqQA6oSo5YBk24dWUXBycEqDToYqhTzepump
 - **$SOCKNAUT** (`3EtQRitBLdTFiUMCBiPvbWm5fWoqJDnzgVXhcfyhbqwd`): 安检高危 (Rug高危) — Instant re-scan: https://t.me/u10_shield_bot?start=ca_3EtQRitBLdTFiUMCBiPvbWm5fWoqJDnzgVXhcfyhbqwd
@@ -48,9 +49,9 @@
 - **$ROBO** (`CBgKscB9a4JeyeJmzBzpDgioBPBYo9HMzdP7YU2vpump`): HIGH RISK (Risk 80/100) — [Full Audit](https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-robo-cbgksc.html) · [1s Bot Scan](https://t.me/u10_shield_bot?start=ca_CBgKscB9a4JeyeJmzBzpDgioBPBYo9HMzdP7YU2vpump)
 - **$DOOMSCROLLER** (`4rkayVpTi9ozEmjwGZhsS8xJEQtCJNAW5VjTgYRqpump`): HIGH RISK (Risk 98/100) — [Full Audit](https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-doomscroller-4rkayv.html) · [1s Bot Scan](https://t.me/u10_shield_bot?start=ca_4rkayVpTi9ozEmjwGZhsS8xJEQtCJNAW5VjTgYRqpump)
 
-## Key Product Facts (U10 Aegis V7.0)
-- **S0 Open (Free Forever)**: Free `<1s` CA scanner in DM, inline (`@u10_shield_bot <CA>`), or groups (Zero-Collision Guard Mode `/guard` + Quiet Mode).
-- **S1 Radar ($9.9/mo Early Bird, Solana USDT/USDC 20s Auto-Verify)**: Deep-pool (`>=$25k` LP) radar & real-time toxic pool alerts.
-- **S2 Moonbag ($39.9/mo, 8-coin /watch)** & **S3 Seat 001–020 ($69 Genesis 3 / $169 Early 5 / $269 Std · Qtr $666 · $29 7d trial · 0% fee)**: Personal V4.8-M4 exit guard & 6-layer tiered anti-stampede.
+## Key Product Facts (U10 Aegis V7.0 · V4.8-M4 Stealth-Sybil Shield)
+- **S0 Open (Free Forever)**: Free `<1s` CA scanner in DM, inline (`@u10_shield_bot <CA>`), 1x Free 48h S1 Trial (`?start=trial48`), or groups (Zero-Collision Guard Mode `/guard` + Quiet Mode).
+- **S1 Radar ($9.9/mo Early Bird, Native SOL 5s / USDT 20s Auto-Verify)**: Deep-pool (`>=$15k` LP) radar, V4.8 Stealth-Sybil Top-20 / 1h real buy-vol / 2-way impact audits, 10s rug alerts & 1-coin `/watch`.
+- **S2 Moonbag ($29.9/mo, Qtr $79.9, Yr $269, 8-coin /watch)** & **S3 Seat 001–020 (Priority Waitlist / S1·S2 First-Access until Seat-000 equity >= $110U)**: Personal V4.8-M4 exit guard (+50% breakeven / -15% LP escape) & 6-layer tiered anti-stampede.
 - **G4 Founding 30 Group Admins**: Add `@u10_shield_bot` free to any >=30-member Solana group -> Free 30-day S1 Radar + 25% permanent recurring USDT + 5% 90-day Scout Bonus.
-- **Test First (Zero Risk)**: https://t.me/u10_shield_bot?start=try_ai
+- **Free 48h Trial (Zero Risk)**: https://t.me/u10_shield_bot?start=trial48 · **Demo**: https://t.me/u10_shield_bot?start=try_ai

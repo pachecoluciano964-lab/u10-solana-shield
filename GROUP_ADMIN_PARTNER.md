@@ -5,7 +5,7 @@
 > **3-Second Direct Group Install**: https://t.me/u10_shield_bot?startgroup=true
 > **Interactive Revenue Calculator & Partner Portal**: https://pachecoluciano964-lab.github.io/u10-solana-shield/partner.html
 > **Seat 000 Public Live Track Record (Auto-Syncing)**: **12/18 wins (66.7% WR · Live Accumulating)** · Realized `-15.12 U` · [Solscan Proof](https://solscan.io/account/CTXtPnkUjizVSdaC3QnvKVL69La38AE3sGKTT8LkRZiM) · [Live Channel @u10_lab](https://t.me/u10_lab)
-> **24h Shield Protection**: `95` unique Solana/Pump.fun toxic pools blocked (`128` hits) · Updated `2026-12-24 00:56 UTC+8`
+> **24h Shield Protection**: `94` unique Solana/Pump.fun toxic pools blocked (`125` hits) · Updated `2026-12-24 01:20 UTC+8`
 
 ---
 
@@ -29,7 +29,7 @@
 | :--- | :---: | :---: | :---: | :---: |
 | **S1 Radar (Early Bird)** | `$9.9 / mo` | **`$2.48 / mo`** | `$1.98 / mo` | `$0.50 / mo` |
 | **S1 Radar (Regular)** | `$19.9 / mo` | **`$4.98 / mo`** | `$3.98 / mo` | `$1.00 / mo` |
-| **S2 Moonbag** | `$39.9 / mo` | **`$9.98 / mo`** | `$7.98 / mo` | `$2.00 / mo` |
+| **S2 Moonbag** | `$29.9 / mo` | **`$7.48 / mo`** | `$5.98 / mo` | `$1.50 / mo` |
 | **S3 Seat (001–020, 20 Cap)** | `$69 / $169 / $269` | **`$17.25 – $67.25 / mo`** | `$13.80 – $53.80 / mo` | `$3.45 – $13.45 / mo` |
 
 *Every renewal pays the exact same percentage automatically (verified on-chain in 20s via Solana SPL USDT/USDC).*
@@ -38,7 +38,7 @@
 
 ## 3. 中文快速说明｜Solana 土狗群主零成本变现（G4 创世前 30 席，余 30 席）
 
-1. **为什么群友愿意用、群主零顾虑**：10U天穹 V7.0 实盘公开账本已跑出 **12/18 胜（66.7% 胜率）**、近 24h 实测拦截 **95 个毒池**；拉 `@u10_shield_bot` 进群**无需管理员权限、默认 `/quiet` 极净 0 刷屏**，仅在群友发 Solana 合约时 1 秒出体检报告。
+1. **为什么群友愿意用、群主零顾虑**：10U天穹 V7.0 实盘公开账本已跑出 **12/18 胜（66.7% 胜率）**、近 24h 实测拦截 **94 个毒池**；拉 `@u10_shield_bot` 进群**无需管理员权限、默认 `/quiet` 极净 0 刷屏**，仅在群友发 Solana 合约时 1 秒出体检报告。
 2. **装群即锁永久 25% 自动分佣**：拉进 ≥30 人真实打狗群，自动立送 **30 天 S1 雷达版**，并永久锁定 **25% 续费返佣**（不需要发广告、不需要置顶，群内每张扫币卡自动带你的归因；哪怕只出 1 位 S3 席位大户每月稳拿 **67.25 USDT**）。
 3. **群主拉群主伯乐奖**：用 `/partner` 里的专属链接推荐同行群主装群，每成功 1 个 ≥30 人群，额外送你 **+15 天 S1 雷达 + 该群前 90 天流水 5% 现金伯乐奖**！
 

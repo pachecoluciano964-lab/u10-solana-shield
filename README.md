@@ -5,10 +5,11 @@
 > **Live Trending Solana Audits (G1 Hourly)**: https://pachecoluciano964-lab.github.io/u10-solana-shield/TRENDING_AUDIT.md
 > **24h Blocked Toxic Pools (S0 Open)**: https://pachecoluciano964-lab.github.io/u10-solana-shield/toxic.html
 > **Programmatic Token Audit Directory (SEO)**: https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/index.html
+> **🎁 Free 48h S1 Radar Trial + `/watch` 10s Rug-Escape Guard (V4.8 Stealth-Sybil)**: https://t.me/u10_shield_bot?start=trial48
 > **🧪 Test 1s Rug Guard Demo in DM First (Zero Risk)**: https://t.me/u10_shield_bot?start=try_gh
 > **Free `<1s` Telegram CA Scanner (S0 Open)**: https://t.me/u10_shield_bot?start=try_gh
 > **100% Non-Custodial Live Proof Channel (S0 Open)**: https://t.me/u10_lab
-> **Last Synced**: `2026-12-24 00:56 UTC+8`
+> **Last Synced**: `2026-12-24 01:20 UTC+8`
 
 ---
 
@@ -19,8 +20,8 @@
 | **System Version & Trading Core** | **10U天穹 V7.0** (`T0` Flywheel · `T1` Core · `T2` Sniper · `T3` Grad) |
 | **Seat 000 Public Live Track Record** | Day 8 · **Live Sample 12/18 (66.7% WR · 18/20)** · Realized `-15.12 U` *(auto-updated on every closed trade)* |
 | **T4 Non-Pump Probe (LaunchLab / DBC · Isolated 1U)** | **4 buys** · Net `-0.82 U` *(physically isolated from V4.8-M4 core)* |
-| **24h Blocked Unique Toxic Tokens** | **95** tokens (128 total blocks, 3 ant-bot wash traps) |
-| **S3 Seat Tier (001–020 · 0% Fee)** | **Genesis `$69` (3) · Early `$169` (5) · Std `$269` (Qtr `$666`) · Trial `$29/7d`** ([Claim S3 Seat](https://t.me/u10_shield_bot?start=vip)) |
+| **24h Blocked Unique Toxic Tokens** | **94** tokens (125 total blocks, 3 ant-bot wash traps) |
+| **S3 Seat Tier (001–020 · 0% Fee)** | **Priority Waitlist / S1·S2 First-Access** *(Public opens when Seat-000 equity returns ≥$110U · Genesis `$69` / Early `$169` / Std `$269`)* ([Join Waitlist](https://t.me/u10_shield_bot?start=vipwait)) |
 | **Seat 000 Wallet (Solscan Proof)** | [`CTXtPnkUjizVSdaC3QnvKVL69La38AE3sGKTT8LkRZiM`](https://solscan.io/account/CTXtPnkUjizVSdaC3QnvKVL69La38AE3sGKTT8LkRZiM) |
 | **Open Machine-Readable Feeds** | [RSS 2.0](https://pachecoluciano964-lab.github.io/u10-solana-shield/feed.xml) · [Trending Audit JSON](https://pachecoluciano964-lab.github.io/u10-solana-shield/api/v1/trending_audit.json) · [Toxic 24h JSON](https://pachecoluciano964-lab.github.io/u10-solana-shield/api/v1/toxic_24h.json) · [Public Feed JSON](https://pachecoluciano964-lab.github.io/u10-solana-shield/api/v1/feed.json) |
 ---
@@ -49,9 +50,9 @@ Auto-audited hourly from live high-volume Solana / Pump.fun pairs (DexScreener +
 
 Check any Solana or Pump.fun contract address in under 1 second using DexScreener + RugCheck + U10 Aegis V7.0 live risk shield:
 
-- **S0 Open (Free Forever)**: Inline `@u10_shield_bot <Solana CA>` in any chat or add free to your group: https://t.me/u10_shield_bot?startgroup=true
-- **S1 Radar (`$9.9/mo` Early Bird, Solana USDT/USDC)**: Real-time deep-pool (`>=$25k` LP) radar & 10s rug alerts: https://t.me/u10_shield_bot?start=vip
-- **S2 Moonbag (`$39.9/mo`, 0% sell fee, 8-coin `/watch`) & S3 Seat 001–020 (`$69` Genesis 3 / `$169` Early 5 / `$269` Std · Qtr `$666` · `$29` 7d trial, 0% fee)**: Live buy/exit sync, personal V4.8-M4 exit watcher & 6-layer tiered anti-stampede execution.
+- **S0 Open (Free Forever)**: Inline `@u10_shield_bot <Solana CA>` in any chat, claim **1x Free 48h S1 Radar Trial (`?start=trial48`)**, or add free to your group: https://t.me/u10_shield_bot?startgroup=true
+- **S1 Radar (`$9.9/mo` Early Bird, Native SOL 5s / USDT)**: Real-time deep-pool (`>=$15k` LP) radar, **V4.8 Stealth-Sybil Top-20 + 1h Real Buy-Vol + 2-Way Impact** audit, 10s rug alerts & 1-coin `/watch`: https://t.me/u10_shield_bot?start=trial48
+- **S2 Moonbag (`$29.9/mo`, Qtr `$79.9`, Yr `$269`, 0% sell fee, 8-coin `/watch`) & S3 Seat 001–020 (Priority Waitlist / S1·S2 First-Access until Seat-000 ≥$110U)**: Live Seat-000 buy/exit sync, personal V4.8-M4 exit watcher (+50% breakeven / -15% LP escape) & 6-layer anti-stampede execution.
 
 ---
 
@@ -77,7 +78,7 @@ Run a Solana, Pump.fun, or Meme Telegram community? Protect your group from rugs
 | :--- | :--- | :--- | :--- | :--- |
 | **SOLucky** | 机器人盘 | Bot 51.3% | `6qrMYksfbZsExEkQoHZPYjnvX1cJdmtkAxPPNrtopump` | [Ave.ai](https://ave.ai/token/6qrMYksfbZsExEkQoHZPYjnvX1cJdmtkAxPPNrtopump-solana) / [Pump.fun](https://pump.fun/coin/6qrMYksfbZsExEkQoHZPYjnvX1cJdmtkAxPPNrtopump) |
 | **ELF** | 安检高危 | Rug高危·99%刷量 | `3kxJXFe9bRhvA5L3R6n76S58FMG344VWxYX1AWg5pump` | [Ave.ai](https://ave.ai/token/3kxJXFe9bRhvA5L3R6n76S58FMG344VWxYX1AWg5pump-solana) / [Pump.fun](https://pump.fun/coin/3kxJXFe9bRhvA5L3R6n76S58FMG344VWxYX1AWg5pump) |
-| **Pillino** | 安检高危 | Rug高危·Bot49%·92%刷量·发2185币 | `BdddDUoKioHkktoHMYByUkBv62ogs62Mrb7RAh7ipump` | [Ave.ai](https://ave.ai/token/BdddDUoKioHkktoHMYByUkBv62ogs62Mrb7RAh7ipump-solana) / [Pump.fun](https://pump.fun/coin/BdddDUoKioHkktoHMYByUkBv62ogs62Mrb7RAh7ipump) |
+| **Pillino** | 安检高危 | Rug高危·Bot49%·96%刷量·发2185币 | `BdddDUoKioHkktoHMYByUkBv62ogs62Mrb7RAh7ipump` | [Ave.ai](https://ave.ai/token/BdddDUoKioHkktoHMYByUkBv62ogs62Mrb7RAh7ipump-solana) / [Pump.fun](https://pump.fun/coin/BdddDUoKioHkktoHMYByUkBv62ogs62Mrb7RAh7ipump) |
 | **Treeman** | 安检高危 | Rug高危·Bot60%·78%刷量·发172币 | `E5CrvrKDBLDREPVbPsLNgykkATSMVza4iyYQxM9Jpump` | [Ave.ai](https://ave.ai/token/E5CrvrKDBLDREPVbPsLNgykkATSMVza4iyYQxM9Jpump-solana) / [Pump.fun](https://pump.fun/coin/E5CrvrKDBLDREPVbPsLNgykkATSMVza4iyYQxM9Jpump) |
 | **SHIBMAS** | 安检高危 | Rug高危·发1133币 | `FqyXQECeRqQA6oSo5YBk24dWUXBycEqDToYqhTzepump` | [Ave.ai](https://ave.ai/token/FqyXQECeRqQA6oSo5YBk24dWUXBycEqDToYqhTzepump-solana) / [Pump.fun](https://pump.fun/coin/FqyXQECeRqQA6oSo5YBk24dWUXBycEqDToYqhTzepump) |
 | **SOCKNAUT** | 安检高危 | Rug高危 | `3EtQRitBLdTFiUMCBiPvbWm5fWoqJDnzgVXhcfyhbqwd` | [Ave.ai](https://ave.ai/token/3EtQRitBLdTFiUMCBiPvbWm5fWoqJDnzgVXhcfyhbqwd-solana) / [Pump.fun](https://pump.fun/coin/3EtQRitBLdTFiUMCBiPvbWm5fWoqJDnzgVXhcfyhbqwd) |

@@ -256,14 +256,14 @@
     </div>
   </nav>
 
-  <!-- S3 Genesis 3-Seat Countdown Strip (Dynamic from public_stats.json) -->
+  <!-- S3 Gate / V4.8 Shield Top Strip (Dynamic from public_stats.json) -->
   <div class="s3-banner" id="s3-countdown-banner">
     <div class="s3-banner-txt" id="s3-countdown-txt">
-      🔥 <strong>S3 创世 3 席（$69/月 · 目标 2026-12-30 开闸倒计时）</strong>：实盘已公开 9/20 笔（88.9% 胜率 · Day 4/14）· 0 定金锁定 #001–#003 优先资格！
+      🛡️ <strong>V4.8-M4 三层防雷护甲运行中</strong>：0 门槛领 <strong>48h 免费 S1 雷达 + /watch 防撤池看护</strong> · S2 早鸟仅 <strong>$29.9/月</strong> · S3 20席当前为「限量预约 / S1·S2 老客优先通道」（主号重返 ≥110U 自动开闸公售）
     </div>
     <div class="s3-banner-cta">
       <a class="s3-pill-btn ghost" href="https://t.me/u10_shield_bot?start=trial48" target="_blank" rel="noopener" data-i18n="banner_trial">🎁 免费领 48h S1 体验</a>
-      <a class="s3-pill-btn" href="https://t.me/u10_shield_bot?start=vipwait" target="_blank" rel="noopener" data-i18n="banner_wait">👑 0定金抢 #001–#003 ($69)</a>
+      <a class="s3-pill-btn" id="s3-banner-wait-btn" href="https://t.me/u10_shield_bot?start=vipwait" target="_blank" rel="noopener" data-i18n="banner_wait">📋 S3 限量预约（老客优先）</a>
     </div>
   </div>
 
@@ -310,18 +310,18 @@
       </div>
       <div class="kpi">
         <div class="kpi-label" data-i18n="kpi_eq">活跃复利本金 / 上限</div>
-        <div class="kpi-val" id="stat-eq">103.0 / 600 U</div>
-        <div class="kpi-sub" id="stat-scale">当前复利倍率 1.50x</div>
+        <div class="kpi-val" id="stat-eq">同步中…</div>
+        <div class="kpi-sub" id="stat-scale">Solscan 链上实时拉取</div>
       </div>
       <div class="kpi">
         <div class="kpi-label" data-i18n="kpi_vault">保险箱已锁利（不可逆）</div>
-        <div class="kpi-val amber" id="stat-vault">1.01 U</div>
+        <div class="kpi-val amber" id="stat-vault">同步中…</div>
         <div class="kpi-sub" id="stat-wd">累计已提现 0.00 U</div>
       </div>
       <div class="kpi">
         <div class="kpi-label" data-i18n="kpi_trades">已公开验证实盘笔数</div>
-        <div class="kpi-val pos" id="stat-trades">9 笔 89% 胜率（8胜/1亏）</div>
-        <div class="kpi-sub" id="stat-pnl">满 20 笔公开硬账单开启 S3 首批席位</div>
+        <div class="kpi-val pos" id="stat-trades">链上同步中…</div>
+        <div class="kpi-sub" id="stat-pnl">每笔平仓附 Solscan 哈希实时更新</div>
       </div>
       <div class="kpi">
         <div class="kpi-label" data-i18n="kpi_toxic">24h 风控拦截高危毒池</div>
@@ -330,8 +330,8 @@
       </div>
       <div class="kpi">
         <div class="kpi-label" data-i18n="kpi_vip">S3 席位版（全球硬限 20 席）</div>
-        <div class="kpi-val" id="stat-vip">0 / 20 席已开</div>
-        <div class="kpi-sub" data-i18n="kpi_vip_sub">3席$69创世 · 5席$169早鸟 · 12席$269(季$666) · 0分成</div>
+        <div class="kpi-val" id="stat-vip">预约优先 · ≥110U开闸</div>
+        <div class="kpi-sub" data-i18n="kpi_vip_sub">S1/S2 老客优先 · 主号重返 ≥110U 自动公售 · 0分成</div>
       </div>
     </div>
   </section>
@@ -349,7 +349,7 @@
   <section id="pricing">
     <div class="sec-head">
       <h2 data-i18n="price_h2">四阶产品与透明定价（支持原生 SOL 5秒直付 · 0 工具费 · 0 手工分成）</h2>
-      <p data-i18n="price_p">免费 48h 体验 S1 → $9.9 双源高胜率雷达 + 排雷 → $39.9 卖点同步 + 8币个人看护 → 全球硬限 20 席分档席位，老客升舱 100% 抵扣！</p>
+      <p data-i18n="price_p">免费 48h 体验 S1 → $9.9 V4.8 隐身女巫深池雷达 + 排雷 → $29.9 卖点同步 + 8币 /watch 护仓 → 全球硬限 20 席 S3 预约优先通道，老客升舱 100% 抵扣！</p>
     </div>
 
     <div class="toggle-bar">
@@ -394,7 +394,7 @@
         <ul class="feat-list">
           <li data-i18n="s1_f1">只挑池子够深（≥$15k 起）、大户砸不穿的真机会</li>
           <li data-i18n="s1_f2">同步官方主号真买的精选单（涨超 +8% 自动标红提醒别追高）</li>
-          <li data-i18n="s1_f3">查币直接看穿机器人筹码占比和 98% 庄家自己刷的假量</li>
+          <li data-i18n="s1_f3">V4.8 深度查币：直穿隐身女巫 Top-20 阶梯仓、1h真买量、双向冲击与 98% 假量刷单</li>
           <li data-i18n="s1_f4">庄家刚撤池子（掉 15%）10 秒弹窗叫你跑 + 白送 1 个币 /watch 盯卖点</li>
           <li class="warn" data-i18n="s1_f5">订阅人多了自动提高池子门槛，不怕大家挤在一起接盘</li>
         </ul>
@@ -409,18 +409,18 @@
         <h3 data-i18n="s2_name">S2 尾仓版</h3>
         <div class="tier-desc" data-i18n="s2_desc">专治“刚卖就起飞”和“赚了 50% 不舍得走最后归零”：同步官方买卖点，还帮你 24h 盯自己买的 8 个币！</div>
         <div class="price-box">
-          <div class="price-num"><span id="p-l2">$39.9</span> <span class="price-unit" id="u-l2">/ 月 (早鸟)</span></div>
-          <div class="price-extra" data-i18n="s2_extra">支持原生 SOL 5秒直付 · 原价 $59/月 · 升 S3 没用完的钱 100% 抵掉</div>
+          <div class="price-num"><span id="p-l2">$29.9</span> <span class="price-unit" id="u-l2">/ 月 (早鸟)</span></div>
+          <div class="price-extra" data-i18n="s2_extra">支持原生 SOL 5秒直付 · 原价 $59/月（季$79.9/年$269）· 升 S3 没用完的钱 100% 抵掉</div>
         </div>
         <ul class="feat-list">
-          <li data-i18n="s2_f1">包含「S1 雷达版」全部挑好币和识破假量骗局功能</li>
+          <li data-i18n="s2_f1">包含「S1 雷达版」全部挑好币和 V4.8 隐身女巫/假量排雷功能</li>
           <li data-i18n="s2_f2">官方实盘主号什么时候买、什么时候卖回本金全程实时通知</li>
           <li data-i18n="s2_f3">王牌功能：发 /watch 帮你 24h 盯自己买的任意 8 个币（不用交私钥）</li>
           <li data-i18n="s2_f4">涨到 +50% 算好比例提醒先卖回本金，剩下纯利润安心留着搏 10 倍/20 倍</li>
           <li data-i18n="s2_f5">庄家撤池（-15%）或跌到止损（-35%）立刻私聊叫你跑，各盯各的币绝不拥挤</li>
         </ul>
         <div class="cap-pill" data-i18n="s2_cap">不限人数 · S1 升级没用完的钱 100% 自动抵扣</div>
-        <a class="btn btn-primary" href="https://t.me/u10_shield_bot?start=vip" target="_blank" rel="noopener" data-i18n="s2_btn">⚡ 原生 SOL / USDT 开通 S2 ($39.9)</a>
+        <a class="btn btn-primary" href="https://t.me/u10_shield_bot?start=vip" target="_blank" rel="noopener" data-i18n="s2_btn">⚡ 原生 SOL / USDT 开通 S2 ($29.9)</a>
       </div>
 
       <!-- S3 -->
@@ -440,8 +440,8 @@
           <li data-i18n="s3_f4">钱永远放你自己独立小钱包，私钥绝不给我们，随时一键关停</li>
           <li class="warn" data-i18n="s3_f5">到期没续费立刻放回公池给排队的抢，绝不多收第 21 个人</li>
         </ul>
-        <div class="cap-pill" id="vip-countdown-pill">🟢 #000 主实盘运行中 · Batch 1 创世 #002–#003 ($69·余2席｜#001 种子保留席) · Batch 2/3 满额解锁</div>
-        <a id="s3-cta-btn" class="btn btn-ghost" style="border-color:rgba(245,158,11,0.5);color:#fcd34d" href="https://t.me/u10_shield_bot?start=vip" target="_blank" rel="noopener">🔥 抢 S3 创世席 #002 ($69) / 先花 $29 试跑 7 天</a>
+        <div class="cap-pill" id="vip-countdown-pill">🔒 主号权益重返 ≥110U 前收口为「限量预约 / S1·S2 老客优先通道」（达标自动开闸）</div>
+        <a id="s3-cta-btn" class="btn btn-ghost" style="border-color:rgba(245,158,11,0.5);color:#fcd34d" href="https://t.me/u10_shield_bot?start=vipwait" target="_blank" rel="noopener">📋 加入 S3 限量预约（S1/S2 老客优先通道）</a>
       </div>
     </div>
   </section>
@@ -568,7 +568,7 @@
           <tr><td data-i18n="cmp_r3_0">Bot% + 98%刷量穿透体检</td><td data-i18n="cmp_r3_1">每日 13:00/17:00 公开榜</td><td data-i18n="cmp_r3_2">✅ 深度体检卡+10s预警</td><td data-i18n="cmp_r3_3">✅ 深度体检卡+10s预警</td><td data-i18n="cmp_r3_4">✅ 硬拦截保护</td></tr>
           <tr><td data-i18n="cmp_r4_0">/watch 个人持仓 V4.8-M4 卖点看护</td><td>—</td><td data-i18n="cmp_r4_2">✅ 免费体验 1 币</td><td data-i18n="cmp_r4_3">✅ 同时看护 8 币(无限容量)</td><td data-i18n="cmp_r4_4">✅ 8 币看护 + 全自动买卖</td></tr>
           <tr><td data-i18n="cmp_r5_0">支付方式与零门槛试用</td><td data-i18n="cmp_r5_1">永久免费</td><td data-i18n="cmp_r5_2">免费 48h 体验 · 原生 SOL / USDT</td><td data-i18n="cmp_r5_3">原生 SOL (5s) / USDT / USDC</td><td data-i18n="cmp_r5_4">原生 SOL / USDT · $29 7天试跑</td></tr>
-          <tr><td data-i18n="cmp_r6_0">透明预付定价（0工具费·0手工分成）</td><td data-i18n="cmp_r6_1">永久免费</td><td>$9.9 / $19.9 mo</td><td>$39.9 / $59 mo</td><td data-i18n="cmp_r6_4">创世$69(3席)/早鸟$169(5席)/标准$269(季$666) · 试跑$29</td></tr>
+          <tr><td data-i18n="cmp_r6_0">透明预付定价（0工具费·0手工分成）</td><td data-i18n="cmp_r6_1">永久免费</td><td>$9.9 / $19.9 mo</td><td>$29.9 / $59 mo</td><td data-i18n="cmp_r6_4">创世$69(3席)/早鸟$169(5席)/标准$269(季$666) · ≥110U公售/老客优先</td></tr>
           <tr><td data-i18n="cmp_r7_0">升级抵扣与服务期保障</td><td data-i18n="cmp_r7_1">G4创世群主永久25%(送30天S1)</td><td data-i18n="cmp_r7_2">推荐返20% · 升舱100%抵扣</td><td data-i18n="cmp_r7_3">推荐返20% · 升S3 100%抵扣</td><td data-i18n="cmp_r7_4">主仓月度未正收益免费顺延30天</td></tr>
         </tbody>
       </table>
@@ -583,7 +583,7 @@
   <footer>U10 Aegis V7.0 (10U天穹 V7.0) · Frozen Core T0–T3 + Expand T4/T5 (1U Live) + T6 Cross-Chain + Growth G0–G4 · @u10_lab · <a href="./toxic.html">24h Toxic Blacklist</a> · <a href="./partner.html">G4 Group Partner 25%</a> · <a href="./feed.xml">RSS 2.0</a> · Non-Custodial Quantitative Software</footer>
 </div>
 
-<script id="u10-inline-stats" type="application/json">{"active_cap_usd": 600.0, "active_equity_usd": 82.9, "best_mult_total": 1.56, "can_execute": false, "challenge_day": 8, "closed_trades_total": 18, "expansion_engines": {"probe_stake_usd": 1.0, "probe_status": "ok", "t4_non_pump": {"buys": 4, "days_collected": 5, "locked_pnl_usd": -0.8171, "mode": "1U_live_probe+8gate", "open": 0, "pnl_usd": -0.8171, "total_pnl_usd": -0.8171, "unique_spl_mints": 161}, "t5_second_wave": {"buys": 0, "locked_pnl_usd": 0.0, "mode": "1U_live_probe_2h_6h", "open": 0, "pnl_usd": 0.0, "total_pnl_usd": 0.0}, "t6_crosschain": {"by_chain": {"base": 120, "bsc": 120}, "days_collected": 4, "goplus_coverage_pct": 100.0, "mode": "read_only_8gate", "unique_tokens": 240}, "v46_frozen_sha": "00aee7650dea0cff", "v46_zero_touch_law": true}, "flywheel_active": true, "flywheel_label": "M4狙击14/16/24U · 25% 新高锁利", "ge3x_bulls_total": 0, "growth_ab": {"web_hero_cta": {"challenger": "B", "challenger_bar_en": "Unlock Sybil+Bot%", "challenger_cta_en": "🚀 Free 48h Anti-Rug Radar (On-Chain Verified)", "challenger_cta_zh": "🚀 免费白用 48h 排雷雷达（全链上实盘可验）", "challenger_primary_tpl": "🛡 Check Stealth-Sybil Cabal + Claim Free 48h Radar", "champion": "A", "champion_bar_en": "Free 48h Radar", "champion_cta_en": "🎁 Claim Free 48h S1 Radar Trial (1x · $0)", "champion_cta_zh": "🎁 免费领 48h S1 雷达体验（0押金）", "champion_primary_tpl": "🔓 Unlock ${SYM} Sybil Top-20 & Bot% Free (<1s)", "experiment_id": "web_hero_cta", "split_pct": 50}}, "latest_cases": [{"article_url": "https://pachecoluciano964-lab.github.io/u10-solana-shield/articles/case-8imywi-20261222.html", "badge_en": "dodged -97% rug", "badge_zh": "逃顶躲-97%核弹", "case_type": "escape_before_rug", "hook_zh": "$Trump 实盘 +1.96U (+23.1%) 精准清仓，3 分钟后暴跌 -97%（池子抽干至 $77）", "pnl_usd": 1.964, "roi_pct": 23.1, "slug": "case-8imywi-20261222", "symbol": "Trump", "telegraph_url": "https://telegra.ph/%E5%AE%9E%E6%88%98%E5%A4%8D%E7%9B%988imYwi-%E5%AE%9E%E7%9B%98%E5%87%80%E8%B5%9A-231-%E7%B2%BE%E5%87%86%E6%B8%85%E4%BB%933-%E5%88%86%E9%92%9F%E5%90%8E%E6%9A%B4%E8%B7%8C--97-%E6%B1%A0%E5%AD%90%E5%BD%92%E9%9B%B6-12-22", "title_zh": "实战复盘｜$Trump 实盘净赚 +23.1% 精准清仓，3 分钟后暴跌 -97% 池子归零！"}, {"article_url": "https://pachecoluciano964-lab.github.io/u10-solana-shield/articles/case-anthropic-20261221.html", "badge_en": "dodged -76% rug", "badge_zh": "逃顶躲-76%核弹", "case_type": "escape_before_rug", "hook_zh": "$Anthropic 实盘 +1.48U (+42.6%) 精准清仓，2 分钟后暴跌 -76%（池子抽干至 $1791）", "pnl_usd": 1.478, "roi_pct": 42.6, "slug": "case-anthropic-20261221", "symbol": "Anthropic", "telegraph_url": "https://telegra.ph/%E5%AE%9E%E6%88%98%E5%A4%8D%E7%9B%98Anthropic-%E5%AE%9E%E7%9B%98%E5%87%80%E8%B5%9A-426-%E7%B2%BE%E5%87%86%E6%B8%85%E4%BB%932-%E5%88%86%E9%92%9F%E5%90%8E%E6%9A%B4%E8%B7%8C--76-%E6%B1%A0%E5%AD%90%E5%BD%92%E9%9B%B6-12-21", "title_zh": "实战复盘｜$Anthropic 实盘净赚 +42.6% 精准清仓，2 分钟后暴跌 -76% 池子归零！"}, {"article_url": "https://pachecoluciano964-lab.github.io/u10-solana-shield/articles/case-babyg-20261220.html", "badge_en": "precision top-take (+37.1%)", "badge_zh": "针尖回本·避-43%阴跌", "case_type": "precision_top_take", "hook_zh": "$BabyG 针尖动态回本 +0.86U (+37.1%) 果断落袋，清仓后跌至 ×0.88（高点回撤 -43%，死拿散户反亏 -12%）", "pnl_usd": 0.856, "roi_pct": 37.1, "slug": "case-babyg-20261220", "symbol": "BabyG", "telegraph_url": "https://telegra.ph/%E5%AE%9E%E6%88%98%E5%A4%8D%E7%9B%98BabyG-%E5%86%B2%E9%AB%98-155-%E5%AE%9E%E7%9B%98%E8%90%BD%E8%A2%8B-086U371%E5%85%A8%E6%B5%81%E7%A8%8B%E6%8B%86%E8%A7%A3-12-20", "title_zh": "实战复盘｜$BabyG 针尖回本 +37.1% 果断落袋，清仓后阴跌 -43% 破发（死拿反亏 -12%）！"}, {"article_url": "https://pachecoluciano964-lab.github.io/u10-solana-shield/articles/case-dochi-20261218.html", "badge_en": "", "badge_zh": "逃顶躲-96%核弹", "case_type": "escape_before_rug", "hook_zh": "$DOCHI 实盘 +1.72U (+38.2%) 精准清仓，10 分钟后暴跌 -96%（池子抽干至 $69）", "pnl_usd": 1.718, "roi_pct": 38.2, "slug": "case-dochi-20261218", "symbol": "DOCHI", "telegraph_url": "https://telegra.ph/%E5%AE%9E%E6%88%98%E5%A4%8D%E7%9B%98DOCHI-%E5%AE%9E%E7%9B%98%E5%87%80%E8%B5%9A-382-%E7%B2%BE%E5%87%86%E6%B8%85%E4%BB%9310-%E5%88%86%E9%92%9F%E5%90%8E%E6%9A%B4%E8%B7%8C--96-%E6%B1%A0%E5%AD%90%E5%BD%92%E9%9B%B6-12-18", "title_zh": "实战复盘｜$DOCHI 实盘净赚 +38.2% 精准清仓，10 分钟后暴跌 -96% 池子归零！"}], "latest_stories": [{"slug": "solana-247-micro-tape-buyer-sensing", "tg_url": "https://telegra.ph/%E4%B8%BA%E4%BB%80%E4%B9%88%E5%A4%9A%E6%95%B0%E4%BA%BA%E4%BA%8F%E9%92%B1%E4%B8%BA%E4%BB%80%E4%B9%88%E5%8D%95%E8%84%9A%E6%9C%AC%E6%89%93%E7%8B%97%E5%BF%85%E8%B4%A5%E6%9B%9D%E5%85%89-10U-%E5%A4%A9%E7%A9%B9%E5%BA%95%E5%B1%82-57-%E9%A1%B9-247-%E9%93%BE%E4%B8%8A%E7%BB%86%E8%A1%8C%E6%83%85%E4%B8%8E%E7%9C%9F%E5%AE%9E%E4%B9%B0%E5%AE%B6%E7%94%BB%E5%83%8F%E7%AE%A1%E9%81%93-12-23", "title": "【为什么多数人亏钱】为什么单脚本打狗必败？曝光 10U 天穹底层 57 项 24/7 链上细行情与真实买家画像管道"}, {"slug": "solscan-transparent-ledger-hero-case-engine", "tg_url": "https://telegra.ph/%E6%8B%92%E7%BB%9D%E5%96%8A%E5%8D%95%E9%BB%91%E7%AE%B1%E7%9C%9F%E9%87%91%E7%99%BD%E9%93%B6%E4%B8%8D%E6%80%95%E6%9F%A510U-000-%E5%85%AC%E5%BC%80%E9%92%B1%E5%8C%85%E5%85%A8%E9%80%8F%E6%98%8E%E8%B4%A6%E6%9C%AC--%E7%A5%9E%E5%8D%95-10-%E5%88%86%E9%92%9F%E8%87%AA%E5%8A%A8-8-%E7%89%88%E5%BC%8F%E5%85%A8%E7%BD%91%E9%AA%8C%E7%9C%9F%E9%97%AD%E7%8E%AF-12-23", "title": "【拒绝喊单黑箱】真金白银不怕查：10U 000 公开钱包全透明账本 + 神单 10 分钟自动 8 版式全网验真闭环"}, {"slug": "u10-aegis-os-8-module-architecture", "tg_url": "https://telegra.ph/%E9%93%BE%E4%B8%8A%E5%AE%9E%E6%B5%8B%E6%8B%86%E8%A7%A310U-%E6%88%98%E7%A5%9E%E5%A4%A9%E7%A9%B9%E7%B3%BB%E7%BB%9F-V50-%E5%85%A8%E6%99%AF%E6%8B%86%E8%A7%A38-%E5%A4%A7%E6%A0%B8%E5%BF%83%E6%A8%A1%E5%9D%97%E5%A6%82%E4%BD%95%E8%B7%91%E9%80%9A%E6%84%9F%E7%9F%A5%E6%8D%95%E7%89%9B%E5%A4%8D%E5%88%A9%E5%8F%98%E7%8E%B0%E9%97%AD%E7%8E%AF-12-18", "title": "【链上实测拆解】10U天穹 V7.0 全景拆解：交易内核(T0–T3) + 商业引擎(G0–G4) 如何跑通全自动闭环"}, {"slug": "solana-20s-onchain-usdt-auto-subscription", "tg_url": "https://telegra.ph/%E5%A4%A9%E7%A9%B9%E6%9E%B6%E6%9E%84%E6%97%A5%E5%BF%97%E4%B8%BA%E4%BB%80%E4%B9%88%E6%88%91%E4%BB%AC%E4%B8%8D%E5%81%9A%E4%BA%BA%E5%B7%A5%E5%AE%A2%E6%9C%8D%E6%94%B6%E6%AC%BE%E6%8F%AD%E7%A7%98-10U%E5%A4%A9%E7%A9%B9-V7099-%E5%93%91%E9%93%83%E5%AE%9A%E4%BB%B7--Solana-%E5%94%AF%E4%B8%80%E5%B0%8F%E6%95%B0-20-%E7%A7%92%E5%85%A8%E8%87%AA%E5%8A%A8%E5%BC%80%E9%80%9A-12-23", "title": "【天穹架构日志】为什么我们不做人工客服收款？揭秘 10U天穹 V7.0「$9.9 哑铃定价 + Solana 唯一小数 20 秒全自动开通」"}, {"slug": "solana-group-admin-referral-scout-bonus-5pct", "tg_url": "https://telegra.ph/%E6%8B%92%E7%BB%9D%E5%96%8A%E5%8D%95%E9%BB%91%E7%AE%B110U%E5%A4%A9%E7%A9%B9-V70-G4-%E7%BE%A4%E4%B8%BB%E8%81%94%E7%9B%9F%E8%A3%82%E5%8F%98%E6%8E%A8%E8%8D%90%E5%90%8C%E8%A1%8C%E7%BE%A4%E4%B8%BB%E5%85%8D%E8%B4%B9%E8%A3%85%E7%BE%A4%E9%A2%9D%E5%A4%96%E7%99%BD%E6%8B%BF-15-%E5%A4%A9-S1-%E9%9B%B7%E8%BE%BE--%E8%AF%A5%E7%BE%A4-90-%E5%A4%A9%E6%B5%81%E6%B0%B4-5-%E4%BC%AF%E4%B9%90%E5%A5%96-12-23", "title": "【拒绝喊单黑箱】10U天穹 V7.0 G4 群主联盟裂变：推荐同行群主免费装群，额外白拿 +15 天 S1 雷达 + 该群 90 天流水 5% 伯乐奖"}, {"slug": "solana-telegram-group-founding30-partner-25pct", "tg_url": "https://telegra.ph/%E5%85%8D%E8%B4%B9%E5%B7%A5%E5%85%B7%E4%B8%8E%E5%90%88%E4%BD%9C%E6%8B%9B%E5%8B%9F%E5%89%8D-30-%E4%BD%8D-Solana-%E6%89%93%E7%8B%97%E7%BE%A4-G4-%E5%88%9B%E4%B8%96%E5%90%88%E4%BC%99%E7%BE%A4%E4%B8%BB%E5%85%8D%E8%B4%B9%E8%A3%85%E7%BE%A4%E7%AB%8B%E9%80%81-30-%E5%A4%A9-S1-%E9%9B%B7%E8%BE%BE--%E9%9B%B6%E6%93%8D%E4%BD%9C%E8%87%AA%E5%8A%A8%E5%BD%92%E5%9B%A0-25-USDT-12-22", "title": "【免费工具与合作】招募前 30 位 Solana 打狗群 G4 创世合伙群主：免费装群立送 30 天 S1 雷达 + 零操作自动归因 25% USDT"}], "losses_total": 6, "max_drawdown_pct": 21.52, "open_trades_now": 0, "raw_scale": 2.8179, "realized_pnl_usd": -15.12, "release_name": "10U天穹 V7.0", "reserve_wallet_masked": "Agir…pMmh", "sol_domain_milestone": {"current_usd": 82.9, "reached": false, "status": "deferred_until_120u", "target_usd": 120.0}, "telegraph_bot_guide_url": "https://telegra.ph/%E5%85%8D%E8%B4%B9-Solana--Pumpfun-%E7%BE%A4%E9%98%B2%E9%AA%97%E4%B8%8E%E6%AF%92%E6%B1%A0%E4%BD%93%E6%A3%80%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%AE%89%E8%A3%85%E6%8C%87%E5%8D%97u10-shield-bot-12-18", "telegraph_daily_toxic_url": "https://telegra.ph/Solana--Pumpfun-%E9%93%BE%E4%B8%8A%E6%AF%92%E6%B1%A0%E9%81%BF%E5%9D%91%E9%BB%91%E6%A6%9C-2026-12-2410U-%E5%AE%9E%E6%97%B6%E9%A3%8E%E6%8E%A7%E6%8B%A6%E6%88%AA-12-23", "telegraph_hub_url": "https://telegra.ph/10U-%E6%88%98%E7%A5%9ESolana-%E9%87%8F%E5%8C%96%E5%85%AC%E5%BC%80%E5%AE%9E%E7%9B%98%E6%9C%88%E8%B4%B9%E8%AE%A2%E9%98%85%E4%B8%8E%E5%85%8D%E8%B4%B9%E6%AF%92%E6%B1%A0%E4%BD%93%E6%A3%80%E6%9C%BA%E5%99%A8%E4%BA%BA-12-18", "today_closed_count": 0, "today_closed_trades": [], "today_pnl_usd": 0, "total_withdrawn_usd": 0.0, "toxic_ant_bot_24h": 3, "toxic_blocks_24h": 128, "toxic_top": [{"ave_url": "https://ave.ai/token/6qrMYksfbZsExEkQoHZPYjnvX1cJdmtkAxPPNrtopump-solana", "evidence": "Bot 51.3%", "kind": "机器人盘", "mint": "6qrMYksfbZsExEkQoHZPYjnvX1cJdmtkAxPPNrtopump", "pump_url": "https://pump.fun/coin/6qrMYksfbZsExEkQoHZPYjnvX1cJdmtkAxPPNrtopump", "symbol": "SOLucky"}, {"ave_url": "https://ave.ai/token/3kxJXFe9bRhvA5L3R6n76S58FMG344VWxYX1AWg5pump-solana", "evidence": "Rug高危·100%刷量", "kind": "安检高危", "mint": "3kxJXFe9bRhvA5L3R6n76S58FMG344VWxYX1AWg5pump", "pump_url": "https://pump.fun/coin/3kxJXFe9bRhvA5L3R6n76S58FMG344VWxYX1AWg5pump", "symbol": "ELF"}, {"ave_url": "https://ave.ai/token/BdddDUoKioHkktoHMYByUkBv62ogs62Mrb7RAh7ipump-solana", "evidence": "Rug高危·Bot49%·92%刷量·发2185币", "kind": "安检高危", "mint": "BdddDUoKioHkktoHMYByUkBv62ogs62Mrb7RAh7ipump", "pump_url": "https://pump.fun/coin/BdddDUoKioHkktoHMYByUkBv62ogs62Mrb7RAh7ipump", "symbol": "Pillino"}], "toxic_unique_24h": 95, "updated_sgt": "2026-12-24 00:59", "updated_ts": 1798045149.7, "vault_locked_usd": 2.04, "version": "U10-V7.0", "vip_active_seats": 0, "vip_max_seats": 20, "vip_min_pool_liq_usd": 25000.0, "vip_slots": {"batched_release": {"active_batch": "genesis", "early_unlocked": false, "genesis_unlocked": true, "std_unlocked": false}, "early": {"active": 0, "cap": 5, "left": 5, "next_seat": "#004", "open_seats": ["#004", "#005", "#006", "#007", "#008"], "price_usd": 169, "range": "004–008", "reserved_seats": [], "unlocked": false}, "genesis": {"active": 0, "cap": 3, "left": 2, "next_seat": "#002", "open_seats": ["#002", "#003"], "price_usd": 69, "public_cap": 2, "range": "001–003", "reserved_seats": ["#001"], "unlocked": true}, "max_total": 20, "next_open_plan_id": "vip_genesis_mo", "next_open_price_usd": 69.0, "next_open_seat": "#002", "next_open_tier": "创世破冰席", "paid_active": 0, "seat_000_anchor": {"label_en": "Official Seat #000 Live Proof (Solscan)", "label_zh": "官方主实盘席位（Solscan 实时可查）", "seat": "#000", "status": "live"}, "seed_partner_active": 0, "seed_reserved_seats": ["#001"], "std": {"active": 0, "cap": 12, "left": 12, "next_seat": "#009", "open_seats": ["#009", "#010", "#011", "#012", "#013", "#014", "#015", "#016", "#017", "#018", "#019", "#020"], "price_usd": 269, "range": "009–020", "reserved_seats": [], "unlocked": false}, "total_active": 0, "total_left": 19, "trial7_usd": 29, "vip_batched_display": true}, "vip_status": "open", "wallet_public": "CTXtPnkUjizVSdaC3QnvKVL69La38AE3sGKTT8LkRZiM", "wallet_solscan_url": "https://solscan.io/account/CTXtPnkUjizVSdaC3QnvKVL69La38AE3sGKTT8LkRZiM", "win_rate_pct": 66.7, "wins_total": 12}</script>
+<script id="u10-inline-stats" type="application/json">{"active_cap_usd": 600.0, "active_equity_usd": 82.9, "best_mult_total": 1.56, "can_execute": false, "challenge_day": 8, "closed_trades_total": 18, "expansion_engines": {"probe_stake_usd": 1.0, "probe_status": "ok", "t4_non_pump": {"buys": 4, "days_collected": 5, "locked_pnl_usd": -0.8171, "mode": "1U_live_probe+8gate", "open": 0, "pnl_usd": -0.8171, "total_pnl_usd": -0.8171, "unique_spl_mints": 161}, "t5_second_wave": {"buys": 0, "locked_pnl_usd": 0.0, "mode": "1U_live_probe_2h_6h", "open": 0, "pnl_usd": 0.0, "total_pnl_usd": 0.0}, "t6_crosschain": {"by_chain": {"base": 120, "bsc": 120}, "days_collected": 4, "goplus_coverage_pct": 100.0, "mode": "read_only_8gate", "unique_tokens": 240}, "v46_frozen_sha": "00aee7650dea0cff", "v46_zero_touch_law": true}, "flywheel_active": true, "flywheel_label": "M4狙击14/16/24U · 25% 新高锁利", "ge3x_bulls_total": 0, "growth_ab": {"web_hero_cta": {"challenger": "B", "challenger_bar_en": "Unlock Sybil+Bot%", "challenger_cta_en": "🚀 Free 48h Anti-Rug Radar (On-Chain Verified)", "challenger_cta_zh": "🚀 免费白用 48h 排雷雷达（全链上实盘可验）", "challenger_primary_tpl": "🛡 Check Stealth-Sybil Cabal + Claim Free 48h Radar", "champion": "A", "champion_bar_en": "Free 48h Radar", "champion_cta_en": "🎁 Claim Free 48h S1 Radar Trial (1x · $0)", "champion_cta_zh": "🎁 免费领 48h S1 雷达体验（0押金）", "champion_primary_tpl": "🔓 Unlock ${SYM} Sybil Top-20 & Bot% Free (<1s)", "experiment_id": "web_hero_cta", "split_pct": 50}}, "latest_cases": [{"article_url": "https://pachecoluciano964-lab.github.io/u10-solana-shield/articles/case-8imywi-20261222.html", "badge_en": "dodged -97% rug", "badge_zh": "逃顶躲-97%核弹", "case_type": "escape_before_rug", "hook_zh": "$Trump 实盘 +1.96U (+23.1%) 精准清仓，3 分钟后暴跌 -97%（池子抽干至 $77）", "pnl_usd": 1.964, "roi_pct": 23.1, "slug": "case-8imywi-20261222", "symbol": "Trump", "telegraph_url": "https://telegra.ph/%E5%AE%9E%E6%88%98%E5%A4%8D%E7%9B%988imYwi-%E5%AE%9E%E7%9B%98%E5%87%80%E8%B5%9A-231-%E7%B2%BE%E5%87%86%E6%B8%85%E4%BB%933-%E5%88%86%E9%92%9F%E5%90%8E%E6%9A%B4%E8%B7%8C--97-%E6%B1%A0%E5%AD%90%E5%BD%92%E9%9B%B6-12-22", "title_zh": "实战复盘｜$Trump 实盘净赚 +23.1% 精准清仓，3 分钟后暴跌 -97% 池子归零！"}, {"article_url": "https://pachecoluciano964-lab.github.io/u10-solana-shield/articles/case-anthropic-20261221.html", "badge_en": "dodged -76% rug", "badge_zh": "逃顶躲-76%核弹", "case_type": "escape_before_rug", "hook_zh": "$Anthropic 实盘 +1.48U (+42.6%) 精准清仓，2 分钟后暴跌 -76%（池子抽干至 $1791）", "pnl_usd": 1.478, "roi_pct": 42.6, "slug": "case-anthropic-20261221", "symbol": "Anthropic", "telegraph_url": "https://telegra.ph/%E5%AE%9E%E6%88%98%E5%A4%8D%E7%9B%98Anthropic-%E5%AE%9E%E7%9B%98%E5%87%80%E8%B5%9A-426-%E7%B2%BE%E5%87%86%E6%B8%85%E4%BB%932-%E5%88%86%E9%92%9F%E5%90%8E%E6%9A%B4%E8%B7%8C--76-%E6%B1%A0%E5%AD%90%E5%BD%92%E9%9B%B6-12-21", "title_zh": "实战复盘｜$Anthropic 实盘净赚 +42.6% 精准清仓，2 分钟后暴跌 -76% 池子归零！"}, {"article_url": "https://pachecoluciano964-lab.github.io/u10-solana-shield/articles/case-babyg-20261220.html", "badge_en": "precision top-take (+37.1%)", "badge_zh": "针尖回本·避-43%阴跌", "case_type": "precision_top_take", "hook_zh": "$BabyG 针尖动态回本 +0.86U (+37.1%) 果断落袋，清仓后跌至 ×0.88（高点回撤 -43%，死拿散户反亏 -12%）", "pnl_usd": 0.856, "roi_pct": 37.1, "slug": "case-babyg-20261220", "symbol": "BabyG", "telegraph_url": "https://telegra.ph/%E5%AE%9E%E6%88%98%E5%A4%8D%E7%9B%98BabyG-%E5%86%B2%E9%AB%98-155-%E5%AE%9E%E7%9B%98%E8%90%BD%E8%A2%8B-086U371%E5%85%A8%E6%B5%81%E7%A8%8B%E6%8B%86%E8%A7%A3-12-20", "title_zh": "实战复盘｜$BabyG 针尖回本 +37.1% 果断落袋，清仓后阴跌 -43% 破发（死拿反亏 -12%）！"}, {"article_url": "https://pachecoluciano964-lab.github.io/u10-solana-shield/articles/case-dochi-20261218.html", "badge_en": "", "badge_zh": "逃顶躲-96%核弹", "case_type": "escape_before_rug", "hook_zh": "$DOCHI 实盘 +1.72U (+38.2%) 精准清仓，10 分钟后暴跌 -96%（池子抽干至 $69）", "pnl_usd": 1.718, "roi_pct": 38.2, "slug": "case-dochi-20261218", "symbol": "DOCHI", "telegraph_url": "https://telegra.ph/%E5%AE%9E%E6%88%98%E5%A4%8D%E7%9B%98DOCHI-%E5%AE%9E%E7%9B%98%E5%87%80%E8%B5%9A-382-%E7%B2%BE%E5%87%86%E6%B8%85%E4%BB%9310-%E5%88%86%E9%92%9F%E5%90%8E%E6%9A%B4%E8%B7%8C--96-%E6%B1%A0%E5%AD%90%E5%BD%92%E9%9B%B6-12-18", "title_zh": "实战复盘｜$DOCHI 实盘净赚 +38.2% 精准清仓，10 分钟后暴跌 -96% 池子归零！"}], "latest_stories": [{"slug": "solana-247-micro-tape-buyer-sensing", "tg_url": "https://telegra.ph/%E4%B8%BA%E4%BB%80%E4%B9%88%E5%A4%9A%E6%95%B0%E4%BA%BA%E4%BA%8F%E9%92%B1%E4%B8%BA%E4%BB%80%E4%B9%88%E5%8D%95%E8%84%9A%E6%9C%AC%E6%89%93%E7%8B%97%E5%BF%85%E8%B4%A5%E6%9B%9D%E5%85%89-10U-%E5%A4%A9%E7%A9%B9%E5%BA%95%E5%B1%82-57-%E9%A1%B9-247-%E9%93%BE%E4%B8%8A%E7%BB%86%E8%A1%8C%E6%83%85%E4%B8%8E%E7%9C%9F%E5%AE%9E%E4%B9%B0%E5%AE%B6%E7%94%BB%E5%83%8F%E7%AE%A1%E9%81%93-12-23", "title": "【为什么多数人亏钱】为什么单脚本打狗必败？曝光 10U 天穹底层 57 项 24/7 链上细行情与真实买家画像管道"}, {"slug": "solscan-transparent-ledger-hero-case-engine", "tg_url": "https://telegra.ph/%E6%8B%92%E7%BB%9D%E5%96%8A%E5%8D%95%E9%BB%91%E7%AE%B1%E7%9C%9F%E9%87%91%E7%99%BD%E9%93%B6%E4%B8%8D%E6%80%95%E6%9F%A510U-000-%E5%85%AC%E5%BC%80%E9%92%B1%E5%8C%85%E5%85%A8%E9%80%8F%E6%98%8E%E8%B4%A6%E6%9C%AC--%E7%A5%9E%E5%8D%95-10-%E5%88%86%E9%92%9F%E8%87%AA%E5%8A%A8-8-%E7%89%88%E5%BC%8F%E5%85%A8%E7%BD%91%E9%AA%8C%E7%9C%9F%E9%97%AD%E7%8E%AF-12-23", "title": "【拒绝喊单黑箱】真金白银不怕查：10U 000 公开钱包全透明账本 + 神单 10 分钟自动 8 版式全网验真闭环"}, {"slug": "u10-aegis-os-8-module-architecture", "tg_url": "https://telegra.ph/%E9%93%BE%E4%B8%8A%E5%AE%9E%E6%B5%8B%E6%8B%86%E8%A7%A310U-%E6%88%98%E7%A5%9E%E5%A4%A9%E7%A9%B9%E7%B3%BB%E7%BB%9F-V50-%E5%85%A8%E6%99%AF%E6%8B%86%E8%A7%A38-%E5%A4%A7%E6%A0%B8%E5%BF%83%E6%A8%A1%E5%9D%97%E5%A6%82%E4%BD%95%E8%B7%91%E9%80%9A%E6%84%9F%E7%9F%A5%E6%8D%95%E7%89%9B%E5%A4%8D%E5%88%A9%E5%8F%98%E7%8E%B0%E9%97%AD%E7%8E%AF-12-18", "title": "【链上实测拆解】10U天穹 V7.0 全景拆解：交易内核(T0–T3) + 商业引擎(G0–G4) 如何跑通全自动闭环"}, {"slug": "solana-20s-onchain-usdt-auto-subscription", "tg_url": "https://telegra.ph/%E5%A4%A9%E7%A9%B9%E6%9E%B6%E6%9E%84%E6%97%A5%E5%BF%97%E4%B8%BA%E4%BB%80%E4%B9%88%E6%88%91%E4%BB%AC%E4%B8%8D%E5%81%9A%E4%BA%BA%E5%B7%A5%E5%AE%A2%E6%9C%8D%E6%94%B6%E6%AC%BE%E6%8F%AD%E7%A7%98-10U%E5%A4%A9%E7%A9%B9-V7099-%E5%93%91%E9%93%83%E5%AE%9A%E4%BB%B7--Solana-%E5%94%AF%E4%B8%80%E5%B0%8F%E6%95%B0-20-%E7%A7%92%E5%85%A8%E8%87%AA%E5%8A%A8%E5%BC%80%E9%80%9A-12-23", "title": "【天穹架构日志】为什么我们不做人工客服收款？揭秘 10U天穹 V7.0「$9.9 哑铃定价 + Solana 唯一小数 20 秒全自动开通」"}, {"slug": "solana-group-admin-referral-scout-bonus-5pct", "tg_url": "https://telegra.ph/%E6%8B%92%E7%BB%9D%E5%96%8A%E5%8D%95%E9%BB%91%E7%AE%B110U%E5%A4%A9%E7%A9%B9-V70-G4-%E7%BE%A4%E4%B8%BB%E8%81%94%E7%9B%9F%E8%A3%82%E5%8F%98%E6%8E%A8%E8%8D%90%E5%90%8C%E8%A1%8C%E7%BE%A4%E4%B8%BB%E5%85%8D%E8%B4%B9%E8%A3%85%E7%BE%A4%E9%A2%9D%E5%A4%96%E7%99%BD%E6%8B%BF-15-%E5%A4%A9-S1-%E9%9B%B7%E8%BE%BE--%E8%AF%A5%E7%BE%A4-90-%E5%A4%A9%E6%B5%81%E6%B0%B4-5-%E4%BC%AF%E4%B9%90%E5%A5%96-12-23", "title": "【拒绝喊单黑箱】10U天穹 V7.0 G4 群主联盟裂变：推荐同行群主免费装群，额外白拿 +15 天 S1 雷达 + 该群 90 天流水 5% 伯乐奖"}, {"slug": "solana-telegram-group-founding30-partner-25pct", "tg_url": "https://telegra.ph/%E5%85%8D%E8%B4%B9%E5%B7%A5%E5%85%B7%E4%B8%8E%E5%90%88%E4%BD%9C%E6%8B%9B%E5%8B%9F%E5%89%8D-30-%E4%BD%8D-Solana-%E6%89%93%E7%8B%97%E7%BE%A4-G4-%E5%88%9B%E4%B8%96%E5%90%88%E4%BC%99%E7%BE%A4%E4%B8%BB%E5%85%8D%E8%B4%B9%E8%A3%85%E7%BE%A4%E7%AB%8B%E9%80%81-30-%E5%A4%A9-S1-%E9%9B%B7%E8%BE%BE--%E9%9B%B6%E6%93%8D%E4%BD%9C%E8%87%AA%E5%8A%A8%E5%BD%92%E5%9B%A0-25-USDT-12-22", "title": "【免费工具与合作】招募前 30 位 Solana 打狗群 G4 创世合伙群主：免费装群立送 30 天 S1 雷达 + 零操作自动归因 25% USDT"}], "losses_total": 6, "max_drawdown_pct": 21.52, "open_trades_now": 0, "raw_scale": 2.8179, "realized_pnl_usd": -15.12, "release_name": "10U天穹 V7.0", "reserve_wallet_masked": "Agir…pMmh", "s3_public_gate": {"gap_usd": 25.06, "mode": "waitlist_priority", "public_open": false, "threshold_usd": 110.0, "total_equity_usd": 84.94}, "sol_domain_milestone": {"current_usd": 82.9, "reached": false, "status": "deferred_until_120u", "target_usd": 120.0}, "telegraph_bot_guide_url": "https://telegra.ph/%E5%85%8D%E8%B4%B9-Solana--Pumpfun-%E7%BE%A4%E9%98%B2%E9%AA%97%E4%B8%8E%E6%AF%92%E6%B1%A0%E4%BD%93%E6%A3%80%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%AE%89%E8%A3%85%E6%8C%87%E5%8D%97u10-shield-bot-12-18", "telegraph_daily_toxic_url": "https://telegra.ph/Solana--Pumpfun-%E9%93%BE%E4%B8%8A%E6%AF%92%E6%B1%A0%E9%81%BF%E5%9D%91%E9%BB%91%E6%A6%9C-2026-12-2410U-%E5%AE%9E%E6%97%B6%E9%A3%8E%E6%8E%A7%E6%8B%A6%E6%88%AA-12-23", "telegraph_hub_url": "https://telegra.ph/10U-%E6%88%98%E7%A5%9ESolana-%E9%87%8F%E5%8C%96%E5%85%AC%E5%BC%80%E5%AE%9E%E7%9B%98%E6%9C%88%E8%B4%B9%E8%AE%A2%E9%98%85%E4%B8%8E%E5%85%8D%E8%B4%B9%E6%AF%92%E6%B1%A0%E4%BD%93%E6%A3%80%E6%9C%BA%E5%99%A8%E4%BA%BA-12-18", "today_closed_count": 0, "today_closed_trades": [], "today_pnl_usd": 0, "total_withdrawn_usd": 0.0, "toxic_ant_bot_24h": 3, "toxic_blocks_24h": 125, "toxic_top": [{"ave_url": "https://ave.ai/token/6qrMYksfbZsExEkQoHZPYjnvX1cJdmtkAxPPNrtopump-solana", "evidence": "Bot 51.3%", "kind": "机器人盘", "mint": "6qrMYksfbZsExEkQoHZPYjnvX1cJdmtkAxPPNrtopump", "pump_url": "https://pump.fun/coin/6qrMYksfbZsExEkQoHZPYjnvX1cJdmtkAxPPNrtopump", "symbol": "SOLucky"}, {"ave_url": "https://ave.ai/token/3kxJXFe9bRhvA5L3R6n76S58FMG344VWxYX1AWg5pump-solana", "evidence": "Rug高危·99%刷量", "kind": "安检高危", "mint": "3kxJXFe9bRhvA5L3R6n76S58FMG344VWxYX1AWg5pump", "pump_url": "https://pump.fun/coin/3kxJXFe9bRhvA5L3R6n76S58FMG344VWxYX1AWg5pump", "symbol": "ELF"}, {"ave_url": "https://ave.ai/token/BdddDUoKioHkktoHMYByUkBv62ogs62Mrb7RAh7ipump-solana", "evidence": "Rug高危·Bot49%·94%刷量·发2185币", "kind": "安检高危", "mint": "BdddDUoKioHkktoHMYByUkBv62ogs62Mrb7RAh7ipump", "pump_url": "https://pump.fun/coin/BdddDUoKioHkktoHMYByUkBv62ogs62Mrb7RAh7ipump", "symbol": "Pillino"}], "toxic_unique_24h": 94, "updated_sgt": "2026-12-24 01:20", "updated_ts": 1798046409.7, "vault_locked_usd": 2.04, "version": "U10-V7.0", "vip_active_seats": 0, "vip_max_seats": 20, "vip_min_pool_liq_usd": 25000.0, "vip_slots": {"batched_release": {"active_batch": "genesis", "early_unlocked": false, "genesis_unlocked": true, "std_unlocked": false}, "early": {"active": 0, "cap": 5, "left": 5, "next_seat": "#004", "open_seats": ["#004", "#005", "#006", "#007", "#008"], "price_usd": 169, "range": "004–008", "reserved_seats": [], "unlocked": false}, "genesis": {"active": 0, "cap": 3, "left": 2, "next_seat": "#002", "open_seats": ["#002", "#003"], "price_usd": 69, "public_cap": 2, "range": "001–003", "reserved_seats": ["#001"], "unlocked": true}, "max_total": 20, "next_open_plan_id": "vip_genesis_mo", "next_open_price_usd": 69.0, "next_open_seat": "#002", "next_open_tier": "创世破冰席", "paid_active": 0, "seat_000_anchor": {"label_en": "Official Seat #000 Live Proof (Solscan)", "label_zh": "官方主实盘席位（Solscan 实时可查）", "seat": "#000", "status": "live"}, "seed_partner_active": 0, "seed_reserved_seats": ["#001"], "std": {"active": 0, "cap": 12, "left": 12, "next_seat": "#009", "open_seats": ["#009", "#010", "#011", "#012", "#013", "#014", "#015", "#016", "#017", "#018", "#019", "#020"], "price_usd": 269, "range": "009–020", "reserved_seats": [], "unlocked": false}, "total_active": 0, "total_left": 19, "trial7_usd": 29, "vip_batched_display": true}, "vip_status": "open", "wallet_public": "CTXtPnkUjizVSdaC3QnvKVL69La38AE3sGKTT8LkRZiM", "wallet_solscan_url": "https://solscan.io/account/CTXtPnkUjizVSdaC3QnvKVL69La38AE3sGKTT8LkRZiM", "win_rate_pct": 66.7, "wins_total": 12}</script>
 <script>
   let cycle = "mo";
   let early = true;
@@ -600,7 +600,7 @@
     nav_sim: "S3 Anti-Stampede",
     nav_ask: "💬 Live Support",
     banner_trial: "🎁 Free 48h S1 Trial",
-    banner_wait: "👑 Reserve #001–#003 ($69)",
+    banner_wait: "📋 S3 Priority Waitlist",
     hero_pill: "100% Non-Custodial · Solscan Verifiable · Instant Native SOL (5s) / USDT / USDC",
     hero_h1: 'Lock Real Solana Gains with <span class="grad">Anti-Rug Shield &amp; Moonbag Exits</span>',
     hero_p: "Zero edited PnL screenshots, zero fund custody. U10 Aegis V7.0 separates Seat 000 micro-live trades from S0 Free Rug Blacklist, S1 Deep-Pool Radar, S2 Moonbag Exit Guard (8-token /watch), and capped 20-seat S3 execution. Try S1 free for 48 hours first, then pay in native SOL or USDT.",
@@ -619,11 +619,11 @@
     kpi_trades: "Verified Live Closed Trades",
     kpi_toxic: "24h High-Risk Rugs Blocked",
     kpi_vip: "S3 Seats (Hard Cap 20 Worldwide)",
-    kpi_vip_sub: "3x $69 Genesis · 5x $169 Early · 12x $269 (Qtr $666) · 0% Split",
+    kpi_vip_sub: "S1/S2 Priority · Public Opens @ Seat-000 >=110U · 0% Split",
     cases_h2: "🏆 Recent Solscan-Verified Live Trades (Precision Breakeven & Top Exits)",
     cases_p: "Every trade carries verifiable Solscan hashes and post-exit proof — see how profits get locked before starting your free 48h trial.",
     price_h2: "4-Tier Transparent Pricing (Native SOL / USDT · 0% Tool Fee · 0% Profit Split)",
-    price_p: "Start with Free 48h S1 Trial → $9.9 Deep-Pool Radar → $39.9 Moonbag Sync + 8-Token /watch → Hard-Capped 20 S3 Seats with 100% pro-rata upgrade credit.",
+    price_p: "Start with Free 48h S1 Trial → $9.9 V4.8 Stealth-Sybil Radar → $29.9 Moonbag Sync + 8-Token /watch → Hard-Capped 20 S3 Priority Waitlist with 100% pro-rata upgrade credit.",
     cyc_mo: "Monthly",
     cyc_qtr: "Quarterly (~13% Off)",
     cyc_yr: "Yearly (~25% Off)",
@@ -645,7 +645,7 @@
     s1_extra: "Pay in Native SOL (5s) or USDT · Std $19.9/mo · Free 48h Trial",
     s1_f1: "Real-time deep-pool radar (>=$15k LP, auto-scales with users)",
     s1_f2: "Curated Seat-000 live mirror (auto anti-chase warning >+8%)",
-    s1_f3: "Pro CA telemetry (LP/MCap ratio, 5m B/S, Bot% & 98% wash-trade detector)",
+    s1_f3: "V4.8 Pro CA Telemetry (Stealth-Sybil Top-20, 1h Real Buy-Vol, 2-Way Impact & 98% Wash Detector)",
     s1_f4: "10s LP pull (-15%) rug-escape alert + 1 free /watch token slot",
     s1_f5: "Auto LP-floor ratchet at 50+ users to prevent crowding forever",
     s1_cap: "Try Free 48h First · Instant SOL / USDT Checkout",
@@ -654,14 +654,14 @@
     s2_tag: "S2 · Exit Sync + 8-Token Guard",
     s2_name: "S2 Moonbag",
     s2_desc: "Cures selling too early and round-tripping to zero: mirrors Seat-000 exits AND runs V4.8-M4 exit guard on ANY 8 coins you buy!",
-    s2_extra: "Pay in Native SOL (5s) or USDT · Std $59/mo · 100% credit toward S3",
-    s2_f1: "Everything in S1 Radar + Pro Bot/Wash-Trade Telemetry",
+    s2_extra: "Pay in Native SOL (5s) or USDT · Std $59/mo (Qtr $79.9 / Yr $269) · 100% credit toward S3",
+    s2_f1: "Everything in S1 Radar + V4.8 Stealth-Sybil & Wash-Trade Telemetry",
     s2_f2: "Real-time Seat-000 entry, breakeven, and moonbag exit sync",
     s2_f3: "Personal /watch V4.8-M4 exit guard (track up to 8 coins · zero private keys)",
     s2_f4: "+50% dynamic principal-recovery math (35% floor) + 24h trailing moonbag + 10x/20x skim alerts",
     s2_f5: "Instant DM alerts for -15% LP pull & -35% stop-loss — zero stampede across personal bags",
     s2_cap: "Capacity: Unlimited · Auto Pro-Rata Credit from S1",
-    s2_btn: "⚡ Subscribe S2 in SOL / USDT ($39.9)",
+    s2_btn: "⚡ Subscribe S2 in SOL / USDT ($29.9)",
     s3_rib: "Hard Cap 20 Seats · 0% Split",
     s3_tag: "S3 · Tiered Scarce Execution",
     s3_name: "S3 Seats",
@@ -746,7 +746,7 @@
     cmp_r5_4: "Native SOL / USDT · $29 7d Trial",
     cmp_r6_0: "Transparent Prepaid Pricing (0% Split)",
     cmp_r6_1: "Free",
-    cmp_r6_4: "Genesis $69(3) / Early $169(5) / Std $269(Qtr $666) · Trial $29",
+    cmp_r6_4: "Genesis $69(3) / Early $169(5) / Std $269(Qtr $666) · Opens @ >=110U / S1·S2 Priority",
     cmp_r7_0: "Upgrade Credit & Service Guarantee",
     cmp_r7_1: "G4 Founding Admins: 25% USDT + 30d S1",
     cmp_r7_2: "20% Referral · 100% Upgrade Credit",
@@ -800,15 +800,15 @@
   const PRICES = {
     mo:  {
       std:   { zh: ["$19.9", "$59", "$269", "/ 月"],  en: ["$19.9", "$59", "$269", "/ mo"] },
-      early: { zh: ["$9.9", "$39.9", "$69", "起 / 月 (早鸟)"], en: ["$9.9", "$39.9", "$69", "+ / mo (Early)"] }
+      early: { zh: ["$9.9", "$29.9", "$69", "起 / 月 (早鸟)"], en: ["$9.9", "$29.9", "$69", "+ / mo (Early)"] }
     },
     qtr: {
       std:   { zh: ["$49.9", "$159", "$799", "/ 季"], en: ["$49.9", "$159", "$799", "/ qtr"] },
-      early: { zh: ["$25.9", "$109", "$666", "/ 季 (早鸟)"], en: ["$25.9", "$109", "$666", "/ qtr (Early)"] }
+      early: { zh: ["$25.9", "$79.9", "$666", "/ 季 (早鸟)"], en: ["$25.9", "$79.9", "$666", "/ qtr (Early)"] }
     },
     yr:  {
       std:   { zh: ["$169", "$529", "仅月/季", "/ 年"], en: ["$169", "$529", "Mo/Qtr Only", "/ yr"] },
-      early: { zh: ["$89", "$369", "仅月/季", "/ 年 (早鸟)"], en: ["$89", "$369", "Mo/Qtr Only", "/ yr (Early)"] }
+      early: { zh: ["$89", "$269", "仅月/季", "/ 年 (早鸟)"], en: ["$89", "$269", "Mo/Qtr Only", "/ yr (Early)"] }
     }
   };
   function renderPrices() {
@@ -867,10 +867,25 @@
   function updateCountdownBanner(d) {
     const el = document.getElementById("s3-countdown-txt");
     if (!el) return;
-    const n = d && typeof d.closed_trades_total === "number" ? d.closed_trades_total : 9;
-    const w = d && typeof d.wins_total === "number" ? d.wins_total : 8;
-    const wr = n > 0 ? ((w / n) * 100).toFixed(1) : "88.9";
-    const day = d && d.challenge_day ? d.challenge_day : 4;
+    const gate = (d && d.s3_public_gate && typeof d.s3_public_gate === "object") ? d.s3_public_gate : null;
+    if (gate && gate.public_open === false) {
+      const curEq = Number(gate.total_equity_usd || 0).toFixed(1);
+      const thrEq = Number(gate.threshold_usd || 110).toFixed(0);
+      const waitBtn = document.getElementById("s3-banner-wait-btn");
+      if (waitBtn) {
+        waitBtn.href = "https://t.me/u10_shield_bot?start=vipwait";
+        waitBtn.textContent = (lang === "en") ? "📋 S3 Priority Waitlist" : "📋 S3 限量预约（老客优先）";
+      }
+      if (lang === "en") {
+        el.innerHTML = `🛡️ <strong>V4.8-M4 Stealth-Sybil Shield Live</strong>: Claim <strong>Free 48h S1 Radar + /watch Rug-Exit Guard</strong> · S2 Early-Bird <strong>$29.9/mo</strong> · S3 20 Seats are on <strong>Priority Waitlist (S1/S2 First Access)</strong> until Seat-000 returns &ge;$${thrEq}U (now $${curEq}U)!`;
+      } else {
+        el.innerHTML = `🛡️ <strong>V4.8-M4 三层防雷护甲已上线</strong>：0 门槛领 <strong>48h 免费 S1 雷达 + /watch 防撤池看护</strong> · S2 早鸟降至 <strong>$29.9/月</strong> · S3 20席当前为「<strong>限量预约 / S1·S2 老客优先通道</strong>」（主号权益 ${curEq}U → 重返 ≥${thrEq}U 自动开闸公售）`;
+      }
+      return;
+    }
+    const n = d && typeof d.closed_trades_total === "number" ? d.closed_trades_total : 0;
+    const w = d && typeof d.wins_total === "number" ? d.wins_total : 0;
+    const wr = n > 0 ? ((w / n) * 100).toFixed(1) : "—";
     const target = new Date("2026-12-30T20:00:00+08:00").getTime();
     const daysLeft = Math.max(0, Math.ceil((target - Date.now()) / 86400000));
     const genLeft = (d && d.vip_slots && d.vip_slots.genesis) ? Number(d.vip_slots.genesis.left) : 2;
@@ -944,61 +959,86 @@
         }).join(" · ") + (isEn ? " (Click for Ave.ai)" : "（点币名查 Ave.ai）");
       }
     }
-    if (typeof d.vip_active_seats === "number") {
-      const vs0 = (d.vip_slots && typeof d.vip_slots === "object") ? d.vip_slots : null;
-      const br0 = (vs0 && vs0.batched_release) ? vs0.batched_release : null;
-      if (vs0 && br0 && br0.active_batch === "genesis" && !br0.early_unlocked) {
-        const gL = Number((vs0.genesis || {}).left || 0);
-        const gPC = Number((vs0.genesis || {}).public_cap || 3);
-        document.getElementById("stat-vip").textContent = isEn
-          ? `#000 Live · Batch 1 (${gL}/${gPC} Open)`
-          : `#000在跑 · 创世批余 ${gL}/${gPC} 席`;
-      } else {
-        document.getElementById("stat-vip").textContent = isEn
-          ? `#000 Live · ${d.vip_active_seats} / ${d.vip_max_seats || 20} Active`
-          : `#000在跑 · ${d.vip_active_seats} / ${d.vip_max_seats || 20} 席已入驻`;
-      }
-    }
-    if (d.vip_slots && typeof d.vip_slots === "object") {
-      const vs = d.vip_slots;
-      const br = vs.batched_release || {};
-      const earlyUn = (br.early_unlocked !== false);
-      const resSeats = Array.isArray(vs.seed_reserved_seats) ? vs.seed_reserved_seats : [];
-      const fmtTier = (name, obj) => {
-        if (!obj) return "";
-        if (Number(obj.left || 0) <= 0) return isEn ? `${name} Full` : `${name}已满`;
-        return isEn ? `${name} ${obj.left}/${obj.cap} left` : `${name}余${obj.left}/${obj.cap}`;
-      };
+    const s3Gate = (d.s3_public_gate && typeof d.s3_public_gate === "object") ? d.s3_public_gate : null;
+    const s3PublicOpen = !(s3Gate && s3Gate.public_open === false);
+    if (!s3PublicOpen) {
+      const curEq = Number(s3Gate.total_equity_usd || 0).toFixed(1);
+      const thrEq = Number(s3Gate.threshold_usd || 110).toFixed(0);
+      document.getElementById("stat-vip").textContent = isEn
+        ? `Priority Waitlist (Opens @ >=$${thrEq}U)`
+        : `预约优先（主号≥${thrEq}U开闸）`;
       const vp = document.getElementById("vip-countdown-pill");
       const cta = document.getElementById("s3-cta-btn");
-      if (Number(vs.total_left || 0) > 0) {
-        if (!earlyUn && vs.genesis) {
-          const gOpen = Array.isArray(vs.genesis.open_seats) ? vs.genesis.open_seats.join("/") : (vs.next_open_seat || "#002");
-          const resNoteZh = resSeats.length ? `（${resSeats.join("/")} 种子保留席）` : "";
-          const resNoteEn = resSeats.length ? ` (${resSeats.join("/")} Seed Hold)` : "";
-          if (vp) vp.textContent = isEn
-            ? `🟢 #000 Live · Batch 1 Open: ${gOpen} (${vs.genesis.left} left @ $69${resNoteEn}) · Batch 2/3 🔒 unlock next`
-            : `🟢 #000主实盘在跑 · Batch 1 公开余 ${gOpen}（$69·${vs.genesis.left}席${resNoteZh}）· Batch 2/3 🔒 满额按序解锁`;
+      if (vp) vp.textContent = isEn
+        ? `🔒 Priority Waitlist / S1·S2 Member First-Access (Seat-000 now $${curEq}U → Public reopens >=$${thrEq}U)`
+        : `🔒 主号权益重返 ≥${thrEq}U 前收口为「限量预约 / S1·S2 老客优先通道」（当前 ${curEq}U / ${thrEq}U）`;
+      if (cta) {
+        cta.href = "https://t.me/u10_shield_bot?start=vipwait";
+        cta.textContent = isEn
+          ? "📋 Join S3 Priority Waitlist (S1/S2 Members First)"
+          : "📋 加入 S3 限量预约（S1/S2 老客优先通道）";
+      }
+    } else {
+      if (typeof d.vip_active_seats === "number") {
+        const vs0 = (d.vip_slots && typeof d.vip_slots === "object") ? d.vip_slots : null;
+        const br0 = (vs0 && vs0.batched_release) ? vs0.batched_release : null;
+        if (vs0 && br0 && br0.active_batch === "genesis" && !br0.early_unlocked) {
+          const gL = Number((vs0.genesis || {}).left || 0);
+          const gPC = Number((vs0.genesis || {}).public_cap || 3);
+          document.getElementById("stat-vip").textContent = isEn
+            ? `#000 Live · Batch 1 (${gL}/${gPC} Open)`
+            : `#000在跑 · 创世批余 ${gL}/${gPC} 席`;
         } else {
-          const segs = isEn
-            ? [fmtTier("Genesis $69", vs.genesis), fmtTier("Early $169", vs.early), fmtTier("Std $269", vs.std)].filter(Boolean)
-            : [fmtTier("创世$69", vs.genesis), fmtTier("早鸟$169", vs.early), fmtTier("标准$269", vs.std)].filter(Boolean);
+          document.getElementById("stat-vip").textContent = isEn
+            ? `#000 Live · ${d.vip_active_seats} / ${d.vip_max_seats || 20} Active`
+            : `#000在跑 · ${d.vip_active_seats} / ${d.vip_max_seats || 20} 席已入驻`;
+        }
+      }
+      if (d.vip_slots && typeof d.vip_slots === "object") {
+        const vs = d.vip_slots;
+        const br = vs.batched_release || {};
+        const earlyUn = (br.early_unlocked !== false);
+        const resSeats = Array.isArray(vs.seed_reserved_seats) ? vs.seed_reserved_seats : [];
+        const fmtTier = (name, obj) => {
+          if (!obj) return "";
+          if (Number(obj.left || 0) <= 0) return isEn ? `${name} Full` : `${name}已满`;
+          return isEn ? `${name} ${obj.left}/${obj.cap} left` : `${name}余${obj.left}/${obj.cap}`;
+        };
+        const vp = document.getElementById("vip-countdown-pill");
+        const cta = document.getElementById("s3-cta-btn");
+        if (Number(vs.total_left || 0) > 0) {
+          if (!earlyUn && vs.genesis) {
+            const gOpen = Array.isArray(vs.genesis.open_seats) ? vs.genesis.open_seats.join("/") : (vs.next_open_seat || "#002");
+            const resNoteZh = resSeats.length ? `（${resSeats.join("/")} 种子保留席）` : "";
+            const resNoteEn = resSeats.length ? ` (${resSeats.join("/")} Seed Hold)` : "";
+            if (vp) vp.textContent = isEn
+              ? `🟢 #000 Live · Batch 1 Open: ${gOpen} (${vs.genesis.left} left @ $69${resNoteEn}) · Batch 2/3 🔒 unlock next`
+              : `🟢 #000主实盘在跑 · Batch 1 公开余 ${gOpen}（$69·${vs.genesis.left}席${resNoteZh}）· Batch 2/3 🔒 满额按序解锁`;
+          } else {
+            const segs = isEn
+              ? [fmtTier("Genesis $69", vs.genesis), fmtTier("Early $169", vs.early), fmtTier("Std $269", vs.std)].filter(Boolean)
+              : [fmtTier("创世$69", vs.genesis), fmtTier("早鸟$169", vs.early), fmtTier("标准$269", vs.std)].filter(Boolean);
+            if (vp) vp.textContent = isEn
+              ? `🟢 #000 Live · Open Pits: ${segs.join(" · ")} (100% On-Chain Verified)`
+              : `🟢 #000主实盘在跑 · 实时空缺：${segs.join(" · ")}（100% 链上可验·到期释坑）`;
+          }
+          if (cta && vs.next_open_seat) {
+            cta.href = "https://t.me/u10_shield_bot?start=vip";
+            cta.textContent = isEn
+              ? `🔥 Claim ${vs.next_open_seat} ($${vs.next_open_price_usd || 69}/mo) · Or $29 7d Trial`
+              : `🔥 抢创世空位 ${vs.next_open_seat} ($${vs.next_open_price_usd || 69}/月) · 或 $29 试跑 7 天`;
+          }
+        } else {
           if (vp) vp.textContent = isEn
-            ? `🟢 #000 Live · Open Pits: ${segs.join(" · ")} (100% On-Chain Verified)`
-            : `🟢 #000主实盘在跑 · 实时空缺：${segs.join(" · ")}（100% 链上可验·到期释坑）`;
+            ? "🔒 S3 20/20 Full (Vacated seats reopen automatically in order)"
+            : "🔒 S3 20/20 全满（任意席位到期未续费立刻按坑位释放补招）";
+          if (cta) {
+            cta.href = "https://t.me/u10_shield_bot?start=vipwait";
+            cta.textContent = isEn
+              ? "📋 S3 20/20 Full · Join Priority Waitlist"
+              : "📋 S3 20/20 已满 · 加入候补优先抢释放坑位";
+          }
         }
-        if (cta && vs.next_open_seat) {
-          cta.textContent = isEn
-            ? `🔥 Claim ${vs.next_open_seat} ($${vs.next_open_price_usd || 69}/mo) · Or $29 7d Trial`
-            : `🔥 抢创世空位 ${vs.next_open_seat} ($${vs.next_open_price_usd || 69}/月) · 或 $29 试跑 7 天`;
-        }
-      } else {
-        if (vp) vp.textContent = isEn
-          ? "🔒 S3 20/20 Full (Vacated seats reopen automatically in order)"
-          : "🔒 S3 20/20 全满（任意席位到期未续费立刻按坑位释放补招）";
-        if (cta) cta.textContent = isEn
-          ? "📋 S3 20/20 Full · Join Priority Waitlist"
-          : "📋 S3 20/20 已满 · 加入候补优先抢释放坑位";
       }
     }
     // Track B V7.0 Growth Evolution A/B Hero CTA sync (deterministic per-browser session bucket)
@@ -1181,6 +1221,6 @@
 <div id="u10-qscan" style="position:fixed;left:50%;bottom:14px;transform:translateX(-50%);z-index:9999;width:min(94vw,640px);background:rgba(11,15,23,0.96);border:1px solid rgba(16,185,129,0.45);border-radius:12px;padding:10px 12px;box-shadow:0 12px 32px rgba(0,0,0,0.65);font-family:system-ui,-apple-system,sans-serif;color:#F8FAFC;"><div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;"><input id="u10-ca-in" type="text" placeholder="Paste any Solana CA for instant 1s LP + Stealth-Sybil preview..." style="flex:1;min-width:210px;background:#05070C;color:#F8FAFC;border:1px solid rgba(255,255,255,0.16);border-radius:8px;padding:8px 10px;font-size:13px;outline:none;"/><button id="u10-ca-go" type="button" style="background:#10B981;color:#05070C;border:none;border-radius:8px;padding:8px 14px;font-size:13px;font-weight:700;cursor:pointer;">1s Check</button><a id="u10-ab-cta" href="https://t.me/u10_shield_bot?start=try_webhome_ab" target="_blank" rel="noopener" style="background:#F5B731;color:#05070C;text-decoration:none;border-radius:8px;padding:8px 12px;font-size:12.5px;font-weight:700;white-space:nowrap;">Free 48h Radar</a><button id="u10-ca-x" type="button" aria-label="Close" style="background:transparent;color:#8896AB;border:none;font-size:16px;cursor:pointer;padding:2px 4px;">&times;</button></div><div id="u10-ca-out" style="display:none;margin-top:8px;padding-top:8px;border-top:1px solid rgba(255,255,255,0.1);font-size:12.5px;line-height:1.45;"></div></div>
 
 <!-- u10-web-telemetry-v1 -->
-<script>(function(){try{var ua=navigator.userAgent||'';var isBot=navigator.webdriver||/bot|crawl|spider|headless|slurp|bingpreview|facebookexternalhit|curl|wget|python|lighthouse|pagespeed|go-http-client/i.test(ua);var ns='u10-solana-shield-v71',api='https://abacus.jasoncameron.dev/hit/'+ns+'/';var d=new Date(Date.now()+28800000).toISOString().slice(0,10).replace(/-/g,'');var cArm='A',xArm='B',sp=50/100.0;var arm=cArm;try{var sv=localStorage.getItem('u10_ab_cta');arm=(sv===cArm||sv===xArm)?sv:(Math.random()<sp?cArm:xArm);localStorage.setItem('u10_ab_cta',arm);}catch(_){}function ping(k){var u=api+k;try{if(navigator.sendBeacon&&navigator.sendBeacon(u)){return;}}catch(_){}try{fetch(u,{mode:'cors',keepalive:true}).catch(function(){});}catch(_){}}var ctaEl=document.getElementById('u10-ab-cta');if(ctaEl&&ctaEl.href&&ctaEl.href.indexOf('startgroup')===-1){ctaEl.textContent=(arm===cArm)?'Free 48h Radar':'Unlock Sybil+Bot%';ctaEl.href='https://t.me/u10_shield_bot?start=webab_'+arm.toLowerCase()+'_webhome';}var pCtas=document.querySelectorAll('.u10-ab-primary');for(var pi=0;pi<pCtas.length;pi++){var pe=pCtas[pi];var sym=pe.getAttribute('data-sym')||'Solana';var mint=pe.getAttribute('data-mint')||'';var tpl=(arm===cArm)?'🔓 Unlock ${SYM} Sybil Top-20 & Bot% Free (<1s)':'🛡 Check Stealth-Sybil Cabal + Claim Free 48h Radar';pe.textContent=tpl.replace('{SYM}',sym);if(mint){pe.href='https://t.me/u10_shield_bot?start=ca_'+mint;}else{pe.href='https://t.me/u10_shield_bot?start=webab_'+arm.toLowerCase()+'_webhome';}}if(!isBot){var k='u10_uv_'+d;if(!sessionStorage.getItem(k)){sessionStorage.setItem(k,'1');ping('uv_total');ping('uv_day_'+d);ping('uv_pg_webhome');ping('ab_web_'+arm.toLowerCase()+'_imp');var qs=(location.search||'').toLowerCase();var sab=qs.match(/[?&]ab=([abc])/);if(sab){ping('ab_soc_'+sab[1]+'_clk');}var rf=(document.referrer||'').toLowerCase();var rkey=/github\.com/.test(rf)?'ref_gh':(/google\.|bing\.|duckduckgo\.|yahoo\.|yandex\./.test(rf)?'ref_search':(/bsky\.app/.test(rf)?'ref_bsky':(/primal\.|njump\.|habla\.|yakihonne\.|snort\./.test(rf)?'ref_nostr':'ref_direct')));ping(rkey);}document.addEventListener('click',function(e){var a=e.target&&e.target.closest?e.target.closest('a[href]'):null;if(!a)return;var h=a.getAttribute('href')||'';if(h.indexOf('t.me/u10_shield_bot')!==-1||h.indexOf('t.me/u10_lab')!==-1){ping('bot_clicks_total');ping('bot_clicks_day_'+d);ping('clk_pg_webhome');ping('ab_web_'+arm.toLowerCase()+'_clk');}},true);}var xb=document.getElementById('u10-ca-x'),qb=document.getElementById('u10-qscan');if(xb&&qb){xb.onclick=function(){qb.style.display='none';};}var go=document.getElementById('u10-ca-go'),ci=document.getElementById('u10-ca-in'),co=document.getElementById('u10-ca-out');if(go&&ci&&co){go.onclick=function(){var m=(ci.value||'').trim();if(!/^[1-9A-HJ-NP-Za-km-z]{32,44}$/.test(m)){co.style.display='block';co.innerHTML='<span style="color:#F43F5E">Enter a valid Solana token mint address (32-44 chars).</span>';return;}co.style.display='block';co.innerHTML='Scanning live Solana pools...';fetch('https://api.dexscreener.com/latest/dex/tokens/'+m).then(function(r){return r.json();}).then(function(j){var ps=(j&&j.pairs)||[];if(!ps.length){co.innerHTML='Pool not indexed yet. <a href="https://t.me/u10_shield_bot?start=ca_'+m+'" style="color:#10B981;font-weight:700">Run live on-chain scan in Bot &rarr;</a>';return;}ps.sort(function(a,b){return ((b.liquidity&&b.liquidity.usd)||0)-((a.liquidity&&a.liquidity.usd)||0);});var p=ps[0],sym=(p.baseToken&&p.baseToken.symbol)||m.slice(0,6),liq=Math.round((p.liquidity&&p.liquidity.usd)||0),mc=Math.round(p.marketCap||p.fdv||0),v24=Math.round((p.volume&&p.volume.h24)||0);var warn=liq<15000?'<span style="color:#F43F5E;font-weight:700">THIN LP RISK</span>':'<span style="color:#10B981;font-weight:700">LP OK</span>';co.innerHTML='<b>$'+sym+'</b> · MCap $'+mc.toLocaleString()+' · LP $'+liq.toLocaleString()+' ('+warn+') · 24h Vol $'+v24.toLocaleString()+'<br/>'+'<span style="color:#F5B731">Locked: V4.8 Stealth-Sybil Top-20 Cabal, 1h Net Flow &amp; Bot% Check &rarr; </span>'+'<a href="https://t.me/u10_shield_bot?start=ca_'+m+'" target="_blank" rel="noopener" style="color:#10B981;font-weight:800;text-decoration:underline">Open full audit + Free 48h S1 Radar</a>';}).catch(function(){co.innerHTML='<a href="https://t.me/u10_shield_bot?start=ca_'+m+'" target="_blank" rel="noopener" style="color:#10B981;font-weight:700">Open instant full audit in Telegram Bot &rarr;</a>';});};}var pr=document.getElementById('u10-pm-r'),pn=document.getElementById('u10-pm-n'),pu=document.getElementById('u10-pm-usd');if(pr&&pn&&pu){pr.oninput=function(){var n=parseInt(pr.value,10)||500;pn.textContent=n;var lo=Math.round(n*0.05*9.9*0.25),hi=Math.round(n*0.08*39.9*0.25);pu.textContent='~$'+lo+' - $'+hi+' USDT / mo';};}}catch(_){}})();</script>
+<script>(function(){try{var ua=navigator.userAgent||'';var isBot=navigator.webdriver||/bot|crawl|spider|headless|slurp|bingpreview|facebookexternalhit|curl|wget|python|lighthouse|pagespeed|go-http-client/i.test(ua);var ns='u10-solana-shield-v71',api='https://abacus.jasoncameron.dev/hit/'+ns+'/';var d=new Date(Date.now()+28800000).toISOString().slice(0,10).replace(/-/g,'');var cArm='A',xArm='B',sp=50/100.0;var arm=cArm;try{var sv=localStorage.getItem('u10_ab_cta');arm=(sv===cArm||sv===xArm)?sv:(Math.random()<sp?cArm:xArm);localStorage.setItem('u10_ab_cta',arm);}catch(_){}function ping(k){var u=api+k;try{if(navigator.sendBeacon&&navigator.sendBeacon(u)){return;}}catch(_){}try{fetch(u,{mode:'cors',keepalive:true}).catch(function(){});}catch(_){}}var ctaEl=document.getElementById('u10-ab-cta');if(ctaEl&&ctaEl.href&&ctaEl.href.indexOf('startgroup')===-1){ctaEl.textContent=(arm===cArm)?'Free 48h Radar':'Unlock Sybil+Bot%';ctaEl.href='https://t.me/u10_shield_bot?start=webab_'+arm.toLowerCase()+'_webhome';}var pCtas=document.querySelectorAll('.u10-ab-primary');for(var pi=0;pi<pCtas.length;pi++){var pe=pCtas[pi];var sym=pe.getAttribute('data-sym')||'Solana';var mint=pe.getAttribute('data-mint')||'';var tpl=(arm===cArm)?'🔓 Unlock ${SYM} Sybil Top-20 & Bot% Free (<1s)':'🛡 Check Stealth-Sybil Cabal + Claim Free 48h Radar';pe.textContent=tpl.replace('{SYM}',sym);if(mint){pe.href='https://t.me/u10_shield_bot?start=ca_'+mint;}else{pe.href='https://t.me/u10_shield_bot?start=webab_'+arm.toLowerCase()+'_webhome';}}if(!isBot){var k='u10_uv_'+d;if(!sessionStorage.getItem(k)){sessionStorage.setItem(k,'1');ping('uv_total');ping('uv_day_'+d);ping('uv_pg_webhome');ping('ab_web_'+arm.toLowerCase()+'_imp');var qs=(location.search||'').toLowerCase();var sab=qs.match(/[?&]ab=([abc])/);if(sab){ping('ab_soc_'+sab[1]+'_clk');}var rf=(document.referrer||'').toLowerCase();var rkey=/github\.com/.test(rf)?'ref_gh':(/google\.|bing\.|duckduckgo\.|yahoo\.|yandex\./.test(rf)?'ref_search':(/bsky\.app/.test(rf)?'ref_bsky':(/primal\.|njump\.|habla\.|yakihonne\.|snort\./.test(rf)?'ref_nostr':'ref_direct')));ping(rkey);}document.addEventListener('click',function(e){var a=e.target&&e.target.closest?e.target.closest('a[href]'):null;if(!a)return;var h=a.getAttribute('href')||'';if(h.indexOf('t.me/u10_shield_bot')!==-1||h.indexOf('t.me/u10_lab')!==-1){ping('bot_clicks_total');ping('bot_clicks_day_'+d);ping('clk_pg_webhome');ping('ab_web_'+arm.toLowerCase()+'_clk');}},true);}var xb=document.getElementById('u10-ca-x'),qb=document.getElementById('u10-qscan');if(xb&&qb){xb.onclick=function(){qb.style.display='none';};}var go=document.getElementById('u10-ca-go'),ci=document.getElementById('u10-ca-in'),co=document.getElementById('u10-ca-out');if(go&&ci&&co){go.onclick=function(){var m=(ci.value||'').trim();if(!/^[1-9A-HJ-NP-Za-km-z]{32,44}$/.test(m)){co.style.display='block';co.innerHTML='<span style="color:#F43F5E">Enter a valid Solana token mint address (32-44 chars).</span>';return;}co.style.display='block';co.innerHTML='Scanning live Solana pools...';fetch('https://api.dexscreener.com/latest/dex/tokens/'+m).then(function(r){return r.json();}).then(function(j){var ps=(j&&j.pairs)||[];if(!ps.length){co.innerHTML='Pool not indexed yet. <a href="https://t.me/u10_shield_bot?start=ca_'+m+'" style="color:#10B981;font-weight:700">Run live on-chain scan in Bot &rarr;</a>';return;}ps.sort(function(a,b){return ((b.liquidity&&b.liquidity.usd)||0)-((a.liquidity&&a.liquidity.usd)||0);});var p=ps[0],sym=(p.baseToken&&p.baseToken.symbol)||m.slice(0,6),liq=Math.round((p.liquidity&&p.liquidity.usd)||0),mc=Math.round(p.marketCap||p.fdv||0),v24=Math.round((p.volume&&p.volume.h24)||0);var warn=liq<15000?'<span style="color:#F43F5E;font-weight:700">THIN LP RISK</span>':'<span style="color:#10B981;font-weight:700">LP OK</span>';co.innerHTML='<b>$'+sym+'</b> · MCap $'+mc.toLocaleString()+' · LP $'+liq.toLocaleString()+' ('+warn+') · 24h Vol $'+v24.toLocaleString()+'<br/>'+'<span style="color:#F5B731">Locked: V4.8 Stealth-Sybil Top-20 Cabal, 1h Net Flow &amp; Bot% Check &rarr; </span>'+'<a href="https://t.me/u10_shield_bot?start=ca_'+m+'" target="_blank" rel="noopener" style="color:#10B981;font-weight:800;text-decoration:underline">Open full audit + Free 48h S1 Radar</a>';}).catch(function(){co.innerHTML='<a href="https://t.me/u10_shield_bot?start=ca_'+m+'" target="_blank" rel="noopener" style="color:#10B981;font-weight:700">Open instant full audit in Telegram Bot &rarr;</a>';});};}var pr=document.getElementById('u10-pm-r'),pn=document.getElementById('u10-pm-n'),pu=document.getElementById('u10-pm-usd');if(pr&&pn&&pu){pr.oninput=function(){var n=parseInt(pr.value,10)||500;pn.textContent=n;var lo=Math.round(n*0.05*9.9*0.25),hi=Math.round(n*0.08*29.9*0.25);pu.textContent='~$'+lo+' - $'+hi+' USDT / mo';};}}catch(_){}})();</script>
 </body>
 </html>
