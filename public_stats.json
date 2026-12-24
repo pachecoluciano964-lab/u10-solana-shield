@@ -28,13 +28,13 @@
     },
     "t6_crosschain": {
       "by_chain": {
-        "base": 120,
-        "bsc": 120
+        "base": 160,
+        "bsc": 160
       },
-      "days_collected": 4,
+      "days_collected": 5,
       "goplus_coverage_pct": 100.0,
       "mode": "read_only_8gate",
-      "unique_tokens": 240
+      "unique_tokens": 320
     },
     "v46_frozen_sha": "00aee7650dea0cff",
     "v46_zero_touch_law": true
@@ -199,9 +199,9 @@
       "symbol": "Classic"
     }
   ],
-  "toxic_unique_24h": 79,
-  "updated_sgt": "2026-12-24 08:44",
-  "updated_ts": 1798073049.8,
+  "toxic_unique_24h": 80,
+  "updated_sgt": "2026-12-24 08:53",
+  "updated_ts": 1798073589.8,
   "vault_locked_usd": 2.04,
   "version": "U10-V7.0",
   "vip_active_seats": 0,
