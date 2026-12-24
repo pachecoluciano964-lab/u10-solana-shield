@@ -403,9 +403,9 @@
         "symbol": "COINMAS"
       }
     ],
-    "toxic_unique_24h": 89,
-    "updated_sgt": "2026-12-24 18:29",
-    "updated_ts": 1798108149.4,
+    "toxic_unique_24h": 88,
+    "updated_sgt": "2026-12-24 19:17",
+    "updated_ts": 1798111029.5,
     "vault_locked_usd": 2.04,
     "version": "U10-V7.0",
     "vip_active_seats": 0,
@@ -534,8 +534,8 @@
       }
     ],
     "total_blocks_24h": 134,
-    "unique_tokens_24h": 89,
-    "updated_sgt": "2026-12-24 18:29",
+    "unique_tokens_24h": 88,
+    "updated_sgt": "2026-12-24 19:17",
     "version": "U10-V7.0"
   },
   "version": "U10-V7.0"
