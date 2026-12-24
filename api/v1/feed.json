@@ -240,7 +240,7 @@
         "mode": "read_only_8gate",
         "unique_tokens": 320
       },
-      "v46_frozen_sha": "00aee7650dea0cff",
+      "v46_frozen_sha": "89f30adc2e4fa0f8",
       "v46_zero_touch_law": true
     },
     "flywheel_active": true,
@@ -376,7 +376,7 @@
     "today_pnl_usd": 0,
     "total_withdrawn_usd": 0.0,
     "toxic_ant_bot_24h": 6,
-    "toxic_blocks_24h": 137,
+    "toxic_blocks_24h": 133,
     "toxic_top": [
       {
         "ave_url": "https://ave.ai/token/58jgxekWVaSwPXDerhfwYtGHFRSM8685PCfCUdrspump-solana",
@@ -395,17 +395,17 @@
         "symbol": "PUMBA"
       },
       {
-        "ave_url": "https://ave.ai/token/6qrMYksfbZsExEkQoHZPYjnvX1cJdmtkAxPPNrtopump-solana",
-        "evidence": "Bot 51.3%",
-        "kind": "机器人盘",
-        "mint": "6qrMYksfbZsExEkQoHZPYjnvX1cJdmtkAxPPNrtopump",
-        "pump_url": "https://pump.fun/coin/6qrMYksfbZsExEkQoHZPYjnvX1cJdmtkAxPPNrtopump",
-        "symbol": "SOLucky"
+        "ave_url": "https://ave.ai/token/5ns2K3814GNu8wpGMiiUbTtsiA365wRnmGNzwrWSpump-solana",
+        "evidence": "Rug高危·发3752币",
+        "kind": "安检高危",
+        "mint": "5ns2K3814GNu8wpGMiiUbTtsiA365wRnmGNzwrWSpump",
+        "pump_url": "https://pump.fun/coin/5ns2K3814GNu8wpGMiiUbTtsiA365wRnmGNzwrWSpump",
+        "symbol": "COINMAS"
       }
     ],
-    "toxic_unique_24h": 90,
-    "updated_sgt": "2026-12-24 16:47",
-    "updated_ts": 1798102030.1,
+    "toxic_unique_24h": 88,
+    "updated_sgt": "2026-12-24 17:38",
+    "updated_ts": 1798105090.2,
     "vault_locked_usd": 2.04,
     "version": "U10-V7.0",
     "vip_active_seats": 0,
@@ -525,17 +525,17 @@
         "symbol": "PUMBA"
       },
       {
-        "ave_url": "https://ave.ai/token/6qrMYksfbZsExEkQoHZPYjnvX1cJdmtkAxPPNrtopump-solana",
-        "evidence": "Bot 51.3%",
-        "kind": "机器人盘",
-        "mint": "6qrMYksfbZsExEkQoHZPYjnvX1cJdmtkAxPPNrtopump",
-        "pump_url": "https://pump.fun/coin/6qrMYksfbZsExEkQoHZPYjnvX1cJdmtkAxPPNrtopump",
-        "symbol": "SOLucky"
+        "ave_url": "https://ave.ai/token/5ns2K3814GNu8wpGMiiUbTtsiA365wRnmGNzwrWSpump-solana",
+        "evidence": "Rug高危·发3752币",
+        "kind": "安检高危",
+        "mint": "5ns2K3814GNu8wpGMiiUbTtsiA365wRnmGNzwrWSpump",
+        "pump_url": "https://pump.fun/coin/5ns2K3814GNu8wpGMiiUbTtsiA365wRnmGNzwrWSpump",
+        "symbol": "COINMAS"
       }
     ],
-    "total_blocks_24h": 137,
-    "unique_tokens_24h": 90,
-    "updated_sgt": "2026-12-24 16:47",
+    "total_blocks_24h": 133,
+    "unique_tokens_24h": 88,
+    "updated_sgt": "2026-12-24 17:38",
     "version": "U10-V7.0"
   },
   "version": "U10-V7.0"
