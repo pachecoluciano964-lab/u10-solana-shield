@@ -5,7 +5,7 @@
 > **3-Second Direct Group Install**: https://t.me/u10_shield_bot?startgroup=true
 > **Interactive Revenue Calculator & Partner Portal**: https://pachecoluciano964-lab.github.io/u10-solana-shield/partner.html
 > **Seat 000 Public Live Track Record (Auto-Syncing)**: **12/18 wins (66.7% WR · Live Accumulating)** · Realized `-15.12 U` · [Solscan Proof](https://solscan.io/account/CTXtPnkUjizVSdaC3QnvKVL69La38AE3sGKTT8LkRZiM) · [Live Channel @u10_lab](https://t.me/u10_lab)
-> **24h Shield Protection**: `88` unique Solana/Pump.fun toxic pools blocked (`132` hits) · Updated `2026-12-24 19:43 UTC+8`
+> **24h Shield Protection**: `88` unique Solana/Pump.fun toxic pools blocked (`131` hits) · Updated `2026-12-24 20:08 UTC+8`
 
 ---
 
