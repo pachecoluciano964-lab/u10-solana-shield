@@ -403,9 +403,9 @@
         "symbol": "FROSTY"
       }
     ],
-    "toxic_unique_24h": 69,
-    "updated_sgt": "2026-12-25 03:38",
-    "updated_ts": 1798141089.6,
+    "toxic_unique_24h": 68,
+    "updated_sgt": "2026-12-25 04:02",
+    "updated_ts": 1798142529.7,
     "vault_locked_usd": 2.04,
     "version": "U10-V7.0",
     "vip_active_seats": 0,
@@ -534,8 +534,8 @@
       }
     ],
     "total_blocks_24h": 117,
-    "unique_tokens_24h": 69,
-    "updated_sgt": "2026-12-25 03:38",
+    "unique_tokens_24h": 68,
+    "updated_sgt": "2026-12-25 04:02",
     "version": "U10-V7.0"
   },
   "version": "U10-V7.0"
