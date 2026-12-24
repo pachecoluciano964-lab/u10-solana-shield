@@ -8,8 +8,8 @@
     {
       "id": "u10-toxic-2026-12-25",
       "url": "https://pachecoluciano964-lab.github.io/u10-solana-shield/toxic.html",
-      "title": "🚨 U10 Aegis V7.0 Solana 24h Blocked Toxic Pools (69 Flagged / 108 Hits)",
-      "content_text": "Live 24h Solana & Pump.fun toxic pool interceptions: 69 unique tokens (108 blocks). Test 1s Zero-Collision Rug Guard Demo in DM: https://t.me/u10_shield_bot?start=try_json",
+      "title": "🚨 U10 Aegis V7.0 Solana 24h Blocked Toxic Pools (70 Flagged / 109 Hits)",
+      "content_text": "Live 24h Solana & Pump.fun toxic pool interceptions: 70 unique tokens (109 blocks). Test 1s Zero-Collision Rug Guard Demo in DM: https://t.me/u10_shield_bot?start=try_json",
       "tags": [
         "solana",
         "pumpfun",
@@ -38,17 +38,6 @@
         "solana",
         "audit",
         "zect"
-      ]
-    },
-    {
-      "id": "u10-trend-6h1bF7yqYSrF",
-      "url": "https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-onlypump-6h1bf7.html",
-      "title": "🟢 Trending Solana Audit: $ONLYPUMP — CLEANER POOL (24/100)",
-      "content_text": "Solana CA: 6h1bF7yqYSrFVGLgGCFkazEx6HwNKNE8zZc71jvTpump. Instant <1s Telegram scan: https://t.me/u10_shield_bot?start=ca_6h1bF7yqYSrFVGLgGCFkazEx6HwNKNE8zZc71jvTpump · Test 1s Group Guard Demo: https://t.me/u10_shield_bot?start=try_json",
-      "tags": [
-        "solana",
-        "audit",
-        "onlypump"
       ]
     },
     {
@@ -93,6 +82,17 @@
         "solana",
         "audit",
         "santanet"
+      ]
+    },
+    {
+      "id": "u10-trend-ADZeMvLJsgRA",
+      "url": "https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-elonmas-adzemv.html",
+      "title": "🟡 Trending Solana Audit: $ELONMAS — CAUTION (49/100)",
+      "content_text": "Solana CA: ADZeMvLJsgRA7ftSRq9nMidcL2QtFMvX2L4ciJ6Dpump. Instant <1s Telegram scan: https://t.me/u10_shield_bot?start=ca_ADZeMvLJsgRA7ftSRq9nMidcL2QtFMvX2L4ciJ6Dpump · Test 1s Group Guard Demo: https://t.me/u10_shield_bot?start=try_json",
+      "tags": [
+        "solana",
+        "audit",
+        "elonmas"
       ]
     }
   ]
