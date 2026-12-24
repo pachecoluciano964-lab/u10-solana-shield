@@ -375,7 +375,7 @@
     "today_closed_trades": [],
     "today_pnl_usd": 0,
     "total_withdrawn_usd": 0.0,
-    "toxic_ant_bot_24h": 6,
+    "toxic_ant_bot_24h": 7,
     "toxic_blocks_24h": 109,
     "toxic_top": [
       {
@@ -403,9 +403,9 @@
         "symbol": "FROSTY"
       }
     ],
-    "toxic_unique_24h": 70,
-    "updated_sgt": "2026-12-25 07:23",
-    "updated_ts": 1798154589.2,
+    "toxic_unique_24h": 68,
+    "updated_sgt": "2026-12-25 07:47",
+    "updated_ts": 1798156029.3,
     "vault_locked_usd": 2.04,
     "version": "U10-V7.0",
     "vip_active_seats": 0,
@@ -504,7 +504,7 @@
     "wins_total": 12
   },
   "toxic_24h": {
-    "ant_bot_blocks_24h": 6,
+    "ant_bot_blocks_24h": 7,
     "can_execute": false,
     "channel_url": "https://t.me/u10_lab",
     "top": [
@@ -534,8 +534,8 @@
       }
     ],
     "total_blocks_24h": 109,
-    "unique_tokens_24h": 70,
-    "updated_sgt": "2026-12-25 07:23",
+    "unique_tokens_24h": 68,
+    "updated_sgt": "2026-12-25 07:47",
     "version": "U10-V7.0"
   },
   "version": "U10-V7.0"
