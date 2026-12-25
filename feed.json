@@ -8,8 +8,8 @@
     {
       "id": "u10-toxic-2026-12-25",
       "url": "https://pachecoluciano964-lab.github.io/u10-solana-shield/toxic.html",
-      "title": "🚨 U10 Aegis V7.0 Solana 24h Blocked Toxic Pools (71 Flagged / 100 Hits)",
-      "content_text": "Live 24h Solana & Pump.fun toxic pool interceptions: 71 unique tokens (100 blocks). Test 1s Zero-Collision Rug Guard Demo in DM: https://t.me/u10_shield_bot?start=try_json",
+      "title": "🚨 U10 Aegis V7.0 Solana 24h Blocked Toxic Pools (70 Flagged / 99 Hits)",
+      "content_text": "Live 24h Solana & Pump.fun toxic pool interceptions: 70 unique tokens (99 blocks). Test 1s Zero-Collision Rug Guard Demo in DM: https://t.me/u10_shield_bot?start=try_json",
       "tags": [
         "solana",
         "pumpfun",
@@ -74,6 +74,17 @@
       ]
     },
     {
+      "id": "u10-trend-297JBNh3p2rD",
+      "url": "https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-fuku-297jbn.html",
+      "title": "🟢 Trending Solana Audit: $FUKU — CLEANER POOL (24/100)",
+      "content_text": "Solana CA: 297JBNh3p2rDuNrHMKPpEDVTN9PaVTJrNe7hA9jVpump. Instant <1s Telegram scan: https://t.me/u10_shield_bot?start=ca_297JBNh3p2rDuNrHMKPpEDVTN9PaVTJrNe7hA9jVpump · Test 1s Group Guard Demo: https://t.me/u10_shield_bot?start=try_json",
+      "tags": [
+        "solana",
+        "audit",
+        "fuku"
+      ]
+    },
+    {
       "id": "u10-trend-CFDzXqtLz8dP",
       "url": "https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-fkfs-cfdzxq.html",
       "title": "🔴 Trending Solana Audit: $FKFS — HIGH RISK (98/100)",
@@ -82,17 +93,6 @@
         "solana",
         "audit",
         "fkfs"
-      ]
-    },
-    {
-      "id": "u10-trend-5gXkGQd3oEag",
-      "url": "https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-jesus-5gxkgq.html",
-      "title": "🔴 Trending Solana Audit: $JESUS — HIGH RISK (68/100)",
-      "content_text": "Solana CA: 5gXkGQd3oEagc7gkRi2m19gpn9zNnkJyxqu5k2w6pump. Instant <1s Telegram scan: https://t.me/u10_shield_bot?start=ca_5gXkGQd3oEagc7gkRi2m19gpn9zNnkJyxqu5k2w6pump · Test 1s Group Guard Demo: https://t.me/u10_shield_bot?start=try_json",
-      "tags": [
-        "solana",
-        "audit",
-        "jesus"
       ]
     }
   ]

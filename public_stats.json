@@ -146,7 +146,7 @@
   ],
   "losses_total": 6,
   "max_drawdown_pct": 21.52,
-  "open_trades_now": 0,
+  "open_trades_now": 1,
   "raw_scale": 2.8179,
   "realized_pnl_usd": -15.12,
   "release_name": "10U天穹 V7.0",
@@ -172,7 +172,7 @@
   "today_pnl_usd": 0,
   "total_withdrawn_usd": 0.0,
   "toxic_ant_bot_24h": 8,
-  "toxic_blocks_24h": 100,
+  "toxic_blocks_24h": 99,
   "toxic_top": [
     {
       "ave_url": "https://ave.ai/token/CXQUVnh7mVt7sNZRHGohWY35yggonk7eMvvi8WM1pump-solana",
@@ -199,9 +199,9 @@
       "symbol": "FROSTY"
     }
   ],
-  "toxic_unique_24h": 71,
-  "updated_sgt": "2026-12-25 23:14",
-  "updated_ts": 1798211649.5,
+  "toxic_unique_24h": 70,
+  "updated_sgt": "2026-12-25 23:38",
+  "updated_ts": 1798213089.6,
   "vault_locked_usd": 2.04,
   "version": "U10-V7.0",
   "vip_active_seats": 0,
