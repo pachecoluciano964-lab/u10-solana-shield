@@ -48,12 +48,12 @@
       "challenger_bar_en": "Unlock Sybil+Bot%",
       "challenger_cta_en": "🚀 Free 48h Anti-Rug Radar (On-Chain Verified)",
       "challenger_cta_zh": "🚀 免费白用 48h 排雷雷达（全链上实盘可验）",
-      "challenger_primary_tpl": "🛡 Check Stealth-Sybil Cabal + Claim Free 48h Radar",
+      "challenger_primary_tpl": "🛡 Check ${SYM} Stealth-Sybil Cabal Free (<1s) + 48h Radar",
       "champion": "A",
-      "champion_bar_en": "Free 48h Radar",
+      "champion_bar_en": "1s Rug Scan (Free)",
       "champion_cta_en": "🎁 Claim Free 48h S1 Radar Trial (1x · $0)",
       "champion_cta_zh": "🎁 免费领 48h S1 雷达体验（0押金）",
-      "champion_primary_tpl": "🔓 Unlock ${SYM} Sybil Top-20 & Bot% Free (<1s)",
+      "champion_primary_tpl": "⚡ Free 1s ${SYM} Rug + Bot% Scan (No Wallet)",
       "experiment_id": "web_hero_cta",
       "split_pct": 50
     }
@@ -172,7 +172,7 @@
   "today_pnl_usd": 0,
   "total_withdrawn_usd": 0.0,
   "toxic_ant_bot_24h": 8,
-  "toxic_blocks_24h": 101,
+  "toxic_blocks_24h": 100,
   "toxic_top": [
     {
       "ave_url": "https://ave.ai/token/CXQUVnh7mVt7sNZRHGohWY35yggonk7eMvvi8WM1pump-solana",
@@ -200,8 +200,8 @@
     }
   ],
   "toxic_unique_24h": 71,
-  "updated_sgt": "2026-12-25 22:23",
-  "updated_ts": 1798208589.5,
+  "updated_sgt": "2026-12-25 23:14",
+  "updated_ts": 1798211649.5,
   "vault_locked_usd": 2.04,
   "version": "U10-V7.0",
   "vip_active_seats": 0,
