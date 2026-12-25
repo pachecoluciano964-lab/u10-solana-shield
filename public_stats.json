@@ -193,7 +193,7 @@
     },
     {
       "ave_url": "https://ave.ai/token/A8R6J9i2ttg6ztcYTUvamqv1iwPk79XPPg4vL7bnpump-solana",
-      "evidence": "Rug高危·Bot48%·98%刷量·发1147币",
+      "evidence": "Rug高危·Bot48%·97%刷量·发1148币",
       "kind": "安检高危",
       "mint": "A8R6J9i2ttg6ztcYTUvamqv1iwPk79XPPg4vL7bnpump",
       "pump_url": "https://pump.fun/coin/A8R6J9i2ttg6ztcYTUvamqv1iwPk79XPPg4vL7bnpump",
@@ -201,7 +201,7 @@
     },
     {
       "ave_url": "https://ave.ai/token/HTZMw8Mc9eEPD3xVmqrWgpguoNEmRdAzFVmrZm6Qpump-solana",
-      "evidence": "Rug高危·Bot54%·88%刷量",
+      "evidence": "Rug高危·Bot54%",
       "kind": "安检高危",
       "mint": "HTZMw8Mc9eEPD3xVmqrWgpguoNEmRdAzFVmrZm6Qpump",
       "pump_url": "https://pump.fun/coin/HTZMw8Mc9eEPD3xVmqrWgpguoNEmRdAzFVmrZm6Qpump",
@@ -209,8 +209,8 @@
     }
   ],
   "toxic_unique_24h": 74,
-  "updated_sgt": "2026-12-26 01:44",
-  "updated_ts": 1798220650.0,
+  "updated_sgt": "2026-12-26 02:08",
+  "updated_ts": 1798222090.1,
   "vault_locked_usd": 2.04,
   "version": "U10-V7.0",
   "vip_active_seats": 0,
