@@ -1,5 +1,5 @@
 {
-  "ant_bot_blocks_24h": 7,
+  "ant_bot_blocks_24h": 6,
   "can_execute": false,
   "channel_url": "https://t.me/u10_lab",
   "top": [
@@ -28,8 +28,8 @@
       "symbol": "FROSTY"
     }
   ],
-  "total_blocks_24h": 106,
-  "unique_tokens_24h": 70,
-  "updated_sgt": "2026-12-25 09:53",
+  "total_blocks_24h": 104,
+  "unique_tokens_24h": 69,
+  "updated_sgt": "2026-12-25 10:44",
   "version": "U10-V7.0"
 }
