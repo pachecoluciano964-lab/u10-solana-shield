@@ -1,7 +1,7 @@
 # 🔥 Live Trending Solana Token Safety Audits (U10 Aegis V7.0 · Hourly Automated)
 
 > **🎁 Free 48h S1 Radar Trial + `/watch` 10s Rug-Escape Guard (V4.8 Stealth-Sybil Shield)**: https://t.me/u10_shield_bot?start=trial48 (Inline: `@u10_shield_bot <CA>`)
-> **100% Solscan Public Live Proof (Seat 000)**: https://t.me/u10_lab (`12/18 wins · 66.7% WR` · `-15.12 U`)
+> **100% Solscan Public Live Proof (Seat 000)**: https://t.me/u10_lab (`12/18 wins · 66.7% WR` · `100% Solscan Ledger`)
 > **💎 Early-Bird Plans (Native SOL 5s / USDT Auto-Activation)**: **S1 Radar `$9.9/mo`** · **S2 Dynamic Breakeven Moonbag `$29.9/mo` (8-coin `/watch`)** -> https://t.me/u10_shield_bot?start=vip
 > **G4 Solana Group Admins (Founding 30)**: Add `@u10_shield_bot` free -> **Free 30d S1 Radar + 25% Auto Recurring USDT + 5% Scout Bonus** -> https://t.me/u10_shield_bot?start=partner (https://pachecoluciano964-lab.github.io/u10-solana-shield/partner.html)
 > **Portal**: https://pachecoluciano964-lab.github.io/u10-solana-shield/

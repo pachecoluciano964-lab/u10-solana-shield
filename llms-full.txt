@@ -23,18 +23,6 @@
 - **$Microwaveoven** (`CXQUVnh7mVt7sNZRHGohWY35yggonk7eMvvi8WM1pump`): 机器人盘 (Bot 35.5%) — Instant re-scan: https://t.me/u10_shield_bot?start=ca_CXQUVnh7mVt7sNZRHGohWY35yggonk7eMvvi8WM1pump
 - **$Grinch** (`4vJFRw1A4Kw7NrhRdkHaatucteNbDyu1FRiPgRYKpump`): 机器人盘 (Bot 72.7%) — Instant re-scan: https://t.me/u10_shield_bot?start=ca_4vJFRw1A4Kw7NrhRdkHaatucteNbDyu1FRiPgRYKpump
 - **$FROSTY** (`ExZ6vz65DLu3q2FdoGYdkHr6n1HXTCTsjsdHwpFBpump`): 机器人盘 (Bot 39.3%) — Instant re-scan: https://t.me/u10_shield_bot?start=ca_ExZ6vz65DLu3q2FdoGYdkHr6n1HXTCTsjsdHwpFBpump
-- **$SI** (`58jgxekWVaSwPXDerhfwYtGHFRSM8685PCfCUdrspump`): 机器人盘 (Bot 42.6%) — Instant re-scan: https://t.me/u10_shield_bot?start=ca_58jgxekWVaSwPXDerhfwYtGHFRSM8685PCfCUdrspump
-- **$CATMAS** (`2GreMY9aFyzvUFgzDiQQcfArT6MhisdHzq6893rqpump`): 安检高危 (Rug高危·Bot43%·发1142币) — Instant re-scan: https://t.me/u10_shield_bot?start=ca_2GreMY9aFyzvUFgzDiQQcfArT6MhisdHzq6893rqpump
-- **$KEK** (`AvpDszYJSPXbn8Uu1zPLtVpe1NyGJko5FyqCMebFpump`): 安检高危 (Rug高危·Bot46%) — Instant re-scan: https://t.me/u10_shield_bot?start=ca_AvpDszYJSPXbn8Uu1zPLtVpe1NyGJko5FyqCMebFpump
-- **$Staking** (`8uP8Ya5y3N1SU3vaAvpCqcUz7iH1kb2JRD5trPkcpump`): 安检高危 (Rug高危·Bot44%·发49币) — Instant re-scan: https://t.me/u10_shield_bot?start=ca_8uP8Ya5y3N1SU3vaAvpCqcUz7iH1kb2JRD5trPkcpump
-- **$XPAY** (`3fLA9e26NmTaKC2YBUr7ArFnDfWWqu6P83icsgB6LnYT`): 安检高危 (Rug高危) — Instant re-scan: https://t.me/u10_shield_bot?start=ca_3fLA9e26NmTaKC2YBUr7ArFnDfWWqu6P83icsgB6LnYT
-- **$TRUMPXMAS** (`AMJRhKST6Fg6nA3YbRtpQkEnGZ5FzxCQuN5oNMNVpump`): 安检高危 (Rug高危) — Instant re-scan: https://t.me/u10_shield_bot?start=ca_AMJRhKST6Fg6nA3YbRtpQkEnGZ5FzxCQuN5oNMNVpump
-- **$trig(x)ball** (`4T5tU7h8TVHvP1G7sa5vExupsozcYdJcwdVXDsEppump`): 安检高危 (Rug高危) — Instant re-scan: https://t.me/u10_shield_bot?start=ca_4T5tU7h8TVHvP1G7sa5vExupsozcYdJcwdVXDsEppump
-- **$SHIBMAS** (`8d1UjbsHHVtpzErEitTsAxVpuzmpQSgA17dUiedyQA37`): 安检高危 (Rug高危) — Instant re-scan: https://t.me/u10_shield_bot?start=ca_8d1UjbsHHVtpzErEitTsAxVpuzmpQSgA17dUiedyQA37
-- **$XMASEVE** (`fQ8enm2j7Dt26kzYjGxsuH2kyyRzFvEhBMYj4fopump`): 安检高危 (Rug高危) — Instant re-scan: https://t.me/u10_shield_bot?start=ca_fQ8enm2j7Dt26kzYjGxsuH2kyyRzFvEhBMYj4fopump
-- **$PS5** (`EFGcuhMZwedKMphC1GU5Mb7h333NkkX1gkF3CSvFpump`): 安检高危 (Rug高危) — Instant re-scan: https://t.me/u10_shield_bot?start=ca_EFGcuhMZwedKMphC1GU5Mb7h333NkkX1gkF3CSvFpump
-- **$BABYKEK** (`DKFj4aoMafxjtXf26VeSrXj6zLcTmwsbyya7PhkYpump`): 安检高危 (Rug高危) — Instant re-scan: https://t.me/u10_shield_bot?start=ca_DKFj4aoMafxjtXf26VeSrXj6zLcTmwsbyya7PhkYpump
-- **$TESLA SI** (`CUgTUe3RmpPadFFAGaowk9FWm9xmux7sBmPw4QkYPzX6`): 安检高危 (Rug高危) — Instant re-scan: https://t.me/u10_shield_bot?start=ca_CUgTUe3RmpPadFFAGaowk9FWm9xmux7sBmPw4QkYPzX6
 
 ## Current Hourly Audited Trending Solana Tokens
 
