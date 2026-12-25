@@ -6,22 +6,22 @@
 > **G4 Solana Group Admins (Founding 30)**: Add `@u10_shield_bot` free -> **Free 30d S1 Radar + 25% Auto Recurring USDT + 5% Scout Bonus** -> https://t.me/u10_shield_bot?start=partner (https://pachecoluciano964-lab.github.io/u10-solana-shield/partner.html)
 > **Portal**: https://pachecoluciano964-lab.github.io/u10-solana-shield/
 
-## 🔥 Live Trending Solana Tokens — Hourly RugCheck & Liquidity Audit (`2026-12-26 06:43 UTC+8`)
+## 🔥 Live Trending Solana Tokens — Hourly RugCheck & Liquidity Audit (`2026-12-26 07:08 UTC+8`)
 
 Auto-audited hourly from live high-volume Solana / Pump.fun pairs (DexScreener + RugCheck + 10U Shield). See full report in [TRENDING_AUDIT.md](./TRENDING_AUDIT.md) or [JSON API](https://pachecoluciano964-lab.github.io/u10-solana-shield/api/v1/trending_audit.json).
 
 | Trending Token | 24h Vol | Liquidity | 10U Verdict | Full Solana CA | Instant Verify |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **$WOBBLES** | $1.02M | $25.4K | 🟢 CLEANER POOL (24/100) | `49wR7hXJhdJQ5Ji6S6gvQFBkNE7wS6EZL87pz2YSpump` | [Audit](https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-wobbles-49wr7h.html) · [1s Bot Scan](https://t.me/u10_shield_bot?start=ca_49wR7hXJhdJQ5Ji6S6gvQFBkNE7wS6EZL87pz2YSpump) |
-| **$ZECT** | $976.0K | $46.4K | 🟢 CLEANER POOL (12/100) | `699K4kfFvvbn3yFgEt8UgXLBRrvqT2udut1JLCcKpump` | [Audit](https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-zect-699k4k.html) · [1s Bot Scan](https://t.me/u10_shield_bot?start=ca_699K4kfFvvbn3yFgEt8UgXLBRrvqT2udut1JLCcKpump) |
+| **$WOBBLES** | $1.05M | $23.1K | 🟢 CLEANER POOL (24/100) | `49wR7hXJhdJQ5Ji6S6gvQFBkNE7wS6EZL87pz2YSpump` | [Audit](https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-wobbles-49wr7h.html) · [1s Bot Scan](https://t.me/u10_shield_bot?start=ca_49wR7hXJhdJQ5Ji6S6gvQFBkNE7wS6EZL87pz2YSpump) |
+| **$ZECT** | $967.5K | $46.7K | 🟢 CLEANER POOL (12/100) | `699K4kfFvvbn3yFgEt8UgXLBRrvqT2udut1JLCcKpump` | [Audit](https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-zect-699k4k.html) · [1s Bot Scan](https://t.me/u10_shield_bot?start=ca_699K4kfFvvbn3yFgEt8UgXLBRrvqT2udut1JLCcKpump) |
 | **$CATMAS** | $887.7K | $1.8K | 🔴 HIGH RISK (62/100) | `AuDPZWVbs7cbeB8q3zCoDpNrKNyvRndLf2UzS2A9pump` | [Audit](https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-catmas-audpzw.html) · [1s Bot Scan](https://t.me/u10_shield_bot?start=ca_AuDPZWVbs7cbeB8q3zCoDpNrKNyvRndLf2UzS2A9pump) |
-| **$DOGEHELP** | $713.4K | $28.7K | 🟡 CAUTION (49/100) | `BWRoQeGzCMJPLgk83YDHNKShDoG5ANrZWLeWV5cgpump` | [Audit](https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-dogehelp-bwroqe.html) · [1s Bot Scan](https://t.me/u10_shield_bot?start=ca_BWRoQeGzCMJPLgk83YDHNKShDoG5ANrZWLeWV5cgpump) |
-| **$ZECARD** | $656.9K | $54.8K | 🟢 CLEANER POOL (12/100) | `BsdMaUepAxXymFEuKEmtkQo8VvFu3r35jGrpxPeEpump` | [Audit](https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-zecard-bsdmau.html) · [1s Bot Scan](https://t.me/u10_shield_bot?start=ca_BsdMaUepAxXymFEuKEmtkQo8VvFu3r35jGrpxPeEpump) |
-| **$JCARD** | $202.9K | $9.0K | 🟡 CAUTION (37/100) | `94Xt5ED9qFMkUTVNSFTZ6jLehW7sSn4uFwbBiJRopump` | [Audit](https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-jcard-94xt5e.html) · [1s Bot Scan](https://t.me/u10_shield_bot?start=ca_94Xt5ED9qFMkUTVNSFTZ6jLehW7sSn4uFwbBiJRopump) |
-| **$GENESIS** | $201.1K | $15.4K | 🔴 HIGH RISK (86/100) | `HFM7vTd3u9C1VXtJ9NgtPjmmsoJqmbbQhrUx5DKFpvde` | [Audit](https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-genesis-hfm7vt.html) · [1s Bot Scan](https://t.me/u10_shield_bot?start=ca_HFM7vTd3u9C1VXtJ9NgtPjmmsoJqmbbQhrUx5DKFpvde) |
-| **$PULLEY** | $176.1K | $1.9K | 🔴 HIGH RISK (98/100) | `DyaSRfkpsrCp86r1K41s3VAghh5ikffSuxbUeA9pump` | [Audit](https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-pulley-dyasrf.html) · [1s Bot Scan](https://t.me/u10_shield_bot?start=ca_DyaSRfkpsrCp86r1K41s3VAghh5ikffSuxbUeA9pump) |
-| **$COT** | $167.6K | $2.0K | 🔴 HIGH RISK (98/100) | `3DPBcViqbYL8VivKHH9Re8LAr2biQCoBjNPftBHepump` | [Audit](https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-cot-3dpbcv.html) · [1s Bot Scan](https://t.me/u10_shield_bot?start=ca_3DPBcViqbYL8VivKHH9Re8LAr2biQCoBjNPftBHepump) |
-| **$THREE** | $154.7K | $162.5K | 🟢 CLEANER POOL (12/100) | `FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump` | [Audit](https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-three-fembdo.html) · [1s Bot Scan](https://t.me/u10_shield_bot?start=ca_FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump) |
+| **$DOGEHELP** | $769.4K | $37.6K | 🟡 CAUTION (37/100) | `BWRoQeGzCMJPLgk83YDHNKShDoG5ANrZWLeWV5cgpump` | [Audit](https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-dogehelp-bwroqe.html) · [1s Bot Scan](https://t.me/u10_shield_bot?start=ca_BWRoQeGzCMJPLgk83YDHNKShDoG5ANrZWLeWV5cgpump) |
+| **$GENESIS** | $222.1K | $13.3K | 🔴 HIGH RISK (98/100) | `HFM7vTd3u9C1VXtJ9NgtPjmmsoJqmbbQhrUx5DKFpvde` | [Audit](https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-genesis-hfm7vt.html) · [1s Bot Scan](https://t.me/u10_shield_bot?start=ca_HFM7vTd3u9C1VXtJ9NgtPjmmsoJqmbbQhrUx5DKFpvde) |
+| **$STUPIDINU** | $200.0K | $18.6K | 🟡 CAUTION (52/100) | `9YimK9GJTQFwXrG8riFg8VayK9BBQ1P4uPFRXSQRpump` | [Audit](https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-stupidinu-9yimk9.html) · [1s Bot Scan](https://t.me/u10_shield_bot?start=ca_9YimK9GJTQFwXrG8riFg8VayK9BBQ1P4uPFRXSQRpump) |
+| **$PULLEY** | $176.4K | $2.1K | 🔴 HIGH RISK (98/100) | `DyaSRfkpsrCp86r1K41s3VAghh5ikffSuxbUeA9pump` | [Audit](https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-pulley-dyasrf.html) · [1s Bot Scan](https://t.me/u10_shield_bot?start=ca_DyaSRfkpsrCp86r1K41s3VAghh5ikffSuxbUeA9pump) |
+| **$THREE** | $157.3K | $162.8K | 🟢 CLEANER POOL (12/100) | `FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump` | [Audit](https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-three-fembdo.html) · [1s Bot Scan](https://t.me/u10_shield_bot?start=ca_FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump) |
+| **$DAUGHTER** | $140.0K | $3.7K | 🔴 HIGH RISK (98/100) | `2tFdPxVrPp3z6rpfxe3jRnE6zy6mNgxFPrRhNyJPpump` | [Audit](https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-daughter-2tfdpx.html) · [1s Bot Scan](https://t.me/u10_shield_bot?start=ca_2tFdPxVrPp3z6rpfxe3jRnE6zy6mNgxFPrRhNyJPpump) |
+| **$ZOGE** | $138.4K | $87.7K | 🟢 CLEANER POOL (12/100) | `61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4` | [Audit](https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-zoge-61zexs.html) · [1s Bot Scan](https://t.me/u10_shield_bot?start=ca_61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4) |
 
 ---
 
@@ -29,63 +29,63 @@ Auto-audited hourly from live high-volume Solana / Pump.fun pairs (DexScreener +
 
 ### 1. $WOBBLES — 🟢 CLEANER POOL (Risk 24/100)
 - **Contract Address (CA)**: `49wR7hXJhdJQ5Ji6S6gvQFBkNE7wS6EZL87pz2YSpump`
-- **Market**: 24h Vol `$1.02M` · Liq `$25.4K` · FDV `$142.4K` · 24h `+105.0%`
-- **Measured Signals**: Moderate-Low Liquidity ($25.4K)
+- **Market**: 24h Vol `$1.05M` · Liq `$23.1K` · FDV `$118.1K` · 24h `+69.9%`
+- **Measured Signals**: Moderate-Low Liquidity ($23.1K)
 - **Verify**: [Full Audit Page](https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-wobbles-49wr7h.html) · [Instant Telegram Scan](https://t.me/u10_shield_bot?start=ca_49wR7hXJhdJQ5Ji6S6gvQFBkNE7wS6EZL87pz2YSpump) · [Ave.ai](https://ave.ai/token/49wR7hXJhdJQ5Ji6S6gvQFBkNE7wS6EZL87pz2YSpump-solana) · [Solscan](https://solscan.io/token/49wR7hXJhdJQ5Ji6S6gvQFBkNE7wS6EZL87pz2YSpump)
 
 ### 2. $ZECT — 🟢 CLEANER POOL (Risk 12/100)
 - **Contract Address (CA)**: `699K4kfFvvbn3yFgEt8UgXLBRrvqT2udut1JLCcKpump`
-- **Market**: 24h Vol `$976.0K` · Liq `$46.4K` · FDV `$217.4K` · 24h `-0.3%`
-- **Measured Signals**: Deep liquidity ($46.4K) & no critical RugCheck danger
+- **Market**: 24h Vol `$967.5K` · Liq `$46.7K` · FDV `$219.8K` · 24h `-16.7%`
+- **Measured Signals**: Deep liquidity ($46.7K) & no critical RugCheck danger
 - **Verify**: [Full Audit Page](https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-zect-699k4k.html) · [Instant Telegram Scan](https://t.me/u10_shield_bot?start=ca_699K4kfFvvbn3yFgEt8UgXLBRrvqT2udut1JLCcKpump) · [Ave.ai](https://ave.ai/token/699K4kfFvvbn3yFgEt8UgXLBRrvqT2udut1JLCcKpump-solana) · [Solscan](https://solscan.io/token/699K4kfFvvbn3yFgEt8UgXLBRrvqT2udut1JLCcKpump)
 
 ### 3. $CATMAS — 🔴 HIGH RISK (Risk 62/100)
 - **Contract Address (CA)**: `AuDPZWVbs7cbeB8q3zCoDpNrKNyvRndLf2UzS2A9pump`
-- **Market**: 24h Vol `$887.7K` · Liq `$1.8K` · FDV `$1.6K` · 24h `+33.8%`
+- **Market**: 24h Vol `$887.7K` · Liq `$1.8K` · FDV `$1.6K` · 24h `+31.6%`
 - **Measured Signals**: RugCheck Danger: Low Liquidity · Thin Liquidity ($1.8K)
 - **Verify**: [Full Audit Page](https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-catmas-audpzw.html) · [Instant Telegram Scan](https://t.me/u10_shield_bot?start=ca_AuDPZWVbs7cbeB8q3zCoDpNrKNyvRndLf2UzS2A9pump) · [Ave.ai](https://ave.ai/token/AuDPZWVbs7cbeB8q3zCoDpNrKNyvRndLf2UzS2A9pump-solana) · [Solscan](https://solscan.io/token/AuDPZWVbs7cbeB8q3zCoDpNrKNyvRndLf2UzS2A9pump)
 
-### 4. $DOGEHELP — 🟡 CAUTION (Risk 49/100)
+### 4. $DOGEHELP — 🟡 CAUTION (Risk 37/100)
 - **Contract Address (CA)**: `BWRoQeGzCMJPLgk83YDHNKShDoG5ANrZWLeWV5cgpump`
-- **Market**: 24h Vol `$713.4K` · Liq `$28.7K` · FDV `$184.9K` · 24h `+238.0%`
-- **Measured Signals**: RugCheck Danger: Creator history of rugged tokens · Moderate-Low Liquidity ($28.7K)
+- **Market**: 24h Vol `$769.4K` · Liq `$37.6K` · FDV `$309.9K` · 24h `+466.0%`
+- **Measured Signals**: RugCheck Danger: Creator history of rugged tokens
 - **Verify**: [Full Audit Page](https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-dogehelp-bwroqe.html) · [Instant Telegram Scan](https://t.me/u10_shield_bot?start=ca_BWRoQeGzCMJPLgk83YDHNKShDoG5ANrZWLeWV5cgpump) · [Ave.ai](https://ave.ai/token/BWRoQeGzCMJPLgk83YDHNKShDoG5ANrZWLeWV5cgpump-solana) · [Solscan](https://solscan.io/token/BWRoQeGzCMJPLgk83YDHNKShDoG5ANrZWLeWV5cgpump)
 
-### 5. $ZECARD — 🟢 CLEANER POOL (Risk 12/100)
-- **Contract Address (CA)**: `BsdMaUepAxXymFEuKEmtkQo8VvFu3r35jGrpxPeEpump`
-- **Market**: 24h Vol `$656.9K` · Liq `$54.8K` · FDV `$284.5K` · 24h `+420.0%`
-- **Measured Signals**: Deep liquidity ($54.8K) & no critical RugCheck danger
-- **Verify**: [Full Audit Page](https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-zecard-bsdmau.html) · [Instant Telegram Scan](https://t.me/u10_shield_bot?start=ca_BsdMaUepAxXymFEuKEmtkQo8VvFu3r35jGrpxPeEpump) · [Ave.ai](https://ave.ai/token/BsdMaUepAxXymFEuKEmtkQo8VvFu3r35jGrpxPeEpump-solana) · [Solscan](https://solscan.io/token/BsdMaUepAxXymFEuKEmtkQo8VvFu3r35jGrpxPeEpump)
-
-### 6. $JCARD — 🟡 CAUTION (Risk 37/100)
-- **Contract Address (CA)**: `94Xt5ED9qFMkUTVNSFTZ6jLehW7sSn4uFwbBiJRopump`
-- **Market**: 24h Vol `$202.9K` · Liq `$9.0K` · FDV `$22.7K` · 24h `-7.8%`
-- **Measured Signals**: Thin Liquidity ($9.0K)
-- **Verify**: [Full Audit Page](https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-jcard-94xt5e.html) · [Instant Telegram Scan](https://t.me/u10_shield_bot?start=ca_94Xt5ED9qFMkUTVNSFTZ6jLehW7sSn4uFwbBiJRopump) · [Ave.ai](https://ave.ai/token/94Xt5ED9qFMkUTVNSFTZ6jLehW7sSn4uFwbBiJRopump-solana) · [Solscan](https://solscan.io/token/94Xt5ED9qFMkUTVNSFTZ6jLehW7sSn4uFwbBiJRopump)
-
-### 7. $GENESIS — 🔴 HIGH RISK (Risk 86/100)
+### 5. $GENESIS — 🔴 HIGH RISK (Risk 98/100)
 - **Contract Address (CA)**: `HFM7vTd3u9C1VXtJ9NgtPjmmsoJqmbbQhrUx5DKFpvde`
-- **Market**: 24h Vol `$201.1K` · Liq `$15.4K` · FDV `$23.0K` · 24h `-8.6%`
-- **Measured Signals**: Bot Holders 72% (Cabal Risk) · 97% Wash Vol (Only 2.9% Organic) · Moderate-Low Liquidity ($15.4K)
+- **Market**: 24h Vol `$222.1K` · Liq `$13.3K` · FDV `$12.4K` · 24h `-50.6%`
+- **Measured Signals**: Bot Holders 72% (Cabal Risk) · 97% Wash Vol (Only 2.6% Organic) · Moderate-Low Liquidity ($13.3K) · Sharp 24h Drawdown (-51%)
 - **Verify**: [Full Audit Page](https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-genesis-hfm7vt.html) · [Instant Telegram Scan](https://t.me/u10_shield_bot?start=ca_HFM7vTd3u9C1VXtJ9NgtPjmmsoJqmbbQhrUx5DKFpvde) · [Ave.ai](https://ave.ai/token/HFM7vTd3u9C1VXtJ9NgtPjmmsoJqmbbQhrUx5DKFpvde-solana) · [Solscan](https://solscan.io/token/HFM7vTd3u9C1VXtJ9NgtPjmmsoJqmbbQhrUx5DKFpvde)
 
-### 8. $PULLEY — 🔴 HIGH RISK (Risk 98/100)
+### 6. $STUPIDINU — 🟡 CAUTION (Risk 52/100)
+- **Contract Address (CA)**: `9YimK9GJTQFwXrG8riFg8VayK9BBQ1P4uPFRXSQRpump`
+- **Market**: 24h Vol `$200.0K` · Liq `$18.6K` · FDV `$83.4K` · 24h `+227.0%`
+- **Measured Signals**: 100% Wash Vol (Only 0.1% Organic) · Moderate-Low Liquidity ($18.6K)
+- **Verify**: [Full Audit Page](https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-stupidinu-9yimk9.html) · [Instant Telegram Scan](https://t.me/u10_shield_bot?start=ca_9YimK9GJTQFwXrG8riFg8VayK9BBQ1P4uPFRXSQRpump) · [Ave.ai](https://ave.ai/token/9YimK9GJTQFwXrG8riFg8VayK9BBQ1P4uPFRXSQRpump-solana) · [Solscan](https://solscan.io/token/9YimK9GJTQFwXrG8riFg8VayK9BBQ1P4uPFRXSQRpump)
+
+### 7. $PULLEY — 🔴 HIGH RISK (Risk 98/100)
 - **Contract Address (CA)**: `DyaSRfkpsrCp86r1K41s3VAghh5ikffSuxbUeA9pump`
-- **Market**: 24h Vol `$176.1K` · Liq `$1.9K` · FDV `$2.0K` · 24h `-92.2%`
-- **Measured Signals**: Bot Holders 57% (Cabal Risk) · RugCheck Danger: Low Liquidity · Thin Liquidity ($1.9K) · Sharp 24h Drawdown (-92%)
+- **Market**: 24h Vol `$176.4K` · Liq `$2.1K` · FDV `$2.3K` · 24h `-91.1%`
+- **Measured Signals**: Bot Holders 57% (Cabal Risk) · RugCheck Danger: Low Liquidity · Thin Liquidity ($2.1K) · Sharp 24h Drawdown (-91%)
 - **Verify**: [Full Audit Page](https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-pulley-dyasrf.html) · [Instant Telegram Scan](https://t.me/u10_shield_bot?start=ca_DyaSRfkpsrCp86r1K41s3VAghh5ikffSuxbUeA9pump) · [Ave.ai](https://ave.ai/token/DyaSRfkpsrCp86r1K41s3VAghh5ikffSuxbUeA9pump-solana) · [Solscan](https://solscan.io/token/DyaSRfkpsrCp86r1K41s3VAghh5ikffSuxbUeA9pump)
 
-### 9. $COT — 🔴 HIGH RISK (Risk 98/100)
-- **Contract Address (CA)**: `3DPBcViqbYL8VivKHH9Re8LAr2biQCoBjNPftBHepump`
-- **Market**: 24h Vol `$167.6K` · Liq `$2.0K` · FDV `$2.1K` · 24h `-91.8%`
-- **Measured Signals**: Bot Holders 44% (Cabal Risk) · RugCheck Danger: Low Liquidity · Thin Liquidity ($2.0K) · Sharp 24h Drawdown (-92%)
-- **Verify**: [Full Audit Page](https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-cot-3dpbcv.html) · [Instant Telegram Scan](https://t.me/u10_shield_bot?start=ca_3DPBcViqbYL8VivKHH9Re8LAr2biQCoBjNPftBHepump) · [Ave.ai](https://ave.ai/token/3DPBcViqbYL8VivKHH9Re8LAr2biQCoBjNPftBHepump-solana) · [Solscan](https://solscan.io/token/3DPBcViqbYL8VivKHH9Re8LAr2biQCoBjNPftBHepump)
-
-### 10. $THREE — 🟢 CLEANER POOL (Risk 12/100)
+### 8. $THREE — 🟢 CLEANER POOL (Risk 12/100)
 - **Contract Address (CA)**: `FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump`
-- **Market**: 24h Vol `$154.7K` · Liq `$162.5K` · FDV `$855.9K` · 24h `+30.3%`
-- **Measured Signals**: Deep liquidity ($162.5K) & no critical RugCheck danger
+- **Market**: 24h Vol `$157.3K` · Liq `$162.8K` · FDV `$858.7K` · 24h `+27.7%`
+- **Measured Signals**: Deep liquidity ($162.8K) & no critical RugCheck danger
 - **Verify**: [Full Audit Page](https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-three-fembdo.html) · [Instant Telegram Scan](https://t.me/u10_shield_bot?start=ca_FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump) · [Ave.ai](https://ave.ai/token/FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump-solana) · [Solscan](https://solscan.io/token/FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump)
+
+### 9. $DAUGHTER — 🔴 HIGH RISK (Risk 98/100)
+- **Contract Address (CA)**: `2tFdPxVrPp3z6rpfxe3jRnE6zy6mNgxFPrRhNyJPpump`
+- **Market**: 24h Vol `$140.0K` · Liq `$3.7K` · FDV `$5.2K` · 24h `-79.6%`
+- **Measured Signals**: Flagged by 10U Live Anti-Rug Blacklist · Bot Holders 72% (Cabal Risk) · Serial Dev (2373 Mints) · RugCheck Danger: Low Liquidity · Thin Liquidity ($3.7K) · Sharp 24h Drawdown (-80%)
+- **Verify**: [Full Audit Page](https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-daughter-2tfdpx.html) · [Instant Telegram Scan](https://t.me/u10_shield_bot?start=ca_2tFdPxVrPp3z6rpfxe3jRnE6zy6mNgxFPrRhNyJPpump) · [Ave.ai](https://ave.ai/token/2tFdPxVrPp3z6rpfxe3jRnE6zy6mNgxFPrRhNyJPpump-solana) · [Solscan](https://solscan.io/token/2tFdPxVrPp3z6rpfxe3jRnE6zy6mNgxFPrRhNyJPpump)
+
+### 10. $ZOGE — 🟢 CLEANER POOL (Risk 12/100)
+- **Contract Address (CA)**: `61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4`
+- **Market**: 24h Vol `$138.4K` · Liq `$87.7K` · FDV `$1.58M` · 24h `+0.4%`
+- **Measured Signals**: Deep liquidity ($87.7K) & no critical RugCheck danger
+- **Verify**: [Full Audit Page](https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-zoge-61zexs.html) · [Instant Telegram Scan](https://t.me/u10_shield_bot?start=ca_61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4) · [Ave.ai](https://ave.ai/token/61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4-solana) · [Solscan](https://solscan.io/token/61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4)
 
 ---
 *Automated objective on-chain telemetry by U10 Aegis V7.0. Not financial advice.*
