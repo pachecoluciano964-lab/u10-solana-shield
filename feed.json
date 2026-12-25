@@ -41,14 +41,14 @@
       ]
     },
     {
-      "id": "u10-trend-699K4kfFvvbn",
-      "url": "https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-zect-699k4k.html",
-      "title": "🟢 Trending Solana Audit: $ZECT — CLEANER POOL (12/100)",
-      "content_text": "Solana CA: 699K4kfFvvbn3yFgEt8UgXLBRrvqT2udut1JLCcKpump. Instant <1s Telegram scan: https://t.me/u10_shield_bot?start=ca_699K4kfFvvbn3yFgEt8UgXLBRrvqT2udut1JLCcKpump · Test 1s Group Guard Demo: https://t.me/u10_shield_bot?start=try_json",
+      "id": "u10-trend-4CbZj9jLbnxo",
+      "url": "https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-sant-4cbzj9.html",
+      "title": "🟢 Trending Solana Audit: $SANT — CLEANER POOL (12/100)",
+      "content_text": "Solana CA: 4CbZj9jLbnxoEUJjY5phP12CCr6rDvEo6M2AbS8Npump. Instant <1s Telegram scan: https://t.me/u10_shield_bot?start=ca_4CbZj9jLbnxoEUJjY5phP12CCr6rDvEo6M2AbS8Npump · Test 1s Group Guard Demo: https://t.me/u10_shield_bot?start=try_json",
       "tags": [
         "solana",
         "audit",
-        "zect"
+        "sant"
       ]
     },
     {
@@ -60,17 +60,6 @@
         "solana",
         "audit",
         "ultron"
-      ]
-    },
-    {
-      "id": "u10-trend-4CbZj9jLbnxo",
-      "url": "https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-sant-4cbzj9.html",
-      "title": "🟢 Trending Solana Audit: $SANT — CLEANER POOL (12/100)",
-      "content_text": "Solana CA: 4CbZj9jLbnxoEUJjY5phP12CCr6rDvEo6M2AbS8Npump. Instant <1s Telegram scan: https://t.me/u10_shield_bot?start=ca_4CbZj9jLbnxoEUJjY5phP12CCr6rDvEo6M2AbS8Npump · Test 1s Group Guard Demo: https://t.me/u10_shield_bot?start=try_json",
-      "tags": [
-        "solana",
-        "audit",
-        "sant"
       ]
     },
     {
@@ -93,6 +82,17 @@
         "solana",
         "audit",
         "ultron"
+      ]
+    },
+    {
+      "id": "u10-trend-FrGoTHKz7yVY",
+      "url": "https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-kekius-frgoth.html",
+      "title": "🟢 Trending Solana Audit: $KEKIUS — CLEANER POOL (24/100)",
+      "content_text": "Solana CA: FrGoTHKz7yVYoe1mMHHah3cMY1btZgUz9miA2nYAsbYo. Instant <1s Telegram scan: https://t.me/u10_shield_bot?start=ca_FrGoTHKz7yVYoe1mMHHah3cMY1btZgUz9miA2nYAsbYo · Test 1s Group Guard Demo: https://t.me/u10_shield_bot?start=try_json",
+      "tags": [
+        "solana",
+        "audit",
+        "kekius"
       ]
     }
   ]
