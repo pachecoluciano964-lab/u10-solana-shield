@@ -180,8 +180,8 @@
   ],
   "today_pnl_usd": 1.83,
   "total_withdrawn_usd": 0.0,
-  "toxic_ant_bot_24h": 8,
-  "toxic_blocks_24h": 99,
+  "toxic_ant_bot_24h": 7,
+  "toxic_blocks_24h": 100,
   "toxic_top": [
     {
       "ave_url": "https://ave.ai/token/AJcXdbfKkh4MKtHnqvXeE5jBFbc33RdTRWUWvD99pump-solana",
@@ -192,25 +192,25 @@
       "symbol": "HONKLER"
     },
     {
+      "ave_url": "https://ave.ai/token/DvjB2B7vSVqUL3biJN3wambwkTZ2wtcb1gFftJZGpump-solana",
+      "evidence": "Rug高危·100%刷量",
+      "kind": "安检高危",
+      "mint": "DvjB2B7vSVqUL3biJN3wambwkTZ2wtcb1gFftJZGpump",
+      "pump_url": "https://pump.fun/coin/DvjB2B7vSVqUL3biJN3wambwkTZ2wtcb1gFftJZGpump",
+      "symbol": "Xmas Feast"
+    },
+    {
       "ave_url": "https://ave.ai/token/6zKQyyENAn3jVWEQ9Z5WL51kUoxKhy1vS2rXbbTypump-solana",
       "evidence": "Rug高危·Bot51%·发1149币",
       "kind": "安检高危",
       "mint": "6zKQyyENAn3jVWEQ9Z5WL51kUoxKhy1vS2rXbbTypump",
       "pump_url": "https://pump.fun/coin/6zKQyyENAn3jVWEQ9Z5WL51kUoxKhy1vS2rXbbTypump",
       "symbol": "Salary"
-    },
-    {
-      "ave_url": "https://ave.ai/token/v6CBSqLtnsyyvoCEaXsi1ov7vY8kqdF7w9dT83kpump-solana",
-      "evidence": "Rug高危·Bot52%",
-      "kind": "安检高危",
-      "mint": "v6CBSqLtnsyyvoCEaXsi1ov7vY8kqdF7w9dT83kpump",
-      "pump_url": "https://pump.fun/coin/v6CBSqLtnsyyvoCEaXsi1ov7vY8kqdF7w9dT83kpump",
-      "symbol": "DEXTER"
     }
   ],
-  "toxic_unique_24h": 73,
-  "updated_sgt": "2026-12-26 07:32",
-  "updated_ts": 1798241529.8,
+  "toxic_unique_24h": 74,
+  "updated_sgt": "2026-12-26 07:59",
+  "updated_ts": 1798243149.8,
   "vault_locked_usd": 2.04,
   "version": "U10-V7.0",
   "vip_active_seats": 0,
