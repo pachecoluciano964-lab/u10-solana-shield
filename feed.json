@@ -8,8 +8,8 @@
     {
       "id": "u10-toxic-2026-12-26",
       "url": "https://pachecoluciano964-lab.github.io/u10-solana-shield/toxic.html",
-      "title": "🚨 U10 Aegis V7.0 Solana 24h Blocked Toxic Pools (85 Flagged / 112 Hits)",
-      "content_text": "Live 24h Solana & Pump.fun toxic pool interceptions: 85 unique tokens (112 blocks). Test 1s Zero-Collision Rug Guard Demo in DM: https://t.me/u10_shield_bot?start=try_json",
+      "title": "🚨 U10 Aegis V7.0 Solana 24h Blocked Toxic Pools (83 Flagged / 111 Hits)",
+      "content_text": "Live 24h Solana & Pump.fun toxic pool interceptions: 83 unique tokens (111 blocks). Test 1s Zero-Collision Rug Guard Demo in DM: https://t.me/u10_shield_bot?start=try_json",
       "tags": [
         "solana",
         "pumpfun",
@@ -27,17 +27,6 @@
         "quant",
         "solscan",
         "non-custodial"
-      ]
-    },
-    {
-      "id": "u10-trend-CV7xZTRa6Rto",
-      "url": "https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-fmm-cv7xzt.html",
-      "title": "🔴 Trending Solana Audit: $FMM — HIGH RISK (98/100)",
-      "content_text": "Solana CA: CV7xZTRa6RtoxPdmF7ZijjDq9nML84hGXZXTGW97pump. Instant <1s Telegram scan: https://t.me/u10_shield_bot?start=ca_CV7xZTRa6RtoxPdmF7ZijjDq9nML84hGXZXTGW97pump · Test 1s Group Guard Demo: https://t.me/u10_shield_bot?start=try_json",
-      "tags": [
-        "solana",
-        "audit",
-        "fmm"
       ]
     },
     {
@@ -71,6 +60,17 @@
         "solana",
         "audit",
         "pyon"
+      ]
+    },
+    {
+      "id": "u10-trend-4fLuSiBTiMsJ",
+      "url": "https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-freenet-4flusi.html",
+      "title": "🔴 Trending Solana Audit: $FREENET — HIGH RISK (94/100)",
+      "content_text": "Solana CA: 4fLuSiBTiMsJRmYqnY5sGuVsaDR7UwRt3cZTur4npump. Instant <1s Telegram scan: https://t.me/u10_shield_bot?start=ca_4fLuSiBTiMsJRmYqnY5sGuVsaDR7UwRt3cZTur4npump · Test 1s Group Guard Demo: https://t.me/u10_shield_bot?start=try_json",
+      "tags": [
+        "solana",
+        "audit",
+        "freenet"
       ]
     },
     {
