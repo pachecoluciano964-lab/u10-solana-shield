@@ -180,8 +180,8 @@
   ],
   "today_pnl_usd": 1.83,
   "total_withdrawn_usd": 0.0,
-  "toxic_ant_bot_24h": 7,
-  "toxic_blocks_24h": 102,
+  "toxic_ant_bot_24h": 6,
+  "toxic_blocks_24h": 100,
   "toxic_top": [
     {
       "ave_url": "https://ave.ai/token/AJcXdbfKkh4MKtHnqvXeE5jBFbc33RdTRWUWvD99pump-solana",
@@ -201,16 +201,16 @@
     },
     {
       "ave_url": "https://ave.ai/token/6G3wS12Sop37SGcaefzoUGkQeWiTsUX2F8aiZGBcpump-solana",
-      "evidence": "Rug高危·Bot42%·发448币",
+      "evidence": "Rug高危·Bot42%·发449币",
       "kind": "安检高危",
       "mint": "6G3wS12Sop37SGcaefzoUGkQeWiTsUX2F8aiZGBcpump",
       "pump_url": "https://pump.fun/coin/6G3wS12Sop37SGcaefzoUGkQeWiTsUX2F8aiZGBcpump",
       "symbol": "xCookie"
     }
   ],
-  "toxic_unique_24h": 77,
-  "updated_sgt": "2026-12-26 10:53",
-  "updated_ts": 1798253589.3,
+  "toxic_unique_24h": 76,
+  "updated_sgt": "2026-12-26 11:44",
+  "updated_ts": 1798256649.5,
   "vault_locked_usd": 2.04,
   "version": "U10-V7.0",
   "vip_active_seats": 0,
