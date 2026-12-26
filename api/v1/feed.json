@@ -395,7 +395,7 @@
     ],
     "today_pnl_usd": 1.83,
     "total_withdrawn_usd": 0.0,
-    "toxic_ant_bot_24h": 8,
+    "toxic_ant_bot_24h": 9,
     "toxic_blocks_24h": 122,
     "toxic_top": [
       {
@@ -416,16 +416,16 @@
       },
       {
         "ave_url": "https://ave.ai/token/CNKtUdtNexBmxniyAir2EHwLJNWwY1PLqJJYX6iKpump-solana",
-        "evidence": "Rug高危·Bot45%",
+        "evidence": "Rug高危·Bot44%",
         "kind": "安检高危",
         "mint": "CNKtUdtNexBmxniyAir2EHwLJNWwY1PLqJJYX6iKpump",
         "pump_url": "https://pump.fun/coin/CNKtUdtNexBmxniyAir2EHwLJNWwY1PLqJJYX6iKpump",
         "symbol": "TAPPBALL"
       }
     ],
-    "toxic_unique_24h": 88,
-    "updated_sgt": "2026-12-26 22:32",
-    "updated_ts": 1798295530.1,
+    "toxic_unique_24h": 87,
+    "updated_sgt": "2026-12-26 22:59",
+    "updated_ts": 1798297150.2,
     "vault_locked_usd": 2.04,
     "version": "U10-V7.0",
     "vip_active_seats": 0,
@@ -524,7 +524,7 @@
     "wins_total": 13
   },
   "toxic_24h": {
-    "ant_bot_blocks_24h": 8,
+    "ant_bot_blocks_24h": 9,
     "can_execute": false,
     "channel_url": "https://t.me/u10_lab",
     "top": [
@@ -546,7 +546,7 @@
       },
       {
         "ave_url": "https://ave.ai/token/CNKtUdtNexBmxniyAir2EHwLJNWwY1PLqJJYX6iKpump-solana",
-        "evidence": "Rug高危·Bot45%",
+        "evidence": "Rug高危·Bot44%",
         "kind": "安检高危",
         "mint": "CNKtUdtNexBmxniyAir2EHwLJNWwY1PLqJJYX6iKpump",
         "pump_url": "https://pump.fun/coin/CNKtUdtNexBmxniyAir2EHwLJNWwY1PLqJJYX6iKpump",
@@ -554,8 +554,8 @@
       }
     ],
     "total_blocks_24h": 122,
-    "unique_tokens_24h": 88,
-    "updated_sgt": "2026-12-26 22:32",
+    "unique_tokens_24h": 87,
+    "updated_sgt": "2026-12-26 22:59",
     "version": "U10-V7.0"
   },
   "version": "U10-V7.0"
