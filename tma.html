@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no" />
+<title>U10 Shield App · Solana Anti-Rug &amp; R4 Radar</title>
+<script src="https://telegram.org/js/telegram-web-app.js"></script>
+<style>
+  :root{--bg:#060911;--card:#0F172A;--line:rgba(245,197,66,0.28);--line2:rgba(148,163,184,0.18);--t1:#F8FAFC;--t2:#94A3B8;--gold:#F5C542;--em:#10B981;--rose:#F43F5E;--cyan:#38BDF8}
+  *{box-sizing:border-box}
+  body{margin:0;padding:14px 14px 36px;background:var(--bg);color:var(--t1);font:13.5px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC",sans-serif}
+  .top{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px}
+  .brand{font-weight:800;font-size:16px;color:var(--gold)}
+  .pill{font-size:11px;padding:3px 9px;border-radius:999px;background:rgba(16,185,129,0.16);color:#6EE7B7;border:1px solid rgba(16,185,129,0.35)}
+  .tabs{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin-bottom:12px}
+  .tab{padding:9px 6px;text-align:center;border-radius:10px;background:var(--card);border:1px solid var(--line2);color:var(--t2);font-weight:700;font-size:12.5px;cursor:pointer}
+  .tab.on{background:rgba(245,197,66,0.14);border-color:var(--gold);color:#fff}
+  .pane{display:none}.pane.on{display:block}
+  .card{background:var(--card);border:1px solid var(--line2);border-radius:14px;padding:14px;margin-bottom:12px}
+  .card.gold{border-color:var(--line)}
+  input{width:100%;background:#060911;color:#fff;border:1px solid var(--line2);border-radius:10px;padding:11px 12px;font-size:13px;outline:none}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;width:100%;padding:11px 14px;border-radius:10px;border:none;font-weight:800;font-size:13.5px;cursor:pointer;text-decoration:none;margin-top:8px}
+  .btn-em{background:linear-gradient(135deg,#0EA5E9,#10B981);color:#04131C}
+  .btn-gd{background:linear-gradient(135deg,#F5C542,#F59E0B);color:#0B101D}
+  .btn-g{background:rgba(255,255,255,0.06);color:#E2E8F0;border:1px solid var(--line2)}
+  .row{display:flex;justify-content:space-between;align-items:center;padding:8px 0;border-bottom:1px solid var(--line2);font-size:12.5px}
+  .row:last-child{border-bottom:none}
+  .muted{color:var(--t2);font-size:12px}
+  .tag-bad{color:var(--rose);font-weight:800}.tag-ok{color:var(--em);font-weight:800}.tag-gd{color:var(--gold);font-weight:800}
+</style>
+</head>
+<body>
+  <div class="top">
+    <div class="brand">🛡 U10 Shield Mini App</div>
+    <span class="pill">0 Wallet · Live</span>
+  </div>
+  <div class="tabs">
+    <div class="tab on" data-t="scan">⚡ 1s Audit</div>
+    <div class="tab" data-t="proof">🏆 R4 &amp; Rugs</div>
+    <div class="tab" data-t="plans">💎 Plans &amp; 48h</div>
+  </div>
+
+  <div id="p-scan" class="pane on">
+    <div class="card gold">
+      <div style="font-weight:800;margin-bottom:6px">Free Unblurred Solana CA Audit (DexScreener + RugCheck + U10)</div>
+      <input id="ca-in" type="text" placeholder="Paste any Solana / Pump.fun CA..." />
+      <button id="ca-go" class="btn btn-em">Run &lt;1s Live Risk Audit</button>
+      <div id="ca-res" style="margin-top:10px"></div>
+    </div>
+    <div class="card">
+      <div style="font-weight:700;margin-bottom:4px">🎁 Zero-Risk Start</div>
+      <div class="muted">Claim 48h Free S1 Deep-Pool Radar + 24/7 /watch LP-drain rug escape alerts in 1 tap.</div>
+      <a class="btn btn-gd" href="https://t.me/u10_shield_bot?start=trial48">🎁 Claim Free 48h S1 Radar ($0)</a>
+      <a class="btn btn-g" href="https://t.me/u10_lab">📡 Verify Live Solscan Channel (@u10_lab)</a>
+    </div>
+  </div>
+
+  <div id="p-proof" class="pane">
+    <div class="card gold">
+      <div style="font-weight:800;margin-bottom:6px">🏆 Delayed Verified R4 Deep-Pool Proof (30m+ Delay)</div>
+      <div id="r4-box" class="muted">Loading live R4 proof feed...</div>
+      <a class="btn btn-gd" href="https://t.me/u10_shield_bot?start=trial48">Unlock 0-Delay Real-Time S1 Radar (48h Free)</a>
+    </div>
+    <div class="card">
+      <div style="font-weight:800;margin-bottom:6px">🚨 24h Blocked Solana Toxic Traps</div>
+      <div id="tox-box" class="muted">Loading live 24h blacklist...</div>
+    </div>
+  </div>
+
+  <div id="p-plans" class="pane">
+    <div class="card gold">
+      <div style="font-weight:800;margin-bottom:8px">💎 S1 / S2 Early Bird · Stars 2s or SOL 5s Pay</div>
+      <div class="row"><span><b>S1 Deep-Pool Radar</b><br/><span class="muted">&gt;=$15k LP Radar + V4.8 Audit + 1-coin /watch</span></span><span class="tag-gd">$9.9/mo<br/>500⭐</span></div>
+      <div class="row"><span><b>S2 Moonbag Exit Guard</b><br/><span class="muted">Seat-000 Sync + 8-coin /watch (+50% BE / -15% Rug)</span></span><span class="tag-ok">$29.9/mo<br/>1500⭐</span></div>
+      <div class="row"><span><b>G4 Group Admin Partner</b><br/><span class="muted">Free /guard + White-Label + 30d S1 + 25% USDT</span></span><span class="tag-ok">$0 Free</span></div>
+      <a class="btn btn-gd" href="https://t.me/u10_shield_bot?start=vip">⭐ Open 2s Stars / SOL Checkout in Bot</a>
+      <a class="btn btn-g" href="https://t.me/u10_shield_bot?start=adm_g4">👑 Install Free White-Label Bot in My Group</a>
+    </div>
+    <div class="card">
+      <div style="font-weight:700;margin-bottom:4px">🧩 Browser Extension &amp; AI Agent MCP</div>
+      <div class="muted">Get live U10 risk badges right on Pump.fun, DexScreener &amp; GMGN or connect Claude/Cursor via our open-source MCP server.</div>
+      <a class="btn btn-g" href="./extension.html" target="_blank" rel="noopener">🧩 Get Free Chrome/Edge Extension &amp; MCP</a>
+    </div>
+  </div>
+
+<script>
+(function(){
+  try{if(window.Telegram&&window.Telegram.WebApp){window.Telegram.WebApp.ready();window.Telegram.WebApp.expand();}}catch(_){}
+  try{if(!sessionStorage.getItem('u10_tma_hit')){sessionStorage.setItem('u10_tma_hit','1');fetch('https://abacus.jasoncameron.dev/hit/u10-solana-shield-v71/tma_views_total',{method:'GET',mode:'cors',keepalive:true}).catch(function(){});}}catch(_){}
+  var tabs=document.querySelectorAll('.tab');
+  for(var i=0;i<tabs.length;i++){tabs[i].onclick=function(){var t=this.getAttribute('data-t');for(var j=0;j<tabs.length;j++){tabs[j].classList.remove('on');}this.classList.add('on');var ps=document.querySelectorAll('.pane');for(var k=0;k<ps.length;k++){ps[k].classList.remove('on');}var el=document.getElementById('p-'+t);if(el)el.classList.add('on');};}
+  function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
+  var toxList=[];
+  fetch('./api/v1/toxic_24h.json',{cache:'no-store'}).then(function(r){return r.ok?r.json():{};}).then(function(d){
+    toxList=(d&&(d.tokens||d.top))||[];
+    var tb=document.getElementById('tox-box');
+    if(!tb)return;
+    if(!toxList.length){tb.textContent='Scanning 24/7...';return;}
+    tb.innerHTML=toxList.slice(0,10).map(function(x){return '<div class="row"><span><b>$'+esc(x.symbol||'?')+'</b> · <span class="muted">'+esc(x.kind||'Toxic')+'</span></span><a style="color:#38BDF8" href="https://t.me/u10_shield_bot?start=ca_'+encodeURIComponent(String(x.mint||''))+'">Audit &rarr;</a></div>';}).join('');
+  }).catch(function(){});
+  fetch('./api/v1/r4_proof.json',{cache:'no-store'}).then(function(r){return r.ok?r.json():{};}).then(function(d){
+    var rb=document.getElementById('r4-box');
+    if(!rb)return;
+    var ws=(d&&d.verified_winners)||[];
+    var rec=(d&&d.recent_alerts)||[];
+    var list=ws.length?ws:rec;
+    if(!list.length){rb.innerHTML='R4 deep-pool proof tracker is live — verified 30m+ winners appear here automatically. Verify live catches in <a style="color:#6EE7B7" href="https://t.me/u10_lab">@u10_lab</a>.';return;}
+    rb.innerHTML=list.slice(0,8).map(function(x){return '<div class="row"><span><b>$'+esc(x.symbol||'?')+'</b> · LP $'+Math.round((x.trigger_liq_usd||0)/1000)+'k</span><span class="tag-ok">&times;'+Number(x.peak_x||1).toFixed(2)+'</span></div>';}).join('');
+  }).catch(function(){});
+  var go=document.getElementById('ca-go'),ci=document.getElementById('ca-in'),co=document.getElementById('ca-res');
+  if(go&&ci&&co){go.onclick=function(){
+    var m=(ci.value||'').trim();
+    if(!/^[1-9A-HJ-NP-Za-km-z]{32,44}$/.test(m)){co.innerHTML='<span class="tag-bad">Enter a valid Solana CA (32-44 chars).</span>';return;}
+    co.innerHTML='<span class="muted">Running unblurred DexScreener + RugCheck + U10 audit...</span>';
+    Promise.all([
+      fetch('https://api.dexscreener.com/latest/dex/tokens/'+m).then(function(r){return r.json();}).catch(function(){return {};}),
+      fetch('https://api.rugcheck.xyz/v1/tokens/'+m+'/report/summary').then(function(r){return r.ok?r.json():{};}).catch(function(){return {};})
+    ]).then(function(arr){
+      var ps=((arr[0]&&arr[0].pairs)||[]).sort(function(a,b){return ((b.liquidity&&b.liquidity.usd)||0)-((a.liquidity&&a.liquidity.usd)||0);});
+      if(!ps.length){co.innerHTML='Not indexed yet. <a style="color:#10B981" href="https://t.me/u10_shield_bot?start=ca_'+m+'">Scan in Bot &rarr;</a>';return;}
+      var p=ps[0],rg=arr[1]||{},sym=esc((p.baseToken&&p.baseToken.symbol)||m.slice(0,6)),liq=Math.round((p.liquidity&&p.liquidity.usd)||0),mc=Math.round(p.marketCap||p.fdv||0),lpm=mc>0?Math.round(liq/mc*100):0;
+      var tx=(p.txns&&(p.txns.h1||p.txns.h24))||{};var bs=Number(tx.buys||0),ss=Number(tx.sells||0),bp=(bs+ss)>0?Math.round(bs/(bs+ss)*100):50;
+      var rs=(typeof rg.score_normalised==='number')?rg.score_normalised:'N/A';
+      var hit=toxList.find(function(x){return x&&x.mint===m;});
+      var cls=hit||liq<15000||(typeof rs==='number'&&rs>=50)?'tag-bad':'tag-ok';
+      var lbl=hit?'🚨 BLOCKED BY U10':(cls==='tag-bad'?'⚠️ HIGH RISK':'🟢 PASS · CHECK SYBIL');
+      co.innerHTML='<div class="row"><b>$'+sym+'</b><span class="'+cls+'">'+lbl+'</span></div>'
+        +'<div class="row"><span class="muted">MCap / LP (LP/MC)</span><span>$'+mc.toLocaleString()+' / $'+liq.toLocaleString()+' ('+lpm+'%)</span></div>'
+        +'<div class="row"><span class="muted">1h Buy Pressure</span><span>'+bp+'% ('+bs+'B / '+ss+'S)</span></div>'
+        +'<div class="row"><span class="muted">RugCheck Score</span><span>'+rs+'/100</span></div>'
+        +'<a class="btn btn-em" href="https://t.me/u10_shield_bot?start=ca_'+m+'">👁 Watch $'+sym+' Free 48h (+50% TP / -15% Rug)</a>';
+    });
+  };}
+})();
+</script>
+</body>
+</html>

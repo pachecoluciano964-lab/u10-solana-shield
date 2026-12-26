@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>U10 Shield Chrome Extension &amp; Open-Source MCP Server | Solana Anti-Rug</title>
+<meta name="description" content="Install the free read-only U10 Shield Chrome/Edge overlay for Pump.fun, DexScreener & GMGN, or connect our zero-key Solana Anti-Rug MCP server to Claude, Cursor & AI agents." />
+<style>
+  :root{--bg:#060911;--card:#0F172A;--line:rgba(245,197,66,0.28);--line2:rgba(148,163,184,0.18);--t1:#F8FAFC;--t2:#94A3B8;--gold:#F5C542;--em:#10B981;--cyan:#38BDF8}
+  *{box-sizing:border-box}
+  body{margin:0;padding:24px 16px 116px;background:var(--bg);color:var(--t1);font:14px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC",sans-serif}
+  .wrap{max-width:920px;margin:0 auto}
+  .nav{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;padding:14px 18px;background:var(--card);border:1px solid var(--line);border-radius:14px;margin-bottom:20px}
+  .brand{font-weight:800;color:var(--gold);font-size:16px}
+  .links{display:flex;gap:14px;font-size:13px}.links a{color:var(--t2);text-decoration:none}.links a:hover{color:#fff}
+  .card{background:var(--card);border:1px solid var(--line2);border-radius:16px;padding:22px;margin-bottom:18px}
+  .card.gold{border-color:var(--line)}
+  h1{margin:0 0 8px;font-size:26px;color:#fff}h2{margin:0 0 10px;font-size:18px;color:var(--gold)}
+  pre{background:#050811;border:1px solid var(--line2);border-radius:10px;padding:12px 14px;overflow-x:auto;color:#7DD3FC;font-size:12.5px}
+  .btn-row{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
+  .btn{display:inline-flex;align-items:center;padding:10px 16px;border-radius:10px;font-weight:800;font-size:13px;text-decoration:none}
+  .btn-gd{background:linear-gradient(135deg,#F5C542,#F59E0B);color:#0B101D}
+  .btn-em{background:linear-gradient(135deg,#0EA5E9,#10B981);color:#04131C}
+  .btn-g{background:rgba(255,255,255,0.06);color:#E2E8F0;border:1px solid var(--line2)}
+  .grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:16px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <nav class="nav">
+    <div class="brand">🛡 U10 Shield · Extension &amp; MCP</div>
+    <div class="links">
+      <a href="./index.html">🏠 Portal</a>
+      <a href="./tma.html">📱 Mini App</a>
+      <a href="./tokens/index.html">🔍 Token Audits</a>
+      <a href="./partner.html">🤝 Group Partners</a>
+    </div>
+  </nav>
+
+  <section class="card gold">
+    <h1>Solana Anti-Rug Everywhere You Trade (0 Wallet Connect)</h1>
+    <p style="color:var(--t2)">Live LP/MCap health, 1h buy pressure, RugCheck score, and U10 Aegis 24h toxic trap detection — natively inside your browser, Telegram Mini App, or AI coding/trading agent.</p>
+    <div class="btn-row">
+      <a class="btn btn-gd" href="./tma.html">📱 Launch Telegram Mini App (Instant)</a>
+      <a class="btn btn-em" href="https://t.me/u10_shield_bot?start=trial48" target="_blank" rel="noopener">🎁 Claim Free 48h S1 Radar + /watch</a>
+      <a class="btn btn-g" href="https://t.me/u10_lab" target="_blank" rel="noopener">📡 Live Solscan Proof (@u10_lab)</a>
+    </div>
+  </section>
+
+  <div class="grid2">
+    <section class="card">
+      <h2>🧩 Chrome / Edge Manifest V3 Overlay</h2>
+      <p>Automatically shows a compact U10 Shield risk bar whenever you view a Solana token on <b>Pump.fun</b>, <b>DexScreener</b>, <b>GMGN</b>, or <b>Axiom</b> — zero wallet access, 100% read-only.</p>
+      <ul>
+        <li>Live <code>LP/MCap%</code> &amp; <code>1h Buy%</code> pulse</li>
+        <li>Real-time <b>RugCheck</b> score + <b>U10 24h Blacklist</b> match</li>
+        <li>1-click <b>Watch in U10 Bot (48h Free)</b> button</li>
+      </ul>
+      <p style="font-size:12.5px;color:var(--t2)">Install via Chrome/Edge <code>chrome://extensions</code> &rarr; Developer Mode &rarr; Load Unpacked, or ask in <code>@u10_shield_bot</code> (<code>/ask</code>) for the signed bundle.</p>
+    </section>
+
+    <section class="card">
+      <h2>🤖 Zero-Key MCP Server for AI Agents</h2>
+      <p>Connect Claude Desktop, Cursor, Windsurf, or Solana trading bots directly to U10 Aegis live risk feeds with zero API keys:</p>
+      <ul>
+        <li><code>audit_solana_token(mint)</code> &rarr; &lt;1s structured JSON verdict</li>
+        <li><code>get_u10_toxic_blacklist_24h()</code> &rarr; live blocked wash/sybil traps</li>
+        <li><code>get_u10_r4_verified_signals()</code> &rarr; delayed verified R4 deep-pool proof</li>
+      </ul>
+      <pre>{
+  "feeds": {
+    "toxic_24h": "https://pachecoluciano964-lab.github.io/u10-solana-shield/api/v1/toxic_24h.json",
+    "r4_proof": "https://pachecoluciano964-lab.github.io/u10-solana-shield/api/v1/r4_proof.json"
+  }
+}</pre>
+      <p style="font-size:12.5px;color:var(--t2)">Need real-time 0-delay V4.8 Stealth-Sybil Top-20 &amp; Bot% Developer API Keys? Message <code>/ask</code> in <b>@u10_shield_bot</b>.</p>
+    </section>
+  </div>
+</div>
+
+<!-- u10-web-telemetry-v1 -->
+<script>(function(){try{var ua=navigator.userAgent||'';var isBot=navigator.webdriver||/bot|crawl|spider|headless|phantomjs|puppeteer|playwright|slurp|bingpreview|facebookexternalhit|meta-externalagent|twitterbot|telegrambot|slackbot|discordbot|whatsapp|applebot|bytespider|gptbot|claudebot|perplexitybot|amazonbot|prerender|curl|wget|python|lighthouse|pagespeed|go-http-client/i.test(ua);var ns='u10-solana-shield-v71',api='https://abacus.jasoncameron.dev/hit/'+ns+'/';var d=new Date(Date.now()+28800000).toISOString().slice(0,10).replace(/-/g,'');var cArm='A',xArm='B',sp=50/100.0;var arm=cArm;try{var sv=localStorage.getItem('u10_ab_cta');arm=(sv===cArm||sv===xArm)?sv:(Math.random()<sp?cArm:xArm);localStorage.setItem('u10_ab_cta',arm);}catch(_){}function ping(k){var u=api+k;try{if(typeof fetch==='function'){fetch(u,{method:'GET',mode:'cors',keepalive:true,cache:'no-store'}).catch(function(){});return;}}catch(_){}try{var im=new Image();im.src=u;}catch(_){}}function pingQ(ks){for(var qi=0;qi<ks.length;qi++){(function(key,ms){if(ms<=0){ping(key);}else{setTimeout(function(){ping(key);},ms);}})(ks[qi],qi*120);}}var tgLinks=document.querySelectorAll('a[href*="t.me/u10_shield_bot"],a[href*="t.me/u10_lab"]');for(var ti=0;ti<tgLinks.length;ti++){if(!tgLinks[ti].getAttribute('target')){tgLinks[ti].setAttribute('target','_blank');tgLinks[ti].setAttribute('rel','noopener');}}var pCtas=document.querySelectorAll('.u10-ab-primary');var pageMint='';for(var pi=0;pi<pCtas.length;pi++){var pe=pCtas[pi];var sym=pe.getAttribute('data-sym')||'Solana';var mint=pe.getAttribute('data-mint')||'';if(!pageMint&&mint){pageMint=mint;}var tpl=(arm===cArm)?'⚡ Free 1s ${SYM} Rug + Bot% Scan (No Wallet)':'🛡 Check ${SYM} Stealth-Sybil Cabal Free (<1s) + 48h Radar';pe.textContent=tpl.replace('{SYM}',sym);if(mint){pe.href='https://t.me/u10_shield_bot?start=ca_'+mint;}else{pe.href='https://t.me/u10_shield_bot?start=webab_'+arm.toLowerCase()+'_webother';}}var ctaEl=document.getElementById('u10-ab-cta');if(ctaEl&&ctaEl.href&&ctaEl.href.indexOf('startgroup')===-1){ctaEl.textContent=(arm===cArm)?'1s Rug Scan (Free)':'Unlock Sybil+Bot%';ctaEl.href=pageMint?('https://t.me/u10_shield_bot?start=ca_'+pageMint):('https://t.me/u10_shield_bot?start=webab_'+arm.toLowerCase()+'_webother');}if(!isBot){var k='u10_uv_'+d;if(!sessionStorage.getItem(k)){sessionStorage.setItem(k,'1');var qs=(location.search||'').toLowerCase();var sab=qs.match(/[?&]ab=([abc])/);var qrm=qs.match(/[?&](?:ref|utm_source)=([a-z0-9_-]+)/);var qv=qrm?qrm[1]:'';var rf=(document.referrer||'').toLowerCase();var rkey=(qv==='gh'||qv==='github'||(/github\.com/.test(rf)&&!/pachecoluciano964-lab\.github\.io/.test(rf)))?'ref_gh':((qv==='bsky'||qv==='bluesky'||/bsky\.app|bsky\.social/.test(rf))?'ref_bsky':((qv==='nostr'||qv==='primal'||qv==='njump'||/primal\.|njump\.|habla\.|yakihonne\.|snort\.|coracle\.|iris\.to/.test(rf))?'ref_nostr':((qv==='search'||qv==='google'||qv==='bing'||/google\.|bing\.|duckduckgo\.|yahoo\.|yandex\.|ecosia\.|brave\.com/.test(rf))?'ref_search':'ref_direct')));var loadKs=['uv_total','uv_day_'+d,'uv_pg_webother','ab_web_'+arm.toLowerCase()+'_imp',rkey];if(sab){loadKs.push('ab_soc_'+sab[1]+'_clk');}pingQ(loadKs);}document.addEventListener('click',function(e){var a=e.target&&e.target.closest?e.target.closest('a[href]'):null;if(!a)return;var h=a.getAttribute('href')||'';if(h.indexOf('t.me/u10_shield_bot')!==-1){if(!a.getAttribute('target')){a.setAttribute('target','_blank');a.setAttribute('rel','noopener');}pingQ(['bot_clicks_total','clk_pg_webother','bot_clicks_day_'+d,'ab_web_'+arm.toLowerCase()+'_clk']);}else if(h.indexOf('t.me/u10_lab')!==-1){if(!a.getAttribute('target')){a.setAttribute('target','_blank');a.setAttribute('rel','noopener');}pingQ(['ch_clicks_total']);}},true);}var xb=document.getElementById('u10-ca-x'),qb=document.getElementById('u10-qscan');if(xb&&qb){xb.onclick=function(){qb.style.display='none';};}var go=document.getElementById('u10-ca-go'),ci=document.getElementById('u10-ca-in'),co=document.getElementById('u10-ca-out');var u10ToxCache=null;function loadU10Tox(){if(u10ToxCache)return Promise.resolve(u10ToxCache);var base=(location.pathname.indexOf('/tokens/')!==-1||location.pathname.indexOf('/articles/')!==-1||location.pathname.indexOf('/i18n/')!==-1)?'../api/v1/toxic_24h.json':'./api/v1/toxic_24h.json';return fetch(base,{cache:'no-store'}).then(function(r){return r.ok?r.json():{};}).then(function(j){u10ToxCache=j||{};return u10ToxCache;}).catch(function(){return {};});}function runCaCheck(m){if(!ci||!co)return;m=(m||'').trim();if(!/^[1-9A-HJ-NP-Za-km-z]{32,44}$/.test(m)){co.style.display='block';co.innerHTML='<span style="color:#F43F5E">Enter a valid Solana CA (32-44 chars)</span> or <a href="https://t.me/u10_shield_bot?start=try_webother_demo" target="_blank" rel="noopener" style="color:#10B981;font-weight:700;text-decoration:underline">Try 1s Live Rug Demo in Bot &rarr;</a>';return;}var scKey='u10_fscan_'+d,scUsed=0;try{scUsed=parseInt(localStorage.getItem(scKey)||'0',10)||0;}catch(_){}var isAuto=(pageMint&&m===pageMint);if(!isAuto&&scUsed>=3){co.style.display='block';co.innerHTML='<span style="color:#F5B731;font-weight:700">Free Web Quota (3/3 today) Used &rarr;</span> Unlimited &lt;1s V4.8 Audits + Free 48h S1 Radar in Bot: '+'<a href="https://t.me/u10_shield_bot?start=ca_'+m+'" target="_blank" rel="noopener" style="background:#10B981;color:#05070C;padding:3px 9px;border-radius:6px;font-weight:800;text-decoration:none">Open Unlimited Audit in Telegram &rarr;</a>';return;}if(!isAuto){try{localStorage.setItem(scKey,String(scUsed+1));}catch(_){}}co.style.display='block';co.innerHTML='Running unblurred live audit (DexScreener + RugCheck + U10 Blacklist)...';var pDex=fetch('https://api.dexscreener.com/latest/dex/tokens/'+m).then(function(r){return r.json();}).catch(function(){return {};});var pRug=fetch('https://api.rugcheck.xyz/v1/tokens/'+m+'/report/summary').then(function(r){return r.ok?r.json():{};}).catch(function(){return {};});Promise.all([pDex,pRug,loadU10Tox()]).then(function(arr){var j=arr[0]||{},rg=arr[1]||{},txd=arr[2]||{};var ps=(j&&j.pairs)||[];if(!ps.length){co.innerHTML='Pool not indexed yet. <a href="https://t.me/u10_shield_bot?start=ca_'+m+'" target="_blank" rel="noopener" style="color:#10B981;font-weight:700">Run live on-chain scan in Bot &rarr;</a>';return;}ps.sort(function(a,b){return ((b.liquidity&&b.liquidity.usd)||0)-((a.liquidity&&a.liquidity.usd)||0);});function u10Esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}var p=ps[0],rawSym=String((p.baseToken&&p.baseToken.symbol)||m.slice(0,6)),sym=u10Esc(rawSym),liq=Math.round((p.liquidity&&p.liquidity.usd)||0),mc=Math.round(p.marketCap||p.fdv||0),v24=Math.round((p.volume&&p.volume.h24)||0);var lpm=mc>0?Math.round(liq/mc*100):0;var tx=(p.txns&&(p.txns.h1||p.txns.h24))||{};var bs=Number(tx.buys||0),ss=Number(tx.sells||0),bt=bs+ss,bp=bt>0?Math.round(bs/bt*100):50;var pc=Number((p.priceChange&&(p.priceChange.h1!=null?p.priceChange.h1:p.priceChange.h24))||0);var rScore=(typeof rg.score_normalised==='number')?rg.score_normalised:((typeof rg.score==='number')?Math.min(100,Math.round(rg.score/100)):null);var rRisksRaw=(rg.risks||[]).slice(0,2).map(function(x){return String(x.name||x.description||'');}).filter(Boolean);var rRisks=rRisksRaw.map(u10Esc);var toxHit=null;var tList=txd.tokens||txd.top||[];for(var ti2=0;ti2<tList.length;ti2++){if(tList[ti2]&&tList[ti2].mint===m){toxHit=tList[ti2];break;}}var isDanger=Boolean(toxHit)||liq<15000||(mc>0&&lpm<10)||(rScore!==null&&rScore>=50);var warn=toxHit?'<span style="color:#F43F5E;font-weight:800">🚨 BLOCKED BY U10 ENGINE</span>':(isDanger?'<span style="color:#F43F5E;font-weight:700">HIGH RUG RISK</span>':(bp<45?'<span style="color:#F59E0B;font-weight:700">SELL PRESSURE</span>':'<span style="color:#10B981;font-weight:700">UNBLURRED PASS · CHECK SYBIL</span>'));var pcol=pc>=0?'#10B981':'#F43F5E',psgn=pc>=0?'+':'';var rgTxt=(rScore!==null)?('RugCheck '+rScore+'/100'+(rRisks.length?' ('+rRisks.join(', ')+')':'')):'RugCheck live';var rgTxtRaw=(rScore!==null)?('RugCheck '+rScore+'/100'+(rRisksRaw.length?' ('+rRisksRaw.join(', ')+')':'')):'RugCheck live';var shareTxt=encodeURIComponent('Just ran a free 1s Solana rug audit on $'+rawSym+' ('+m.slice(0,8)+'..) via U10 Shield: LP $'+liq.toLocaleString()+' (LP/MC '+lpm+'%), 1h Buys '+bp+'%, '+rgTxtRaw+'. Free tool:');var shareU='https://twitter.com/intent/tweet?text='+shareTxt+'&url='+encodeURIComponent('https://pachecoluciano964-lab.github.io/u10-solana-shield/');co.innerHTML='<b>$'+sym+'</b> ('+warn+') · MCap $'+mc.toLocaleString()+' · LP $'+liq.toLocaleString()+' (LP/MC '+lpm+'%) · 1h Buys '+bp+'% ('+bs+'B/'+ss+'S) · <span style="color:'+pcol+'">'+psgn+pc.toFixed(1)+'%</span><br/>'+'<span style="color:#CBD5E1">🔓 <b>Unblurred Live Check:</b> '+rgTxt+(toxHit?' · <b>10U Blacklist HIT</b>':' · 10U 24h Blacklist Clean')+' · 24h Vol $'+v24.toLocaleString()+' · Stealth-Sybil Top-20 in Bot</span><br/>'+'<a href="https://t.me/u10_shield_bot?start=ca_'+m+'" target="_blank" rel="noopener" style="background:#10B981;color:#05070C;padding:3px 9px;border-radius:6px;font-weight:800;text-decoration:none;display:inline-block;margin-top:5px;margin-right:6px">👁 Watch $'+sym+' + Free 48h Radar (Tap START) &rarr;</a>'+'<a href="https://t.me/u10_lab" target="_blank" rel="noopener" style="color:#7DD3FC;font-weight:700;text-decoration:underline;display:inline-block;margin-top:5px;margin-right:8px">Preview Live Catches @u10_lab</a>'+'<a href="'+shareU+'" target="_blank" rel="noopener" style="color:#F5B731;font-weight:700;text-decoration:underline;display:inline-block;margin-top:5px">📤 Share Audit</a>';}).catch(function(){co.innerHTML='<a href="https://t.me/u10_shield_bot?start=ca_'+m+'" target="_blank" rel="noopener" style="color:#10B981;font-weight:700">Open instant full audit in Telegram Bot &rarr;</a>';});}if(go&&ci&&co){go.onclick=function(){runCaCheck(ci.value);};}if(pageMint&&ci&&co&&!isBot){ci.value=pageMint;runCaCheck(pageMint);}var pr=document.getElementById('u10-pm-r'),pn=document.getElementById('u10-pm-n'),pu=document.getElementById('u10-pm-usd');if(pr&&pn&&pu){pr.oninput=function(){var n=parseInt(pr.value,10)||500;pn.textContent=n;var lo=Math.round(n*0.05*9.9*0.25),hi=Math.round(n*0.08*29.9*0.25);pu.textContent='~$'+lo+' - $'+hi+' USDT / mo';};}}catch(_){}})();</script>
+</body>
+</html>
