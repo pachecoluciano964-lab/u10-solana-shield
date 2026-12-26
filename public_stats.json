@@ -180,7 +180,7 @@
   ],
   "today_pnl_usd": 1.83,
   "total_withdrawn_usd": 0.0,
-  "toxic_ant_bot_24h": 7,
+  "toxic_ant_bot_24h": 6,
   "toxic_blocks_24h": 112,
   "toxic_top": [
     {
@@ -192,25 +192,25 @@
       "symbol": "HONKLER"
     },
     {
+      "ave_url": "https://ave.ai/token/3HTAijzJ77yVUDiucYdptjoGCNb1nZydX3RKsua5ETCH-solana",
+      "evidence": "Rug高危·Bot49%·93%刷量",
+      "kind": "安检高危",
+      "mint": "3HTAijzJ77yVUDiucYdptjoGCNb1nZydX3RKsua5ETCH",
+      "pump_url": "https://pump.fun/coin/3HTAijzJ77yVUDiucYdptjoGCNb1nZydX3RKsua5ETCH",
+      "symbol": "HARD"
+    },
+    {
       "ave_url": "https://ave.ai/token/BCKX7BkBrxkGzKibQ5nmCXXbxP4d8gorW5MsGgiXpump-solana",
       "evidence": "Rug高危·Bot50%·发518币",
       "kind": "安检高危",
       "mint": "BCKX7BkBrxkGzKibQ5nmCXXbxP4d8gorW5MsGgiXpump",
       "pump_url": "https://pump.fun/coin/BCKX7BkBrxkGzKibQ5nmCXXbxP4d8gorW5MsGgiXpump",
       "symbol": "HYPET"
-    },
-    {
-      "ave_url": "https://ave.ai/token/CqNvhFcNxfYa4Pe2zxphh3koHW2FCiLeEgtnct6rpump-solana",
-      "evidence": "Rug高危·Bot48%·发2231币",
-      "kind": "安检高危",
-      "mint": "CqNvhFcNxfYa4Pe2zxphh3koHW2FCiLeEgtnct6rpump",
-      "pump_url": "https://pump.fun/coin/CqNvhFcNxfYa4Pe2zxphh3koHW2FCiLeEgtnct6rpump",
-      "symbol": "Margin"
     }
   ],
-  "toxic_unique_24h": 85,
-  "updated_sgt": "2026-12-26 16:17",
-  "updated_ts": 1798273030.2,
+  "toxic_unique_24h": 86,
+  "updated_sgt": "2026-12-26 17:08",
+  "updated_ts": 1798276089.3,
   "vault_locked_usd": 2.04,
   "version": "U10-V7.0",
   "vip_active_seats": 0,
