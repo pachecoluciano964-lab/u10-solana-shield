@@ -211,15 +211,26 @@
       "pump_url": "https://pump.fun/coin/FKMp8PWNTnRYMGEqGgt6cp3pFS5WV8KWxCKzB3pppump",
       "symbol": "ZCASHCAT",
       "token": "FKMp8PWNTnRYMGEqGgt6cp3pFS5WV8KWxCKzB3pppump"
+    },
+    {
+      "ave_url": "https://ave.ai/token/HgPzTu8kHu4gNLv2tsH8JxpzFZSSxLWB1bneaTZjpump-solana",
+      "buy_tx": "https://solscan.io/tx/4ADqzz2rCzuyTfhozDH2K7UZ1anksfePZaMw7iiTL1rcmj6nMFcuBp674dBZ5BhsZi6ERjNe2afHLo35w5Y38HF9",
+      "close_ts": 1798323568.0,
+      "lane": "T2 狙击引擎",
+      "max_mult": 1.0,
+      "pnl_usd": -2.5009,
+      "pump_url": "https://pump.fun/coin/HgPzTu8kHu4gNLv2tsH8JxpzFZSSxLWB1bneaTZjpump",
+      "symbol": "BCAT",
+      "token": "HgPzTu8kHu4gNLv2tsH8JxpzFZSSxLWB1bneaTZjpump"
     }
   ],
   "stats": {
     "active_cap_usd": 600.0,
-    "active_equity_usd": 84.73,
+    "active_equity_usd": 82.28,
     "best_mult_total": 1.56,
     "can_execute": false,
     "challenge_day": 11,
-    "closed_trades_total": 19,
+    "closed_trades_total": 20,
     "expansion_engines": {
       "probe_stake_usd": 1.0,
       "probe_status": "ok",
@@ -359,22 +370,22 @@
         "title": "【天穹架构日志】招募前 30 位 Solana 打狗群 G4 创世合伙群主：免费装群立送 30 天 S1 雷达 + 零操作自动归因 25% USDT"
       }
     ],
-    "losses_total": 6,
-    "max_drawdown_pct": 21.52,
-    "open_trades_now": 1,
-    "raw_scale": 2.8801,
-    "realized_pnl_usd": -13.29,
+    "losses_total": 7,
+    "max_drawdown_pct": 22.1,
+    "open_trades_now": 0,
+    "raw_scale": 2.7966,
+    "realized_pnl_usd": -15.79,
     "release_name": "10U天穹 V7.0",
     "reserve_wallet_masked": "Agir…pMmh",
     "s3_public_gate": {
-      "gap_usd": 23.23,
+      "gap_usd": 25.68,
       "mode": "waitlist_priority",
       "public_open": false,
       "threshold_usd": 110.0,
-      "total_equity_usd": 86.77
+      "total_equity_usd": 84.32
     },
     "sol_domain_milestone": {
-      "current_usd": 84.73,
+      "current_usd": 82.28,
       "reached": false,
       "status": "deferred_until_120u",
       "target_usd": 120.0
@@ -382,12 +393,21 @@
     "telegraph_bot_guide_url": "https://telegra.ph/%E5%85%8D%E8%B4%B9-Solana--Pumpfun-%E7%BE%A4%E9%98%B2%E9%AA%97%E4%B8%8E%E6%AF%92%E6%B1%A0%E4%BD%93%E6%A3%80%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%AE%89%E8%A3%85%E6%8C%87%E5%8D%97u10-shield-bot-12-18",
     "telegraph_daily_toxic_url": "https://telegra.ph/Solana--Pumpfun-%E9%93%BE%E4%B8%8A%E6%AF%92%E6%B1%A0%E9%81%BF%E5%9D%91%E9%BB%91%E6%A6%9C-2026-12-2710U-%E5%AE%9E%E6%97%B6%E9%A3%8E%E6%8E%A7%E6%8B%A6%E6%88%AA-12-26",
     "telegraph_hub_url": "https://telegra.ph/10U-%E6%88%98%E7%A5%9ESolana-%E9%87%8F%E5%8C%96%E5%85%AC%E5%BC%80%E5%AE%9E%E7%9B%98%E6%9C%88%E8%B4%B9%E8%AE%A2%E9%98%85%E4%B8%8E%E5%85%8D%E8%B4%B9%E6%AF%92%E6%B1%A0%E4%BD%93%E6%A3%80%E6%9C%BA%E5%99%A8%E4%BA%BA-12-18",
-    "today_closed_count": 0,
-    "today_closed_trades": [],
-    "today_pnl_usd": 0,
+    "today_closed_count": 1,
+    "today_closed_trades": [
+      {
+        "close_ts": 1798323568.0,
+        "closed": true,
+        "lane": "S4",
+        "max_mult": 1.0,
+        "pnl_usd": -2.5009,
+        "symbol": "BCAT"
+      }
+    ],
+    "today_pnl_usd": -2.5,
     "total_withdrawn_usd": 0.0,
     "toxic_ant_bot_24h": 6,
-    "toxic_blocks_24h": 103,
+    "toxic_blocks_24h": 101,
     "toxic_top": [
       {
         "ave_url": "https://ave.ai/token/4unQqLAfNac7D4T1X5sVCeEeqn3sFoymo9Gmmdm2pump-solana",
@@ -399,7 +419,7 @@
       },
       {
         "ave_url": "https://ave.ai/token/4guyyDmzsMJNvRsJpmY9TppKiLzSrLyxgp18nYQkETCH-solana",
-        "evidence": "Rug高危·Bot49%·98%刷量·发23199币",
+        "evidence": "Rug高危·Bot49%·发23202币",
         "kind": "安检高危",
         "mint": "4guyyDmzsMJNvRsJpmY9TppKiLzSrLyxgp18nYQkETCH",
         "pump_url": "https://pump.fun/coin/4guyyDmzsMJNvRsJpmY9TppKiLzSrLyxgp18nYQkETCH",
@@ -414,9 +434,9 @@
         "symbol": "NEWYEAR"
       }
     ],
-    "toxic_unique_24h": 67,
-    "updated_sgt": "2026-12-27 06:02",
-    "updated_ts": 1798322530.3,
+    "toxic_unique_24h": 64,
+    "updated_sgt": "2026-12-27 06:53",
+    "updated_ts": 1798325589.4,
     "vault_locked_usd": 2.04,
     "version": "U10-V7.0",
     "vip_active_seats": 0,
@@ -511,7 +531,7 @@
     "vip_status": "open",
     "wallet_public": "CTXtPnkUjizVSdaC3QnvKVL69La38AE3sGKTT8LkRZiM",
     "wallet_solscan_url": "https://solscan.io/account/CTXtPnkUjizVSdaC3QnvKVL69La38AE3sGKTT8LkRZiM",
-    "win_rate_pct": 68.4,
+    "win_rate_pct": 65.0,
     "wins_total": 13
   },
   "toxic_24h": {
@@ -529,7 +549,7 @@
       },
       {
         "ave_url": "https://ave.ai/token/4guyyDmzsMJNvRsJpmY9TppKiLzSrLyxgp18nYQkETCH-solana",
-        "evidence": "Rug高危·Bot49%·98%刷量·发23199币",
+        "evidence": "Rug高危·Bot49%·发23202币",
         "kind": "安检高危",
         "mint": "4guyyDmzsMJNvRsJpmY9TppKiLzSrLyxgp18nYQkETCH",
         "pump_url": "https://pump.fun/coin/4guyyDmzsMJNvRsJpmY9TppKiLzSrLyxgp18nYQkETCH",
@@ -544,9 +564,9 @@
         "symbol": "NEWYEAR"
       }
     ],
-    "total_blocks_24h": 103,
-    "unique_tokens_24h": 67,
-    "updated_sgt": "2026-12-27 06:02",
+    "total_blocks_24h": 101,
+    "unique_tokens_24h": 64,
+    "updated_sgt": "2026-12-27 06:53",
     "version": "U10-V7.0"
   },
   "version": "U10-V7.0"
