@@ -20,9 +20,8 @@
 
 ## Current 24h Blocked High-Risk Solana / Pump.fun Tokens
 
-- **$Inkfold** (`4unQqLAfNac7D4T1X5sVCeEeqn3sFoymo9Gmmdm2pump`): 机器人盘 (Bot 63.6%·99%刷量) — Instant re-scan: https://t.me/u10_shield_bot?start=ca_4unQqLAfNac7D4T1X5sVCeEeqn3sFoymo9Gmmdm2pump
-- **$HONKLER** (`AJcXdbfKkh4MKtHnqvXeE5jBFbc33RdTRWUWvD99pump`): 机器人盘 (Bot 72.3%) — Instant re-scan: https://t.me/u10_shield_bot?start=ca_AJcXdbfKkh4MKtHnqvXeE5jBFbc33RdTRWUWvD99pump
-- **$Happyfeet** (`GBCKtxq34HUdJxyXRZYdSWERcd3P4EEF4eRpd6XenFEj`): 安检高危 (Rug高危·Bot62%·99%刷量·发17160币) — Instant re-scan: https://t.me/u10_shield_bot?start=ca_GBCKtxq34HUdJxyXRZYdSWERcd3P4EEF4eRpd6XenFEj
+- **$Inkfold** (`4unQqLAfNac7D4T1X5sVCeEeqn3sFoymo9Gmmdm2pump`): 机器人盘 (Bot 63.6%·98%刷量) — Instant re-scan: https://t.me/u10_shield_bot?start=ca_4unQqLAfNac7D4T1X5sVCeEeqn3sFoymo9Gmmdm2pump
+- **$Happyfeet** (`GBCKtxq34HUdJxyXRZYdSWERcd3P4EEF4eRpd6XenFEj`): 安检高危 (Rug高危·Bot62%·99%刷量·发17164币) — Instant re-scan: https://t.me/u10_shield_bot?start=ca_GBCKtxq34HUdJxyXRZYdSWERcd3P4EEF4eRpd6XenFEj
 - **$2027WBG** (`3fDrVcBtopBc74pEbsVV1MRKddGEWGUYqhbTkRkWpump`): 安检高危 (Rug高危·Bot34%·99%刷量) — Instant re-scan: https://t.me/u10_shield_bot?start=ca_3fDrVcBtopBc74pEbsVV1MRKddGEWGUYqhbTkRkWpump
 - **$aDOG** (`3Fk8xvBg1fmcxNgsxgJB9xTAK81a8dNebp1jZYjQpump`): 安检高危 (Rug高危·Bot50%·发5144币) — Instant re-scan: https://t.me/u10_shield_bot?start=ca_3Fk8xvBg1fmcxNgsxgJB9xTAK81a8dNebp1jZYjQpump
 - **$Higher** (`31Ysvgz7YXcVVswsf9MqXm5B5B57PivVSQZQfEGgpump`): 安检高危 (Rug高危·Bot59%·发2232币) — Instant re-scan: https://t.me/u10_shield_bot?start=ca_31Ysvgz7YXcVVswsf9MqXm5B5B57PivVSQZQfEGgpump
@@ -35,6 +34,7 @@
 - **$Cheesemas** (`3sVbxzBXMeWym7q31uUoCJT2NgxT3MioE7WGvNeV3Czm`): 安检高危 (Rug高危) — Instant re-scan: https://t.me/u10_shield_bot?start=ca_3sVbxzBXMeWym7q31uUoCJT2NgxT3MioE7WGvNeV3Czm
 - **$MESH** (`AtTsUgHCcH34Ly7MjRAY3ogMUkPfyRQD3vNKy3CudQFM`): 安检高危 (Rug高危) — Instant re-scan: https://t.me/u10_shield_bot?start=ca_AtTsUgHCcH34Ly7MjRAY3ogMUkPfyRQD3vNKy3CudQFM
 - **$xCookie** (`6G3wS12Sop37SGcaefzoUGkQeWiTsUX2F8aiZGBcpump`): 安检高危 (Rug高危) — Instant re-scan: https://t.me/u10_shield_bot?start=ca_6G3wS12Sop37SGcaefzoUGkQeWiTsUX2F8aiZGBcpump
+- **$JELLYSTOCKS** (`3kWXav913hRkXN4FmdLhNW6TnbrbeVjahLVVP6mspump`): 安检高危 (Rug高危) — Instant re-scan: https://t.me/u10_shield_bot?start=ca_3kWXav913hRkXN4FmdLhNW6TnbrbeVjahLVVP6mspump
 
 ## Current Hourly Audited Trending Solana Tokens
 
