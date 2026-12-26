@@ -8,8 +8,8 @@
     {
       "id": "u10-toxic-2026-12-27",
       "url": "https://pachecoluciano964-lab.github.io/u10-solana-shield/toxic.html",
-      "title": "🚨 U10 Aegis V7.0 Solana 24h Blocked Toxic Pools (70 Flagged / 106 Hits)",
-      "content_text": "Live 24h Solana & Pump.fun toxic pool interceptions: 70 unique tokens (106 blocks). Test 1s Zero-Collision Rug Guard Demo in DM: https://t.me/u10_shield_bot?start=try_json",
+      "title": "🚨 U10 Aegis V7.0 Solana 24h Blocked Toxic Pools (68 Flagged / 105 Hits)",
+      "content_text": "Live 24h Solana & Pump.fun toxic pool interceptions: 68 unique tokens (105 blocks). Test 1s Zero-Collision Rug Guard Demo in DM: https://t.me/u10_shield_bot?start=try_json",
       "tags": [
         "solana",
         "pumpfun",
@@ -41,17 +41,6 @@
       ]
     },
     {
-      "id": "u10-trend-dtnW33eVqxCN",
-      "url": "https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-zant-dtnw33.html",
-      "title": "🟢 Trending Solana Audit: $ZANT — CLEANER POOL (12/100)",
-      "content_text": "Solana CA: dtnW33eVqxCNvt3cFTHe6hYWmBwPyHtjnwdQ6Cjpump. Instant <1s Telegram scan: https://t.me/u10_shield_bot?start=ca_dtnW33eVqxCNvt3cFTHe6hYWmBwPyHtjnwdQ6Cjpump · Test 1s Group Guard Demo: https://t.me/u10_shield_bot?start=try_json",
-      "tags": [
-        "solana",
-        "audit",
-        "zant"
-      ]
-    },
-    {
       "id": "u10-trend-Fx3QHv1rM7f9",
       "url": "https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-telepad-fx3qhv.html",
       "title": "🟢 Trending Solana Audit: $TELEPAD — CLEANER POOL (24/100)",
@@ -65,12 +54,23 @@
     {
       "id": "u10-trend-EfkwSn5CpQns",
       "url": "https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-fried-efkwsn.html",
-      "title": "🟢 Trending Solana Audit: $FRIED — CLEANER POOL (12/100)",
+      "title": "🔴 Trending Solana Audit: $FRIED — HIGH RISK (80/100)",
       "content_text": "Solana CA: EfkwSn5CpQnsMPDpW9B4CzWwzH7W21XuoD9sQN3wpump. Instant <1s Telegram scan: https://t.me/u10_shield_bot?start=ca_EfkwSn5CpQnsMPDpW9B4CzWwzH7W21XuoD9sQN3wpump · Test 1s Group Guard Demo: https://t.me/u10_shield_bot?start=try_json",
       "tags": [
         "solana",
         "audit",
         "fried"
+      ]
+    },
+    {
+      "id": "u10-trend-HhAzD3aDCJMj",
+      "url": "https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-happyfeet-hhazd3.html",
+      "title": "🟢 Trending Solana Audit: $HAPPYFEET — CLEANER POOL (24/100)",
+      "content_text": "Solana CA: HhAzD3aDCJMjmtHmfFrtjxkj3dT2JBYDjNwnfyz8pump. Instant <1s Telegram scan: https://t.me/u10_shield_bot?start=ca_HhAzD3aDCJMjmtHmfFrtjxkj3dT2JBYDjNwnfyz8pump · Test 1s Group Guard Demo: https://t.me/u10_shield_bot?start=try_json",
+      "tags": [
+        "solana",
+        "audit",
+        "happyfeet"
       ]
     },
     {
