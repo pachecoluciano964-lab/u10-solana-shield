@@ -180,8 +180,8 @@
   ],
   "today_pnl_usd": 1.83,
   "total_withdrawn_usd": 0.0,
-  "toxic_ant_bot_24h": 6,
-  "toxic_blocks_24h": 105,
+  "toxic_ant_bot_24h": 7,
+  "toxic_blocks_24h": 110,
   "toxic_top": [
     {
       "ave_url": "https://ave.ai/token/AJcXdbfKkh4MKtHnqvXeE5jBFbc33RdTRWUWvD99pump-solana",
@@ -208,9 +208,9 @@
       "symbol": "Margin"
     }
   ],
-  "toxic_unique_24h": 79,
-  "updated_sgt": "2026-12-26 14:38",
-  "updated_ts": 1798267089.9,
+  "toxic_unique_24h": 83,
+  "updated_sgt": "2026-12-26 15:29",
+  "updated_ts": 1798270150.1,
   "vault_locked_usd": 2.04,
   "version": "U10-V7.0",
   "vip_active_seats": 0,
