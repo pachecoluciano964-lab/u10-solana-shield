@@ -1,14 +1,14 @@
 updated_sgt,source,symbol,mint,verdict,risk_score,bot_pct,wash_vol_pct,dev_mints,evidence
-2026-12-27 23:29,trending_audit,1SOL,77jmiNVuizhaZeCeUpgqBicmg1U7sWxg5jDpUDqipump,HIGH RISK,80,,,,RugCheck Danger: Low Liquidity; Thin Liquidity ($1.7K)
-2026-12-27 23:29,trending_audit,TESTNET,DSenzxKkwWvsV1AFCmTuLVs6M5oiv1KUBkfvrmogpump,CLEANER POOL,24,,,,Moderate-Low Liquidity ($25.4K)
-2026-12-27 23:29,trending_audit,MEWZILLA,4FZcoZCzPaUNvuE1EQi1c6rWfaQ8HtcVAnkHH5btpump,HIGH RISK,98,55.8,,154,Flagged by 10U Live Anti-Rug Blacklist; Bot Holders 56% (Cabal Risk)
-2026-12-27 23:29,trending_audit,PYON,75di7CCrMEZCuWRutH5CXHW2pNAmhLCRfWhMZFSBpump,CLEANER POOL,24,,,,Moderate-Low Liquidity ($24.8K)
-2026-12-27 23:29,trending_audit,IRA,JE95cYypF2VBqmM9ufgSQvFLTpWjMK5k2vFkb55Vpump,HIGH RISK,98,67.1,89.1,167,Flagged by 10U Live Anti-Rug Blacklist; Bot Holders 67% (Cabal Risk)
-2026-12-27 23:29,trending_audit,E,QTXLHxHwcNq2DEJ1FVvoTatuajZAisdg6oYDCzypump,CLEANER POOL,12,,,,Deep liquidity ($65.2K) & no critical RugCheck danger
-2026-12-27 23:29,trending_audit,XPAIR,Aj4zqcmDKyyqynaVx1UR98wwjm8JeeM2GxTyRkDFpump,HIGH RISK,98,64.6,95.5,1,Flagged by 10U Live Anti-Rug Blacklist; Bot Holders 65% (Cabal Risk)
-2026-12-27 23:29,trending_audit,BBLX,FTm1bfhjFwbecFL5EeFXb5hU6Rj6jnV72szmAMWFpump,CLEANER POOL,24,,,,Moderate-Low Liquidity ($23.3K)
-2026-12-27 23:29,trending_audit,GENZ,BmCQNYLzEchs5KEdeT7eEe3gYEqoBAx3N5LmGvGYpump,HIGH RISK,98,1.3,99.5,1,100% Wash Vol (Only 0.5% Organic); RugCheck Danger: Low Liquidity
-2026-12-27 23:29,trending_audit,UASF,BxTE4rUXAZa57ku6Kid4MYAh1YpgSyRZGoTiQsEsuasf,HIGH RISK,86,77.3,97.9,1,Bot Holders 77% (Cabal Risk); 98% Wash Vol (Only 2.1% Organic)
-2026-12-27 23:29,live_shield_24h,Inkfold,4unQqLAfNac7D4T1X5sVCeEeqn3sFoymo9Gmmdm2pump,BLOCKED,90,,,,Bot 63.6%
-2026-12-27 23:29,live_shield_24h,fomo,989s2fuJT5GdUKGPcQ1q14RHRMJr3QKoHCXuW4Kcpump,BLOCKED,90,,,,Rug高危·Bot52%·100%刷量
-2026-12-27 23:29,live_shield_24h,YOYO,2u7xGdFx6Dudmxzwt2VAneg6my5gMTyzTYTd7zGbETCH,BLOCKED,90,,,,Rug高危·Bot44%·发607币
+2026-12-27 23:32,trending_audit,1SOL,77jmiNVuizhaZeCeUpgqBicmg1U7sWxg5jDpUDqipump,HIGH RISK,80,,,,RugCheck Danger: Low Liquidity; Thin Liquidity ($1.7K)
+2026-12-27 23:32,trending_audit,TESTNET,DSenzxKkwWvsV1AFCmTuLVs6M5oiv1KUBkfvrmogpump,CLEANER POOL,24,,,,Moderate-Low Liquidity ($25.4K)
+2026-12-27 23:32,trending_audit,MEWZILLA,4FZcoZCzPaUNvuE1EQi1c6rWfaQ8HtcVAnkHH5btpump,HIGH RISK,98,55.8,,154,Flagged by 10U Live Anti-Rug Blacklist; Bot Holders 56% (Cabal Risk)
+2026-12-27 23:32,trending_audit,PYON,75di7CCrMEZCuWRutH5CXHW2pNAmhLCRfWhMZFSBpump,CLEANER POOL,24,,,,Moderate-Low Liquidity ($24.8K)
+2026-12-27 23:32,trending_audit,IRA,JE95cYypF2VBqmM9ufgSQvFLTpWjMK5k2vFkb55Vpump,HIGH RISK,98,67.1,89.1,167,Flagged by 10U Live Anti-Rug Blacklist; Bot Holders 67% (Cabal Risk)
+2026-12-27 23:32,trending_audit,E,QTXLHxHwcNq2DEJ1FVvoTatuajZAisdg6oYDCzypump,CLEANER POOL,12,,,,Deep liquidity ($65.2K) & no critical RugCheck danger
+2026-12-27 23:32,trending_audit,XPAIR,Aj4zqcmDKyyqynaVx1UR98wwjm8JeeM2GxTyRkDFpump,HIGH RISK,98,64.6,95.5,1,Flagged by 10U Live Anti-Rug Blacklist; Bot Holders 65% (Cabal Risk)
+2026-12-27 23:32,trending_audit,BBLX,FTm1bfhjFwbecFL5EeFXb5hU6Rj6jnV72szmAMWFpump,CLEANER POOL,24,,,,Moderate-Low Liquidity ($23.3K)
+2026-12-27 23:32,trending_audit,GENZ,BmCQNYLzEchs5KEdeT7eEe3gYEqoBAx3N5LmGvGYpump,HIGH RISK,98,1.3,99.5,1,100% Wash Vol (Only 0.5% Organic); RugCheck Danger: Low Liquidity
+2026-12-27 23:32,trending_audit,UASF,BxTE4rUXAZa57ku6Kid4MYAh1YpgSyRZGoTiQsEsuasf,HIGH RISK,86,77.3,97.9,1,Bot Holders 77% (Cabal Risk); 98% Wash Vol (Only 2.1% Organic)
+2026-12-27 23:32,live_shield_24h,Inkfold,4unQqLAfNac7D4T1X5sVCeEeqn3sFoymo9Gmmdm2pump,BLOCKED,90,,,,Bot 63.6%
+2026-12-27 23:32,live_shield_24h,fomo,989s2fuJT5GdUKGPcQ1q14RHRMJr3QKoHCXuW4Kcpump,BLOCKED,90,,,,Rug高危·Bot52%·100%刷量
+2026-12-27 23:32,live_shield_24h,YOYO,2u7xGdFx6Dudmxzwt2VAneg6my5gMTyzTYTd7zGbETCH,BLOCKED,90,,,,Rug高危·Bot44%·发607币
