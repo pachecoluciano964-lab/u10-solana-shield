@@ -3,20 +3,20 @@
   "active_equity_usd": 82.28,
   "best_mult_total": 1.56,
   "can_execute": false,
-  "challenge_day": 11,
+  "challenge_day": 12,
   "closed_trades_total": 20,
   "expansion_engines": {
     "probe_stake_usd": 1.0,
     "probe_status": "ok",
     "t4_non_pump": {
       "buys": 4,
-      "days_collected": 9,
+      "days_collected": 10,
       "locked_pnl_usd": -0.8171,
       "mode": "1U_live_probe+8gate",
       "open": 0,
       "pnl_usd": -0.8171,
       "total_pnl_usd": -0.8171,
-      "unique_spl_mints": 299
+      "unique_spl_mints": 303
     },
     "t5_second_wave": {
       "buys": 0,
@@ -114,6 +114,11 @@
   ],
   "latest_stories": [
     {
+      "slug": "solana-anti-rug-toxic-shield",
+      "tg_url": "https://telegra.ph/%E4%B8%BA%E4%BB%80%E4%B9%88%E5%A4%9A%E6%95%B0%E4%BA%BA%E4%BA%8F%E9%92%B124h-%E5%AE%9E%E6%B5%8B%E6%8B%A6%E6%88%AA-92-%E4%B8%AA%E6%AF%92%E6%B1%A0%E5%90%AB%E8%9A%82%E8%9A%81%E5%88%B7%E5%8D%95-2-%E6%AC%A1%E6%8F%AD%E7%A7%98-Pumpfun-%E5%88%B7%E5%8D%95%E5%81%87%E8%B1%A1%E4%B8%8E%E4%B8%89%E9%87%8D%E7%A1%AC%E6%8E%92%E9%9B%B7-12-21",
+      "title": "【为什么多数人亏钱】24h 实测拦截 69 个毒池（含蚂蚁刷单 4 次）：揭秘 Pump.fun 刷单假象与三重硬排雷"
+    },
+    {
       "slug": "v44-graduation-bull-hunter-5lock-rugcheck",
       "tg_url": "https://telegra.ph/%E5%85%8D%E8%B4%B9%E5%B7%A5%E5%85%B7%E4%B8%8E%E5%90%88%E4%BD%9C10U%E5%A4%A9%E7%A9%B9-V70-T3-%E6%AF%95%E4%B8%9A%E5%BC%95%E6%93%8ESOL-%E8%81%94%E5%8A%A8%E5%8A%A8%E6%80%81%E6%B1%A0%E5%BA%95--%E5%89%8D%E5%8D%81%E6%8C%81%E4%BB%93%E9%94%81%E5%A6%82%E4%BD%95%E8%AE%A9%E8%83%9C%E7%8E%87%E7%A8%B3%E5%B1%85%E9%AB%98%E4%BD%8D%E5%9B%9E%E6%92%A4%E7%A0%8D%E5%8D%8A-12-27",
       "title": "【免费工具与合作】10U天穹 V7.0 T3 毕业引擎：SOL 联动动态池底 + 前十持仓锁如何让胜率稳居高位、回撤砍半"
@@ -137,11 +142,6 @@
       "slug": "solana-247-micro-tape-buyer-sensing",
       "tg_url": "https://telegra.ph/%E9%93%BE%E4%B8%8A%E5%AE%9E%E6%B5%8B%E6%8B%86%E8%A7%A3%E4%B8%BA%E4%BB%80%E4%B9%88%E5%8D%95%E8%84%9A%E6%9C%AC%E6%89%93%E7%8B%97%E5%BF%85%E8%B4%A5%E6%9B%9D%E5%85%89-10U-%E5%A4%A9%E7%A9%B9%E5%BA%95%E5%B1%82-57-%E9%A1%B9-247-%E9%93%BE%E4%B8%8A%E7%BB%86%E8%A1%8C%E6%83%85%E4%B8%8E%E7%9C%9F%E5%AE%9E%E4%B9%B0%E5%AE%B6%E7%94%BB%E5%83%8F%E7%AE%A1%E9%81%93-12-26",
       "title": "【链上实测拆解】为什么单脚本打狗必败？曝光 10U 天穹底层 57 项 24/7 链上细行情与真实买家画像管道"
-    },
-    {
-      "slug": "solscan-transparent-ledger-hero-case-engine",
-      "tg_url": "https://telegra.ph/%E9%93%BE%E4%B8%8A%E5%AE%9E%E6%B5%8B%E6%8B%86%E8%A7%A3%E7%9C%9F%E9%87%91%E7%99%BD%E9%93%B6%E4%B8%8D%E6%80%95%E6%9F%A510U-000-%E5%85%AC%E5%BC%80%E9%92%B1%E5%8C%85%E5%85%A8%E9%80%8F%E6%98%8E%E8%B4%A6%E6%9C%AC--%E7%A5%9E%E5%8D%95-10-%E5%88%86%E9%92%9F%E8%87%AA%E5%8A%A8-8-%E7%89%88%E5%BC%8F%E5%85%A8%E7%BD%91%E9%AA%8C%E7%9C%9F%E9%97%AD%E7%8E%AF-12-26",
-      "title": "【链上实测拆解】真金白银不怕查：10U 000 公开钱包全透明账本 + 神单 10 分钟自动 8 版式全网验真闭环"
     }
   ],
   "losses_total": 7,
@@ -165,31 +165,22 @@
     "target_usd": 120.0
   },
   "telegraph_bot_guide_url": "https://telegra.ph/%E5%85%8D%E8%B4%B9-Solana--Pumpfun-%E7%BE%A4%E9%98%B2%E9%AA%97%E4%B8%8E%E6%AF%92%E6%B1%A0%E4%BD%93%E6%A3%80%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%AE%89%E8%A3%85%E6%8C%87%E5%8D%97u10-shield-bot-12-18",
-  "telegraph_daily_toxic_url": "https://telegra.ph/Solana--Pumpfun-%E9%93%BE%E4%B8%8A%E6%AF%92%E6%B1%A0%E9%81%BF%E5%9D%91%E9%BB%91%E6%A6%9C-2026-12-2710U-%E5%AE%9E%E6%97%B6%E9%A3%8E%E6%8E%A7%E6%8B%A6%E6%88%AA-12-26",
+  "telegraph_daily_toxic_url": "https://telegra.ph/Solana--Pumpfun-%E9%93%BE%E4%B8%8A%E6%AF%92%E6%B1%A0%E9%81%BF%E5%9D%91%E9%BB%91%E6%A6%9C-2026-12-2810U-%E5%AE%9E%E6%97%B6%E9%A3%8E%E6%8E%A7%E6%8B%A6%E6%88%AA-12-27",
   "telegraph_hub_url": "https://telegra.ph/10U-%E6%88%98%E7%A5%9ESolana-%E9%87%8F%E5%8C%96%E5%85%AC%E5%BC%80%E5%AE%9E%E7%9B%98%E6%9C%88%E8%B4%B9%E8%AE%A2%E9%98%85%E4%B8%8E%E5%85%8D%E8%B4%B9%E6%AF%92%E6%B1%A0%E4%BD%93%E6%A3%80%E6%9C%BA%E5%99%A8%E4%BA%BA-12-18",
-  "today_closed_count": 1,
-  "today_closed_trades": [
-    {
-      "close_ts": 1798323568.0,
-      "closed": true,
-      "lane": "S4",
-      "max_mult": 1.0,
-      "pnl_usd": -2.5009,
-      "symbol": "BCAT"
-    }
-  ],
-  "today_pnl_usd": -2.5,
+  "today_closed_count": 0,
+  "today_closed_trades": [],
+  "today_pnl_usd": 0,
   "total_withdrawn_usd": 0.0,
   "toxic_ant_bot_24h": 4,
   "toxic_blocks_24h": 102,
   "toxic_top": [
     {
-      "ave_url": "https://ave.ai/token/4unQqLAfNac7D4T1X5sVCeEeqn3sFoymo9Gmmdm2pump-solana",
-      "evidence": "Bot 63.6%",
-      "kind": "机器人盘",
-      "mint": "4unQqLAfNac7D4T1X5sVCeEeqn3sFoymo9Gmmdm2pump",
-      "pump_url": "https://pump.fun/coin/4unQqLAfNac7D4T1X5sVCeEeqn3sFoymo9Gmmdm2pump",
-      "symbol": "Inkfold"
+      "ave_url": "https://ave.ai/token/8Dak6CS7gUshTqM5AZeBcrQXz7bT7GMZq5i6pXuJpump-solana",
+      "evidence": "Rug高危·Bot44%·96%刷量",
+      "kind": "安检高危",
+      "mint": "8Dak6CS7gUshTqM5AZeBcrQXz7bT7GMZq5i6pXuJpump",
+      "pump_url": "https://pump.fun/coin/8Dak6CS7gUshTqM5AZeBcrQXz7bT7GMZq5i6pXuJpump",
+      "symbol": "ATC"
     },
     {
       "ave_url": "https://ave.ai/token/989s2fuJT5GdUKGPcQ1q14RHRMJr3QKoHCXuW4Kcpump-solana",
@@ -209,8 +200,8 @@
     }
   ],
   "toxic_unique_24h": 69,
-  "updated_sgt": "2026-12-27 23:59",
-  "updated_ts": 1798387149.4,
+  "updated_sgt": "2026-12-28 00:23",
+  "updated_ts": 1798388589.5,
   "vault_locked_usd": 2.04,
   "version": "U10-V7.0",
   "vip_active_seats": 0,
