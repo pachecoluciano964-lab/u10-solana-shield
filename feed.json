@@ -8,8 +8,8 @@
     {
       "id": "u10-toxic-2026-12-27",
       "url": "https://pachecoluciano964-lab.github.io/u10-solana-shield/toxic.html",
-      "title": "🚨 U10 Aegis V7.0 Solana 24h Blocked Toxic Pools (63 Flagged / 95 Hits)",
-      "content_text": "Live 24h Solana & Pump.fun toxic pool interceptions: 63 unique tokens (95 blocks). Test 1s Zero-Collision Rug Guard Demo in DM: https://t.me/u10_shield_bot?start=try_json",
+      "title": "🚨 U10 Aegis V7.0 Solana 24h Blocked Toxic Pools (67 Flagged / 99 Hits)",
+      "content_text": "Live 24h Solana & Pump.fun toxic pool interceptions: 67 unique tokens (99 blocks). Test 1s Zero-Collision Rug Guard Demo in DM: https://t.me/u10_shield_bot?start=try_json",
       "tags": [
         "solana",
         "pumpfun",
@@ -74,17 +74,6 @@
       ]
     },
     {
-      "id": "u10-trend-QTXLHxHwcNq2",
-      "url": "https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-e-qtxlhx.html",
-      "title": "🟢 Trending Solana Audit: $E — CLEANER POOL (12/100)",
-      "content_text": "Solana CA: QTXLHxHwcNq2DEJ1FVvoTatuajZAisdg6oYDCzypump. Instant <1s Telegram scan: https://t.me/u10_shield_bot?start=ca_QTXLHxHwcNq2DEJ1FVvoTatuajZAisdg6oYDCzypump · Test 1s Group Guard Demo: https://t.me/u10_shield_bot?start=try_json",
-      "tags": [
-        "solana",
-        "audit",
-        "e"
-      ]
-    },
-    {
       "id": "u10-trend-JE95cYypF2VB",
       "url": "https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-ira-je95cy.html",
       "title": "🔴 Trending Solana Audit: $IRA — HIGH RISK (98/100)",
@@ -93,6 +82,17 @@
         "solana",
         "audit",
         "ira"
+      ]
+    },
+    {
+      "id": "u10-trend-QTXLHxHwcNq2",
+      "url": "https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-e-qtxlhx.html",
+      "title": "🟢 Trending Solana Audit: $E — CLEANER POOL (12/100)",
+      "content_text": "Solana CA: QTXLHxHwcNq2DEJ1FVvoTatuajZAisdg6oYDCzypump. Instant <1s Telegram scan: https://t.me/u10_shield_bot?start=ca_QTXLHxHwcNq2DEJ1FVvoTatuajZAisdg6oYDCzypump · Test 1s Group Guard Demo: https://t.me/u10_shield_bot?start=try_json",
+      "tags": [
+        "solana",
+        "audit",
+        "e"
       ]
     }
   ]

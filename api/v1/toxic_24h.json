@@ -12,24 +12,24 @@
       "symbol": "Inkfold"
     },
     {
-      "ave_url": "https://ave.ai/token/8YC2NC5VmmYVciqaxRaM1xmwiQ8ZTnFSky6rS1xEpump-solana",
-      "evidence": "Rug高危·Bot47%·发152币",
+      "ave_url": "https://ave.ai/token/2u7xGdFx6Dudmxzwt2VAneg6my5gMTyzTYTd7zGbETCH-solana",
+      "evidence": "Rug高危·Bot44%·99%刷量·发606币",
       "kind": "安检高危",
-      "mint": "8YC2NC5VmmYVciqaxRaM1xmwiQ8ZTnFSky6rS1xEpump",
-      "pump_url": "https://pump.fun/coin/8YC2NC5VmmYVciqaxRaM1xmwiQ8ZTnFSky6rS1xEpump",
-      "symbol": "HEDWIG"
+      "mint": "2u7xGdFx6Dudmxzwt2VAneg6my5gMTyzTYTd7zGbETCH",
+      "pump_url": "https://pump.fun/coin/2u7xGdFx6Dudmxzwt2VAneg6my5gMTyzTYTd7zGbETCH",
+      "symbol": "YOYO"
     },
     {
-      "ave_url": "https://ave.ai/token/Byp2ye5XqXktYsvNiujKr5yWrpPzwTBUrHKBUdS6xmZQ-solana",
-      "evidence": "Rug高危",
+      "ave_url": "https://ave.ai/token/8hN8nQBmL43vsabSXL6w7Kt9tk94zv1Z1eMJXWUoXtNr-solana",
+      "evidence": "Rug高危·100%刷量",
       "kind": "安检高危",
-      "mint": "Byp2ye5XqXktYsvNiujKr5yWrpPzwTBUrHKBUdS6xmZQ",
-      "pump_url": "https://pump.fun/coin/Byp2ye5XqXktYsvNiujKr5yWrpPzwTBUrHKBUdS6xmZQ",
-      "symbol": "SI"
+      "mint": "8hN8nQBmL43vsabSXL6w7Kt9tk94zv1Z1eMJXWUoXtNr",
+      "pump_url": "https://pump.fun/coin/8hN8nQBmL43vsabSXL6w7Kt9tk94zv1Z1eMJXWUoXtNr",
+      "symbol": "PAWTER"
     }
   ],
-  "total_blocks_24h": 95,
-  "unique_tokens_24h": 63,
-  "updated_sgt": "2026-12-27 21:53",
+  "total_blocks_24h": 99,
+  "unique_tokens_24h": 67,
+  "updated_sgt": "2026-12-27 22:17",
   "version": "U10-V7.0"
 }
