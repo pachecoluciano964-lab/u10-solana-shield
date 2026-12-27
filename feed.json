@@ -8,8 +8,8 @@
     {
       "id": "u10-toxic-2026-12-27",
       "url": "https://pachecoluciano964-lab.github.io/u10-solana-shield/toxic.html",
-      "title": "🚨 U10 Aegis V7.0 Solana 24h Blocked Toxic Pools (67 Flagged / 105 Hits)",
-      "content_text": "Live 24h Solana & Pump.fun toxic pool interceptions: 67 unique tokens (105 blocks). Test 1s Zero-Collision Rug Guard Demo in DM: https://t.me/u10_shield_bot?start=try_json",
+      "title": "🚨 U10 Aegis V7.0 Solana 24h Blocked Toxic Pools (66 Flagged / 105 Hits)",
+      "content_text": "Live 24h Solana & Pump.fun toxic pool interceptions: 66 unique tokens (105 blocks). Test 1s Zero-Collision Rug Guard Demo in DM: https://t.me/u10_shield_bot?start=try_json",
       "tags": [
         "solana",
         "pumpfun",
@@ -27,17 +27,6 @@
         "quant",
         "solscan",
         "non-custodial"
-      ]
-    },
-    {
-      "id": "u10-trend-G8as6Ygh1mi3",
-      "url": "https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-1t-g8as6y.html",
-      "title": "🟢 Trending Solana Audit: $1T — CLEANER POOL (12/100)",
-      "content_text": "Solana CA: G8as6Ygh1mi3NLPBJ1ioUd3WYqvwSSYrfeDjThHipump. Instant <1s Telegram scan: https://t.me/u10_shield_bot?start=ca_G8as6Ygh1mi3NLPBJ1ioUd3WYqvwSSYrfeDjThHipump · Test 1s Group Guard Demo: https://t.me/u10_shield_bot?start=try_json",
-      "tags": [
-        "solana",
-        "audit",
-        "1t"
       ]
     },
     {
@@ -60,6 +49,17 @@
         "solana",
         "audit",
         "cryptokoin"
+      ]
+    },
+    {
+      "id": "u10-trend-J4xm84fQQQMC",
+      "url": "https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-250-j4xm84.html",
+      "title": "🟡 Trending Solana Audit: $250 — CAUTION (37/100)",
+      "content_text": "Solana CA: J4xm84fQQQMCERxBxsZE6dL7shHStJUSFb3vtfdpump. Instant <1s Telegram scan: https://t.me/u10_shield_bot?start=ca_J4xm84fQQQMCERxBxsZE6dL7shHStJUSFb3vtfdpump · Test 1s Group Guard Demo: https://t.me/u10_shield_bot?start=try_json",
+      "tags": [
+        "solana",
+        "audit",
+        "250"
       ]
     },
     {
