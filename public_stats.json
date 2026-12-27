@@ -36,11 +36,11 @@
       "mode": "read_only_8gate",
       "unique_tokens": 560
     },
-    "v46_frozen_sha": "89f30adc2e4fa0f8",
+    "v46_frozen_sha": "d7d88ad2ca7b66a2",
     "v46_zero_touch_law": true
   },
   "flywheel_active": true,
-  "flywheel_label": "M4狙击14/16/24U · 25% 新高锁利",
+  "flywheel_label": "S2无断崖复利 · 25% 新高锁利",
   "ge3x_bulls_total": 0,
   "growth_ab": {
     "web_hero_cta": {
@@ -180,8 +180,8 @@
   ],
   "today_pnl_usd": -2.5,
   "total_withdrawn_usd": 0.0,
-  "toxic_ant_bot_24h": 5,
-  "toxic_blocks_24h": 105,
+  "toxic_ant_bot_24h": 6,
+  "toxic_blocks_24h": 104,
   "toxic_top": [
     {
       "ave_url": "https://ave.ai/token/4unQqLAfNac7D4T1X5sVCeEeqn3sFoymo9Gmmdm2pump-solana",
@@ -208,9 +208,9 @@
       "symbol": "TMP"
     }
   ],
-  "toxic_unique_24h": 69,
-  "updated_sgt": "2026-12-27 14:47",
-  "updated_ts": 1798354029.8,
+  "toxic_unique_24h": 67,
+  "updated_sgt": "2026-12-27 15:14",
+  "updated_ts": 1798355649.8,
   "vault_locked_usd": 2.04,
   "version": "U10-V7.0",
   "vip_active_seats": 0,
