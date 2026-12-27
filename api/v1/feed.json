@@ -406,8 +406,8 @@
     ],
     "today_pnl_usd": -2.5,
     "total_withdrawn_usd": 0.0,
-    "toxic_ant_bot_24h": 5,
-    "toxic_blocks_24h": 99,
+    "toxic_ant_bot_24h": 6,
+    "toxic_blocks_24h": 98,
     "toxic_top": [
       {
         "ave_url": "https://ave.ai/token/4unQqLAfNac7D4T1X5sVCeEeqn3sFoymo9Gmmdm2pump-solana",
@@ -434,9 +434,9 @@
         "symbol": "Tesla"
       }
     ],
-    "toxic_unique_24h": 64,
-    "updated_sgt": "2026-12-27 18:08",
-    "updated_ts": 1798366089.6,
+    "toxic_unique_24h": 63,
+    "updated_sgt": "2026-12-27 18:32",
+    "updated_ts": 1798367529.6,
     "vault_locked_usd": 2.04,
     "version": "U10-V7.0",
     "vip_active_seats": 0,
@@ -535,7 +535,7 @@
     "wins_total": 13
   },
   "toxic_24h": {
-    "ant_bot_blocks_24h": 5,
+    "ant_bot_blocks_24h": 6,
     "can_execute": false,
     "channel_url": "https://t.me/u10_lab",
     "top": [
@@ -564,9 +564,9 @@
         "symbol": "Tesla"
       }
     ],
-    "total_blocks_24h": 99,
-    "unique_tokens_24h": 64,
-    "updated_sgt": "2026-12-27 18:08",
+    "total_blocks_24h": 98,
+    "unique_tokens_24h": 63,
+    "updated_sgt": "2026-12-27 18:32",
     "version": "U10-V7.0"
   },
   "version": "U10-V7.0"
