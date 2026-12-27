@@ -4,6 +4,14 @@
   "channel_url": "https://t.me/u10_lab",
   "top": [
     {
+      "ave_url": "https://ave.ai/token/CBCQhcEQxtgzReCDxWeLLe5NR4M3vzHJHTc4U1Wvpump-solana",
+      "evidence": "Rug高危·100%刷量",
+      "kind": "安检高危",
+      "mint": "CBCQhcEQxtgzReCDxWeLLe5NR4M3vzHJHTc4U1Wvpump",
+      "pump_url": "https://pump.fun/coin/CBCQhcEQxtgzReCDxWeLLe5NR4M3vzHJHTc4U1Wvpump",
+      "symbol": "2027"
+    },
+    {
       "ave_url": "https://ave.ai/token/G7zPcjd8RyuPEafvGsEr716UjxA4HPgUJ3xN692THARD-solana",
       "evidence": "Rug高危·Bot72%",
       "kind": "安检高危",
@@ -18,18 +26,10 @@
       "mint": "BMpQiVuGHnc4tMapd6xnUTgV33HYaQJn8SpAP6WSpump",
       "pump_url": "https://pump.fun/coin/BMpQiVuGHnc4tMapd6xnUTgV33HYaQJn8SpAP6WSpump",
       "symbol": "FREN"
-    },
-    {
-      "ave_url": "https://ave.ai/token/d2JG1V9To3qoPGkVfUZQCge24HN4NhtSJSWNFf3pump-solana",
-      "evidence": "Rug高危·Bot34%·发4550币",
-      "kind": "安检高危",
-      "mint": "d2JG1V9To3qoPGkVfUZQCge24HN4NhtSJSWNFf3pump",
-      "pump_url": "https://pump.fun/coin/d2JG1V9To3qoPGkVfUZQCge24HN4NhtSJSWNFf3pump",
-      "symbol": "IF"
     }
   ],
-  "total_blocks_24h": 88,
-  "unique_tokens_24h": 54,
-  "updated_sgt": "2026-12-28 07:29",
+  "total_blocks_24h": 87,
+  "unique_tokens_24h": 53,
+  "updated_sgt": "2026-12-28 07:53",
   "version": "U10-V7.0"
 }
