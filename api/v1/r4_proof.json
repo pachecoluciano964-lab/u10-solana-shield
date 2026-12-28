@@ -2,6 +2,14 @@
   "delay_policy_min": 30,
   "recent_alerts": [
     {
+      "mint": "Atx11QcfwoApAnSfrTRyXX7th8oe9aiLSoEYHz9Lpump",
+      "peak_x": 1.42,
+      "src_label": "T9·T9B",
+      "symbol": "Trump",
+      "trigger_liq_usd": 6492.2,
+      "trigger_sgt": "2026-12-29 00:16"
+    },
+    {
       "mint": "J86dCfsxyVZgYQCPTZuaSvxsdDw5QjTi7qnjSw98pump",
       "peak_x": 2.43,
       "src_label": "T9·T9B",
@@ -28,7 +36,7 @@
   ],
   "total_published_to_s0": 0,
   "tracked_active_count": 4,
-  "updated_sgt": "2026-12-29 00:33",
+  "updated_sgt": "2026-12-29 00:58",
   "verified_winners": [
     {
       "ave_url": "https://ave.ai/token/J86dCfsxyVZgYQCPTZuaSvxsdDw5QjTi7qnjSw98pump-solana",
