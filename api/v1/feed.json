@@ -424,7 +424,7 @@
     "toxic_top": [
       {
         "ave_url": "https://ave.ai/token/2qWFggBEbDJmKyh2JWW6e1FFJbgUcaZMARWkm2JEpump-solana",
-        "evidence": "Rug高危·Bot55%",
+        "evidence": "Rug高危·Bot56%",
         "kind": "安检高危",
         "mint": "2qWFggBEbDJmKyh2JWW6e1FFJbgUcaZMARWkm2JEpump",
         "pump_url": "https://pump.fun/coin/2qWFggBEbDJmKyh2JWW6e1FFJbgUcaZMARWkm2JEpump",
@@ -447,9 +447,9 @@
         "symbol": "TAKU"
       }
     ],
-    "toxic_unique_24h": 61,
-    "updated_sgt": "2026-12-28 13:17",
-    "updated_ts": 1798435029.5,
+    "toxic_unique_24h": 62,
+    "updated_sgt": "2026-12-28 13:44",
+    "updated_ts": 1798436649.5,
     "vault_locked_usd": 2.04,
     "version": "U10-V7.0",
     "vip_active_seats": 0,
@@ -554,7 +554,7 @@
     "top": [
       {
         "ave_url": "https://ave.ai/token/2qWFggBEbDJmKyh2JWW6e1FFJbgUcaZMARWkm2JEpump-solana",
-        "evidence": "Rug高危·Bot55%",
+        "evidence": "Rug高危·Bot56%",
         "kind": "安检高危",
         "mint": "2qWFggBEbDJmKyh2JWW6e1FFJbgUcaZMARWkm2JEpump",
         "pump_url": "https://pump.fun/coin/2qWFggBEbDJmKyh2JWW6e1FFJbgUcaZMARWkm2JEpump",
@@ -578,8 +578,8 @@
       }
     ],
     "total_blocks_24h": 97,
-    "unique_tokens_24h": 61,
-    "updated_sgt": "2026-12-28 13:17",
+    "unique_tokens_24h": 62,
+    "updated_sgt": "2026-12-28 13:44",
     "version": "U10-V7.0"
   },
   "version": "U10-V7.0"
