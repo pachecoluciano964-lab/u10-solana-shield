@@ -11,7 +11,7 @@
 > **🧪 Test 1s Rug Guard Demo in DM First (Zero Risk)**: https://t.me/u10_shield_bot?start=try_gh
 > **Free `<1s` Telegram CA Scanner (S0 Open)**: https://t.me/u10_shield_bot?start=try_gh
 > **100% Non-Custodial Live Proof Channel (S0 Open)**: https://t.me/u10_lab
-> **Last Synced**: `2026-12-28 08:17 UTC+8`
+> **Last Synced**: `2026-12-28 08:41 UTC+8`
 
 ---
 
@@ -28,22 +28,22 @@
 | **Open Machine-Readable Feeds** | [RSS 2.0](https://pachecoluciano964-lab.github.io/u10-solana-shield/feed.xml) · [Trending Audit JSON](https://pachecoluciano964-lab.github.io/u10-solana-shield/api/v1/trending_audit.json) · [R4 Proof JSON](https://pachecoluciano964-lab.github.io/u10-solana-shield/api/v1/r4_proof.json) · [Toxic 24h JSON](https://pachecoluciano964-lab.github.io/u10-solana-shield/api/v1/toxic_24h.json) · [Public Feed JSON](https://pachecoluciano964-lab.github.io/u10-solana-shield/api/v1/feed.json) |
 ---
 
-## 🔥 Live Trending Solana Tokens — Hourly RugCheck & Liquidity Audit (`2026-12-28 08:18 UTC+8`)
+## 🔥 Live Trending Solana Tokens — Hourly RugCheck & Liquidity Audit (`2026-12-28 08:43 UTC+8`)
 
 Auto-audited hourly from live high-volume Solana / Pump.fun pairs (DexScreener + RugCheck + 10U Shield). See full report in [TRENDING_AUDIT.md](./TRENDING_AUDIT.md) or [JSON API](https://pachecoluciano964-lab.github.io/u10-solana-shield/api/v1/trending_audit.json).
 
 | Trending Token | 24h Vol | Liquidity | 10U Verdict | Full Solana CA | Instant Verify |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **$MEOWZILLA** | $1.35M | $71.1K | 🟢 CLEANER POOL (12/100) | `7c7ztKGreYR7fYyQQDeK2EHFNmyJjydqeZBtcymSpump` | [Audit](https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-meowzilla-7c7ztk.html) · [1s Bot Scan](https://t.me/u10_shield_bot?start=ca_7c7ztKGreYR7fYyQQDeK2EHFNmyJjydqeZBtcymSpump) |
-| **$MAX** | $515.2K | $7.6K | 🔴 HIGH RISK (98/100) | `6n4ev4EuFt4E782kJm4kg4D1ENVJmPCzwSA9WiqaGrHh` | [Audit](https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-max-6n4ev4.html) · [1s Bot Scan](https://t.me/u10_shield_bot?start=ca_6n4ev4EuFt4E782kJm4kg4D1ENVJmPCzwSA9WiqaGrHh) |
-| **$CLARK** | $384.2K | $34.3K | 🟢 CLEANER POOL (12/100) | `GRrPZojVKAgi9WPKdLNgfdj6PfAoKVCkRPyNF973pump` | [Audit](https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-clark-grrpzo.html) · [1s Bot Scan](https://t.me/u10_shield_bot?start=ca_GRrPZojVKAgi9WPKdLNgfdj6PfAoKVCkRPyNF973pump) |
-| **$POTTER** | $375.1K | $1.4K | 🔴 HIGH RISK (80/100) | `6e46uYp1HdCXnkRfxKXDzyQX4BWHYuvhrC5Ka4T3pump` | [Audit](https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-potter-6e46uy.html) · [1s Bot Scan](https://t.me/u10_shield_bot?start=ca_6e46uYp1HdCXnkRfxKXDzyQX4BWHYuvhrC5Ka4T3pump) |
+| **$MAX** | $518.6K | $8.0K | 🔴 HIGH RISK (98/100) | `6n4ev4EuFt4E782kJm4kg4D1ENVJmPCzwSA9WiqaGrHh` | [Audit](https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-max-6n4ev4.html) · [1s Bot Scan](https://t.me/u10_shield_bot?start=ca_6n4ev4EuFt4E782kJm4kg4D1ENVJmPCzwSA9WiqaGrHh) |
+| **$CLARK** | $401.1K | $35.1K | 🟢 CLEANER POOL (12/100) | `GRrPZojVKAgi9WPKdLNgfdj6PfAoKVCkRPyNF973pump` | [Audit](https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-clark-grrpzo.html) · [1s Bot Scan](https://t.me/u10_shield_bot?start=ca_GRrPZojVKAgi9WPKdLNgfdj6PfAoKVCkRPyNF973pump) |
+| **$POTTER** | $375.2K | $1.2K | 🔴 HIGH RISK (80/100) | `6e46uYp1HdCXnkRfxKXDzyQX4BWHYuvhrC5Ka4T3pump` | [Audit](https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-potter-6e46uy.html) · [1s Bot Scan](https://t.me/u10_shield_bot?start=ca_6e46uYp1HdCXnkRfxKXDzyQX4BWHYuvhrC5Ka4T3pump) |
 | **$HAKO** | $353.1K | $1.4K | 🔴 HIGH RISK (80/100) | `2Qt3vddhyPAU32dB55EEWQbxojsKTUk7K4Wyeuncpump` | [Audit](https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-hako-2qt3vd.html) · [1s Bot Scan](https://t.me/u10_shield_bot?start=ca_2Qt3vddhyPAU32dB55EEWQbxojsKTUk7K4Wyeuncpump) |
-| **$3DDAMIEN** | $339.9K | $14.7K | 🟢 CLEANER POOL (24/100) | `7SqL35iVZWKK2kKQBMAZXekUYTFG59Wjz9gvUcQpump` | [Audit](https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-3ddamien-7sql35.html) · [1s Bot Scan](https://t.me/u10_shield_bot?start=ca_7SqL35iVZWKK2kKQBMAZXekUYTFG59Wjz9gvUcQpump) |
-| **$MISO** | $283.6K | $23.4K | 🟡 CAUTION (52/100) | `9tTPTMuhgYRRXpGD51mLK4359YJL3aiQjFLSqCQFpump` | [Audit](https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-miso-9ttptm.html) · [1s Bot Scan](https://t.me/u10_shield_bot?start=ca_9tTPTMuhgYRRXpGD51mLK4359YJL3aiQjFLSqCQFpump) |
-| **$RUSHWORLD** | $264.7K | $8.9K | 🟡 CAUTION (55/100) | `JBb2JL5QetRcm33DQZ4fwbx4ak4NTtYAjnUAervzAT5c` | [Audit](https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-rushworld-jbb2jl.html) · [1s Bot Scan](https://t.me/u10_shield_bot?start=ca_JBb2JL5QetRcm33DQZ4fwbx4ak4NTtYAjnUAervzAT5c) |
-| **$PYON** | $226.3K | $16.9K | 🟢 CLEANER POOL (24/100) | `75di7CCrMEZCuWRutH5CXHW2pNAmhLCRfWhMZFSBpump` | [Audit](https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-pyon-75di7c.html) · [1s Bot Scan](https://t.me/u10_shield_bot?start=ca_75di7CCrMEZCuWRutH5CXHW2pNAmhLCRfWhMZFSBpump) |
-| **$BABYZOGE** | $119.2K | $24.3K | 🟢 CLEANER POOL (24/100) | `7jfEeTqdvaTg3WQ561gKRj5fvw1ACrHj1vzEoe1Dpump` | [Audit](https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-babyzoge-7jfeet.html) · [1s Bot Scan](https://t.me/u10_shield_bot?start=ca_7jfEeTqdvaTg3WQ561gKRj5fvw1ACrHj1vzEoe1Dpump) |
+| **$MISO** | $302.5K | $19.1K | 🟡 CAUTION (52/100) | `9tTPTMuhgYRRXpGD51mLK4359YJL3aiQjFLSqCQFpump` | [Audit](https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-miso-9ttptm.html) · [1s Bot Scan](https://t.me/u10_shield_bot?start=ca_9tTPTMuhgYRRXpGD51mLK4359YJL3aiQjFLSqCQFpump) |
+| **$RUSHWORLD** | $271.4K | $10.2K | 🟢 CLEANER POOL (24/100) | `JBb2JL5QetRcm33DQZ4fwbx4ak4NTtYAjnUAervzAT5c` | [Audit](https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-rushworld-jbb2jl.html) · [1s Bot Scan](https://t.me/u10_shield_bot?start=ca_JBb2JL5QetRcm33DQZ4fwbx4ak4NTtYAjnUAervzAT5c) |
+| **$3DDAMIEN** | $239.1K | $14.2K | 🟡 CAUTION (42/100) | `7SqL35iVZWKK2kKQBMAZXekUYTFG59Wjz9gvUcQpump` | [Audit](https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-3ddamien-7sql35.html) · [1s Bot Scan](https://t.me/u10_shield_bot?start=ca_7SqL35iVZWKK2kKQBMAZXekUYTFG59Wjz9gvUcQpump) |
+| **$PYON** | $221.8K | $16.7K | 🟢 CLEANER POOL (24/100) | `75di7CCrMEZCuWRutH5CXHW2pNAmhLCRfWhMZFSBpump` | [Audit](https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-pyon-75di7c.html) · [1s Bot Scan](https://t.me/u10_shield_bot?start=ca_75di7CCrMEZCuWRutH5CXHW2pNAmhLCRfWhMZFSBpump) |
+| **$BABYZOGE** | $120.8K | $23.0K | 🟢 CLEANER POOL (24/100) | `7jfEeTqdvaTg3WQ561gKRj5fvw1ACrHj1vzEoe1Dpump` | [Audit](https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-babyzoge-7jfeet.html) · [1s Bot Scan](https://t.me/u10_shield_bot?start=ca_7jfEeTqdvaTg3WQ561gKRj5fvw1ACrHj1vzEoe1Dpump) |
+| **$ZOGE** | $111.7K | $94.6K | 🟢 CLEANER POOL (12/100) | `61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4` | [Audit](https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-zoge-61zexs.html) · [1s Bot Scan](https://t.me/u10_shield_bot?start=ca_61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4) |
 
 
 ---
@@ -80,13 +80,13 @@ Run a Solana, Pump.fun, or Meme Telegram community? Protect your group from rugs
 | :--- | :--- | :--- | :--- | :--- |
 | **BABYHEDWIG** | 安检高危 | Rug高危·Bot44%·98%刷量·发61币 | `FH9u3yMxguWRuEnPcif9JNfgyHu2s3ML6rwXP4iWpump` | [Ave.ai](https://ave.ai/token/FH9u3yMxguWRuEnPcif9JNfgyHu2s3ML6rwXP4iWpump-solana) / [Pump.fun](https://pump.fun/coin/FH9u3yMxguWRuEnPcif9JNfgyHu2s3ML6rwXP4iWpump) |
 | **2027** | 安检高危 | Rug高危·100%刷量 | `CBCQhcEQxtgzReCDxWeLLe5NR4M3vzHJHTc4U1Wvpump` | [Ave.ai](https://ave.ai/token/CBCQhcEQxtgzReCDxWeLLe5NR4M3vzHJHTc4U1Wvpump-solana) / [Pump.fun](https://pump.fun/coin/CBCQhcEQxtgzReCDxWeLLe5NR4M3vzHJHTc4U1Wvpump) |
-| **HARD** | 安检高危 | Rug高危·Bot72% | `G7zPcjd8RyuPEafvGsEr716UjxA4HPgUJ3xN692THARD` | [Ave.ai](https://ave.ai/token/G7zPcjd8RyuPEafvGsEr716UjxA4HPgUJ3xN692THARD-solana) / [Pump.fun](https://pump.fun/coin/G7zPcjd8RyuPEafvGsEr716UjxA4HPgUJ3xN692THARD) |
+| **HARD** | 安检高危 | Rug高危·Bot71% | `G7zPcjd8RyuPEafvGsEr716UjxA4HPgUJ3xN692THARD` | [Ave.ai](https://ave.ai/token/G7zPcjd8RyuPEafvGsEr716UjxA4HPgUJ3xN692THARD-solana) / [Pump.fun](https://pump.fun/coin/G7zPcjd8RyuPEafvGsEr716UjxA4HPgUJ3xN692THARD) |
 | **FREN** | 安检高危 | Rug高危·98%刷量 | `BMpQiVuGHnc4tMapd6xnUTgV33HYaQJn8SpAP6WSpump` | [Ave.ai](https://ave.ai/token/BMpQiVuGHnc4tMapd6xnUTgV33HYaQJn8SpAP6WSpump-solana) / [Pump.fun](https://pump.fun/coin/BMpQiVuGHnc4tMapd6xnUTgV33HYaQJn8SpAP6WSpump) |
-| **IF** | 安检高危 | Rug高危·Bot32%·发4550币 | `d2JG1V9To3qoPGkVfUZQCge24HN4NhtSJSWNFf3pump` | [Ave.ai](https://ave.ai/token/d2JG1V9To3qoPGkVfUZQCge24HN4NhtSJSWNFf3pump-solana) / [Pump.fun](https://pump.fun/coin/d2JG1V9To3qoPGkVfUZQCge24HN4NhtSJSWNFf3pump) |
+| **IF** | 安检高危 | Rug高危·Bot27%·发4550币 | `d2JG1V9To3qoPGkVfUZQCge24HN4NhtSJSWNFf3pump` | [Ave.ai](https://ave.ai/token/d2JG1V9To3qoPGkVfUZQCge24HN4NhtSJSWNFf3pump-solana) / [Pump.fun](https://pump.fun/coin/d2JG1V9To3qoPGkVfUZQCge24HN4NhtSJSWNFf3pump) |
 | **HOUSE** | 安检高危 | Rug高危·发2387币 | `21fzyVDsBmba3vEhGMvfqURXxPgUdrjUtTdR76GbETCH` | [Ave.ai](https://ave.ai/token/21fzyVDsBmba3vEhGMvfqURXxPgUdrjUtTdR76GbETCH-solana) / [Pump.fun](https://pump.fun/coin/21fzyVDsBmba3vEhGMvfqURXxPgUdrjUtTdR76GbETCH) |
 | **YOYO** | 安检高危 | Rug高危·发607币 | `2u7xGdFx6Dudmxzwt2VAneg6my5gMTyzTYTd7zGbETCH` | [Ave.ai](https://ave.ai/token/2u7xGdFx6Dudmxzwt2VAneg6my5gMTyzTYTd7zGbETCH-solana) / [Pump.fun](https://pump.fun/coin/2u7xGdFx6Dudmxzwt2VAneg6my5gMTyzTYTd7zGbETCH) |
-| **DSI** | 安检高危 | Rug高危 | `FP56jgiirmhDhDALVwbuTv7R5X7Y7FTztP7cxWwdpump` | [Ave.ai](https://ave.ai/token/FP56jgiirmhDhDALVwbuTv7R5X7Y7FTztP7cxWwdpump-solana) / [Pump.fun](https://pump.fun/coin/FP56jgiirmhDhDALVwbuTv7R5X7Y7FTztP7cxWwdpump) |
 | **NatGeo** | 安检高危 | Rug高危 | `1f65kCuaV4TcCWJ7iecVvKtgWZtxymFD51SUJKEpump` | [Ave.ai](https://ave.ai/token/1f65kCuaV4TcCWJ7iecVvKtgWZtxymFD51SUJKEpump-solana) / [Pump.fun](https://pump.fun/coin/1f65kCuaV4TcCWJ7iecVvKtgWZtxymFD51SUJKEpump) |
+| **DSI** | 安检高危 | Rug高危 | `FP56jgiirmhDhDALVwbuTv7R5X7Y7FTztP7cxWwdpump` | [Ave.ai](https://ave.ai/token/FP56jgiirmhDhDALVwbuTv7R5X7Y7FTztP7cxWwdpump-solana) / [Pump.fun](https://pump.fun/coin/FP56jgiirmhDhDALVwbuTv7R5X7Y7FTztP7cxWwdpump) |
 | **FALCON9** | 安检高危 | Rug高危 | `3qzwG3uoVj7LNsknt6T75UdjCFZncjStmbp35qqTpump` | [Ave.ai](https://ave.ai/token/3qzwG3uoVj7LNsknt6T75UdjCFZncjStmbp35qqTpump-solana) / [Pump.fun](https://pump.fun/coin/3qzwG3uoVj7LNsknt6T75UdjCFZncjStmbp35qqTpump) |
 | **GTA** | 安检高危 | Rug高危 | `EZgYwEfYY5aKrhPL5ZJfRJTJet33MT3u3qnrNZEpump` | [Ave.ai](https://ave.ai/token/EZgYwEfYY5aKrhPL5ZJfRJTJet33MT3u3qnrNZEpump-solana) / [Pump.fun](https://pump.fun/coin/EZgYwEfYY5aKrhPL5ZJfRJTJet33MT3u3qnrNZEpump) |
 | **HELLO2027** | 安检高危 | Rug高危 | `DsbVBwsXTFLRLCxYi9iFQSH49BcBoL7PHg76tyPKpump` | [Ave.ai](https://ave.ai/token/DsbVBwsXTFLRLCxYi9iFQSH49BcBoL7PHg76tyPKpump-solana) / [Pump.fun](https://pump.fun/coin/DsbVBwsXTFLRLCxYi9iFQSH49BcBoL7PHg76tyPKpump) |
