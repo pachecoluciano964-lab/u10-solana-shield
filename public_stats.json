@@ -159,7 +159,7 @@
   ],
   "losses_total": 7,
   "max_drawdown_pct": 22.1,
-  "open_trades_now": 0,
+  "open_trades_now": 1,
   "raw_scale": 2.9856,
   "realized_pnl_usd": -10.23,
   "release_name": "10U天穹 V7.0",
@@ -193,8 +193,8 @@
   ],
   "today_pnl_usd": 5.56,
   "total_withdrawn_usd": 0.0,
-  "toxic_ant_bot_24h": 5,
-  "toxic_blocks_24h": 97,
+  "toxic_ant_bot_24h": 6,
+  "toxic_blocks_24h": 99,
   "toxic_top": [
     {
       "ave_url": "https://ave.ai/token/2qWFggBEbDJmKyh2JWW6e1FFJbgUcaZMARWkm2JEpump-solana",
@@ -213,17 +213,17 @@
       "symbol": "XPAY"
     },
     {
-      "ave_url": "https://ave.ai/token/FUeQC7HKhfe2NNMPNsTPhbNJgqGEoR8xK3GNEbkPpump-solana",
-      "evidence": "Rug高危·Bot44%",
+      "ave_url": "https://ave.ai/token/7AFBire9m75A3pznegFhsvVZyWKPWkaq51zKnNsjETCH-solana",
+      "evidence": "Rug高危·Bot35%·发3856币",
       "kind": "安检高危",
-      "mint": "FUeQC7HKhfe2NNMPNsTPhbNJgqGEoR8xK3GNEbkPpump",
-      "pump_url": "https://pump.fun/coin/FUeQC7HKhfe2NNMPNsTPhbNJgqGEoR8xK3GNEbkPpump",
-      "symbol": "TAKU"
+      "mint": "7AFBire9m75A3pznegFhsvVZyWKPWkaq51zKnNsjETCH",
+      "pump_url": "https://pump.fun/coin/7AFBire9m75A3pznegFhsvVZyWKPWkaq51zKnNsjETCH",
+      "symbol": "XEC2"
     }
   ],
-  "toxic_unique_24h": 63,
-  "updated_sgt": "2026-12-28 15:23",
-  "updated_ts": 1798442590.2,
+  "toxic_unique_24h": 64,
+  "updated_sgt": "2026-12-28 15:47",
+  "updated_ts": 1798444030.2,
   "vault_locked_usd": 2.04,
   "version": "U10-V7.0",
   "vip_active_seats": 0,
