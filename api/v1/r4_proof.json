@@ -2,6 +2,14 @@
   "delay_policy_min": 30,
   "recent_alerts": [
     {
+      "mint": "4B2jJc8oWjbcBnw1oygRa16TDK15pjztBtt6FZiapump",
+      "peak_x": 1.65,
+      "src_label": "000实盘·GRAD",
+      "symbol": "INK",
+      "trigger_liq_usd": 7222.5,
+      "trigger_sgt": "2026-12-28 15:40"
+    },
+    {
       "mint": "EqfSD47XKaURieEn2JNSD5Tpa9hvL9KhcMSaHv8pump",
       "peak_x": 1.0,
       "src_label": "R4早期深池",
@@ -12,7 +20,7 @@
   ],
   "total_published_to_s0": 0,
   "tracked_active_count": 2,
-  "updated_sgt": "2026-12-28 15:48",
+  "updated_sgt": "2026-12-28 16:13",
   "verified_winners": [],
   "verified_winners_count": 0,
   "version": "U10-R4DelayedProof-v1.0"
