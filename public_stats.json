@@ -16,7 +16,7 @@
       "open": 0,
       "pnl_usd": -0.8171,
       "total_pnl_usd": -0.8171,
-      "unique_spl_mints": 320
+      "unique_spl_mints": 334
     },
     "t5_second_wave": {
       "buys": 0,
@@ -215,11 +215,11 @@
   "today_pnl_usd": 9.49,
   "total_withdrawn_usd": 0.0,
   "toxic_ant_bot_24h": 5,
-  "toxic_blocks_24h": 104,
+  "toxic_blocks_24h": 108,
   "toxic_top": [
     {
       "ave_url": "https://ave.ai/token/fyHRw8dd2yav5VUzf4UAciw4eQ1kRE7CrKcq34apump-solana",
-      "evidence": "Bot 55.3%·92%刷量",
+      "evidence": "Bot 55.3%·90%刷量",
       "kind": "机器人盘",
       "mint": "fyHRw8dd2yav5VUzf4UAciw4eQ1kRE7CrKcq34apump",
       "pump_url": "https://pump.fun/coin/fyHRw8dd2yav5VUzf4UAciw4eQ1kRE7CrKcq34apump",
@@ -242,9 +242,9 @@
       "symbol": "XPAY"
     }
   ],
-  "toxic_unique_24h": 71,
-  "updated_sgt": "2026-12-28 21:14",
-  "updated_ts": 1798463649.5,
+  "toxic_unique_24h": 73,
+  "updated_sgt": "2026-12-28 22:02",
+  "updated_ts": 1798466530.1,
   "vault_locked_usd": 2.04,
   "version": "U10-V7.0",
   "vip_active_seats": 0,
