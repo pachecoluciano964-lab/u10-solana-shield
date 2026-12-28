@@ -2,6 +2,14 @@
   "delay_policy_min": 30,
   "recent_alerts": [
     {
+      "mint": "J6h9mua2Nszm3ZCUJU1EnSfUZ48yiYxKxcdnHShMxASC",
+      "peak_x": 1.33,
+      "src_label": "R4大市值观察",
+      "symbol": "ASC",
+      "trigger_liq_usd": 37438.8,
+      "trigger_sgt": "2026-12-29 02:19"
+    },
+    {
       "mint": "2ca6kzKYHxSnwyynpCD4q1GVoQqqqMPKP4YMyNsSpump",
       "peak_x": 1.0,
       "src_label": "T9·T9B",
@@ -44,7 +52,7 @@
   ],
   "total_published_to_s0": 0,
   "tracked_active_count": 6,
-  "updated_sgt": "2026-12-29 02:38",
+  "updated_sgt": "2026-12-29 03:03",
   "verified_winners": [
     {
       "ave_url": "https://ave.ai/token/Atx11QcfwoApAnSfrTRyXX7th8oe9aiLSoEYHz9Lpump-solana",
