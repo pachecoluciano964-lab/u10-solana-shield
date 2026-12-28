@@ -198,11 +198,11 @@
   "today_pnl_usd": 0,
   "total_withdrawn_usd": 0.0,
   "toxic_ant_bot_24h": 6,
-  "toxic_blocks_24h": 108,
+  "toxic_blocks_24h": 110,
   "toxic_top": [
     {
       "ave_url": "https://ave.ai/token/6MsHVk1Vv8m2YzYzhjDa7T5hahnedhtjhqXxP2Ztpump-solana",
-      "evidence": "5m买家322·Bot52%·发6871币",
+      "evidence": "5m买家322·Bot51%·发6872币",
       "kind": "蚂蚁刷单",
       "mint": "6MsHVk1Vv8m2YzYzhjDa7T5hahnedhtjhqXxP2Ztpump",
       "pump_url": "https://pump.fun/coin/6MsHVk1Vv8m2YzYzhjDa7T5hahnedhtjhqXxP2Ztpump",
@@ -218,16 +218,16 @@
     },
     {
       "ave_url": "https://ave.ai/token/DWitS26cr6m8yeaT5JCHc7PQcUUYk7sUXmQBimSspump-solana",
-      "evidence": "Rug高危·Bot69%·96%刷量·发3808币",
+      "evidence": "Rug高危·Bot69%·发3809币",
       "kind": "安检高危",
       "mint": "DWitS26cr6m8yeaT5JCHc7PQcUUYk7sUXmQBimSspump",
       "pump_url": "https://pump.fun/coin/DWitS26cr6m8yeaT5JCHc7PQcUUYk7sUXmQBimSspump",
       "symbol": "GOAT"
     }
   ],
-  "toxic_unique_24h": 69,
-  "updated_sgt": "2026-12-29 04:17",
-  "updated_ts": 1798489030.1,
+  "toxic_unique_24h": 70,
+  "updated_sgt": "2026-12-29 04:44",
+  "updated_ts": 1798490650.1,
   "vault_locked_usd": 2.04,
   "version": "U10-V7.0",
   "vip_active_seats": 0,
