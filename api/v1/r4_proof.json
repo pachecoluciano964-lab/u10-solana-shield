@@ -2,6 +2,14 @@
   "delay_policy_min": 30,
   "recent_alerts": [
     {
+      "mint": "2ca6kzKYHxSnwyynpCD4q1GVoQqqqMPKP4YMyNsSpump",
+      "peak_x": 1.0,
+      "src_label": "T9·T9B",
+      "symbol": "BEB",
+      "trigger_liq_usd": 6362.3,
+      "trigger_sgt": "2026-12-29 01:18"
+    },
+    {
       "mint": "Atx11QcfwoApAnSfrTRyXX7th8oe9aiLSoEYHz9Lpump",
       "peak_x": 2.66,
       "src_label": "T9·T9B",
@@ -36,7 +44,7 @@
   ],
   "total_published_to_s0": 0,
   "tracked_active_count": 5,
-  "updated_sgt": "2026-12-29 01:23",
+  "updated_sgt": "2026-12-29 01:48",
   "verified_winners": [
     {
       "ave_url": "https://ave.ai/token/Atx11QcfwoApAnSfrTRyXX7th8oe9aiLSoEYHz9Lpump-solana",
