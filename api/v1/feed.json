@@ -419,8 +419,8 @@
     ],
     "today_pnl_usd": 5.56,
     "total_withdrawn_usd": 0.0,
-    "toxic_ant_bot_24h": 6,
-    "toxic_blocks_24h": 95,
+    "toxic_ant_bot_24h": 5,
+    "toxic_blocks_24h": 96,
     "toxic_top": [
       {
         "ave_url": "https://ave.ai/token/2qWFggBEbDJmKyh2JWW6e1FFJbgUcaZMARWkm2JEpump-solana",
@@ -447,9 +447,9 @@
         "symbol": "TAKU"
       }
     ],
-    "toxic_unique_24h": 62,
-    "updated_sgt": "2026-12-28 14:32",
-    "updated_ts": 1798439529.7,
+    "toxic_unique_24h": 63,
+    "updated_sgt": "2026-12-28 14:59",
+    "updated_ts": 1798441149.7,
     "vault_locked_usd": 2.04,
     "version": "U10-V7.0",
     "vip_active_seats": 0,
@@ -548,7 +548,7 @@
     "wins_total": 14
   },
   "toxic_24h": {
-    "ant_bot_blocks_24h": 6,
+    "ant_bot_blocks_24h": 5,
     "can_execute": false,
     "channel_url": "https://t.me/u10_lab",
     "top": [
@@ -577,9 +577,9 @@
         "symbol": "TAKU"
       }
     ],
-    "total_blocks_24h": 95,
-    "unique_tokens_24h": 62,
-    "updated_sgt": "2026-12-28 14:32",
+    "total_blocks_24h": 96,
+    "unique_tokens_24h": 63,
+    "updated_sgt": "2026-12-28 14:59",
     "version": "U10-V7.0"
   },
   "version": "U10-V7.0"
