@@ -432,7 +432,7 @@
       },
       {
         "ave_url": "https://ave.ai/token/FUeQC7HKhfe2NNMPNsTPhbNJgqGEoR8xK3GNEbkPpump-solana",
-        "evidence": "Rug高危·Bot66%·98%刷量",
+        "evidence": "Rug高危·Bot66%",
         "kind": "安检高危",
         "mint": "FUeQC7HKhfe2NNMPNsTPhbNJgqGEoR8xK3GNEbkPpump",
         "pump_url": "https://pump.fun/coin/FUeQC7HKhfe2NNMPNsTPhbNJgqGEoR8xK3GNEbkPpump",
@@ -440,7 +440,7 @@
       },
       {
         "ave_url": "https://ave.ai/token/7AFBire9m75A3pznegFhsvVZyWKPWkaq51zKnNsjETCH-solana",
-        "evidence": "Rug高危·Bot62%·96%刷量·发3853币",
+        "evidence": "Rug高危·Bot62%·发3853币",
         "kind": "安检高危",
         "mint": "7AFBire9m75A3pznegFhsvVZyWKPWkaq51zKnNsjETCH",
         "pump_url": "https://pump.fun/coin/7AFBire9m75A3pznegFhsvVZyWKPWkaq51zKnNsjETCH",
@@ -448,8 +448,8 @@
       }
     ],
     "toxic_unique_24h": 58,
-    "updated_sgt": "2026-12-28 11:38",
-    "updated_ts": 1798429090.2,
+    "updated_sgt": "2026-12-28 12:02",
+    "updated_ts": 1798430530.3,
     "vault_locked_usd": 2.04,
     "version": "U10-V7.0",
     "vip_active_seats": 0,
@@ -562,7 +562,7 @@
       },
       {
         "ave_url": "https://ave.ai/token/FUeQC7HKhfe2NNMPNsTPhbNJgqGEoR8xK3GNEbkPpump-solana",
-        "evidence": "Rug高危·Bot66%·98%刷量",
+        "evidence": "Rug高危·Bot66%",
         "kind": "安检高危",
         "mint": "FUeQC7HKhfe2NNMPNsTPhbNJgqGEoR8xK3GNEbkPpump",
         "pump_url": "https://pump.fun/coin/FUeQC7HKhfe2NNMPNsTPhbNJgqGEoR8xK3GNEbkPpump",
@@ -570,7 +570,7 @@
       },
       {
         "ave_url": "https://ave.ai/token/7AFBire9m75A3pznegFhsvVZyWKPWkaq51zKnNsjETCH-solana",
-        "evidence": "Rug高危·Bot62%·96%刷量·发3853币",
+        "evidence": "Rug高危·Bot62%·发3853币",
         "kind": "安检高危",
         "mint": "7AFBire9m75A3pznegFhsvVZyWKPWkaq51zKnNsjETCH",
         "pump_url": "https://pump.fun/coin/7AFBire9m75A3pznegFhsvVZyWKPWkaq51zKnNsjETCH",
@@ -579,7 +579,7 @@
     ],
     "total_blocks_24h": 92,
     "unique_tokens_24h": 58,
-    "updated_sgt": "2026-12-28 11:38",
+    "updated_sgt": "2026-12-28 12:02",
     "version": "U10-V7.0"
   },
   "version": "U10-V7.0"
