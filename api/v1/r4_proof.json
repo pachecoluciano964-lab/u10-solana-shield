@@ -3,7 +3,7 @@
   "recent_alerts": [
     {
       "mint": "4B2jJc8oWjbcBnw1oygRa16TDK15pjztBtt6FZiapump",
-      "peak_x": 1.65,
+      "peak_x": 2.56,
       "src_label": "000实盘·GRAD",
       "symbol": "INK",
       "trigger_liq_usd": 7222.5,
@@ -20,8 +20,20 @@
   ],
   "total_published_to_s0": 0,
   "tracked_active_count": 2,
-  "updated_sgt": "2026-12-28 16:13",
-  "verified_winners": [],
-  "verified_winners_count": 0,
+  "updated_sgt": "2026-12-28 16:38",
+  "verified_winners": [
+    {
+      "ave_url": "https://ave.ai/token/4B2jJc8oWjbcBnw1oygRa16TDK15pjztBtt6FZiapump-solana",
+      "bot_audit_url": "https://t.me/u10_shield_bot?start=ca_4B2jJc8oWjbcBnw1oygRa16TDK15pjztBtt6FZiapump",
+      "delay_min": 58,
+      "mint": "4B2jJc8oWjbcBnw1oygRa16TDK15pjztBtt6FZiapump",
+      "peak_x": 2.56,
+      "src_label": "000实盘·GRAD",
+      "symbol": "INK",
+      "trigger_liq_usd": 7222.5,
+      "trigger_sgt": "2026-12-28 15:40"
+    }
+  ],
+  "verified_winners_count": 1,
   "version": "U10-R4DelayedProof-v1.0"
 }
