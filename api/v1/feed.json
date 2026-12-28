@@ -242,7 +242,7 @@
         "open": 0,
         "pnl_usd": -0.8171,
         "total_pnl_usd": -0.8171,
-        "unique_spl_mints": 303
+        "unique_spl_mints": 320
       },
       "t5_second_wave": {
         "buys": 0,
@@ -272,13 +272,13 @@
       "web_hero_cta": {
         "challenger": "B",
         "challenger_bar_en": "🛡 Reveal Sybil+Bot%",
-        "challenger_cta_en": "🚀 Free 48h Anti-Rug Radar (On-Chain Verified)",
-        "challenger_cta_zh": "🚀 免费白用 48h 排雷雷达（全链上实盘可验）",
+        "challenger_cta_en": "🚀 Free 48h On-Chain Alpha Radar + /watch Guard",
+        "challenger_cta_zh": "🚀 0元试用真金实盘起爆雷达 + /watch 护仓",
         "challenger_primary_tpl": "🛡 Check ${SYM} Stealth-Sybil Cabal Free (<1s) + 48h Radar",
         "champion": "A",
         "champion_bar_en": "🔓 Unlock Bot% (1s)",
-        "champion_cta_en": "🎁 Claim Free 48h S1 Radar Trial (1x · $0)",
-        "champion_cta_zh": "🎁 免费领 48h S1 雷达体验（0押金）",
+        "champion_cta_en": "🎁 Claim Free 48h PumpSwap Alpha Radar ($0)",
+        "champion_cta_zh": "🎁 免费领 48h PumpSwap 起爆雷达（0押金）",
         "champion_primary_tpl": "🔓 Unlock ${SYM} Exact Bot% + Sybil Top-20 (<1s Free)",
         "experiment_id": "web_hero_cta",
         "split_pct": 50
@@ -420,7 +420,7 @@
     "today_pnl_usd": 5.56,
     "total_withdrawn_usd": 0.0,
     "toxic_ant_bot_24h": 5,
-    "toxic_blocks_24h": 86,
+    "toxic_blocks_24h": 85,
     "toxic_top": [
       {
         "ave_url": "https://ave.ai/token/9NxrSCxmPL4YhQ3t3hAnhtzvnJ8jA27WZEY3WrqWpump-solana",
@@ -448,8 +448,8 @@
       }
     ],
     "toxic_unique_24h": 53,
-    "updated_sgt": "2026-12-28 09:59",
-    "updated_ts": 1798423149.6,
+    "updated_sgt": "2026-12-28 10:08",
+    "updated_ts": 1798423689.6,
     "vault_locked_usd": 2.04,
     "version": "U10-V7.0",
     "vip_active_seats": 0,
@@ -577,9 +577,9 @@
         "symbol": "IF"
       }
     ],
-    "total_blocks_24h": 86,
+    "total_blocks_24h": 85,
     "unique_tokens_24h": 53,
-    "updated_sgt": "2026-12-28 09:59",
+    "updated_sgt": "2026-12-28 10:08",
     "version": "U10-V7.0"
   },
   "version": "U10-V7.0"
