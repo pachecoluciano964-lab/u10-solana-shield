@@ -20,16 +20,16 @@
       "symbol": "QAUTH"
     },
     {
-      "ave_url": "https://ave.ai/token/2BK97foTcR57c1io3QKMvydzFYFoKyNgQmWxVEXgETCH-solana",
-      "evidence": "Rug高危·Bot30%·95%刷量",
+      "ave_url": "https://ave.ai/token/J8pDwwVwSDm8AfWYkoKoWDf517PUeeZuWNfXENskpump-solana",
+      "evidence": "Rug高危·Bot38%·99%刷量·发335币",
       "kind": "安检高危",
-      "mint": "2BK97foTcR57c1io3QKMvydzFYFoKyNgQmWxVEXgETCH",
-      "pump_url": "https://pump.fun/coin/2BK97foTcR57c1io3QKMvydzFYFoKyNgQmWxVEXgETCH",
-      "symbol": "SB"
+      "mint": "J8pDwwVwSDm8AfWYkoKoWDf517PUeeZuWNfXENskpump",
+      "pump_url": "https://pump.fun/coin/J8pDwwVwSDm8AfWYkoKoWDf517PUeeZuWNfXENskpump",
+      "symbol": "Cabal"
     }
   ],
-  "total_blocks_24h": 116,
-  "unique_tokens_24h": 76,
-  "updated_sgt": "2026-12-29 08:53",
+  "total_blocks_24h": 118,
+  "unique_tokens_24h": 78,
+  "updated_sgt": "2026-12-29 09:17",
   "version": "U10-V7.0"
 }
