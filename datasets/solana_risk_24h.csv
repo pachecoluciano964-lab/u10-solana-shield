@@ -1,13 +1,14 @@
 updated_sgt,source,symbol,mint,verdict,risk_score,bot_pct,wash_vol_pct,dev_mints,evidence
-2026-12-30 07:11,trending_audit,SI,CFdRm7hZ3acJfnn7goZ5mLx6hmafWgyzRur4hGJcpump,HIGH RISK,80,,,,RugCheck Danger: Low Liquidity; Thin Liquidity ($1.5K)
-2026-12-30 07:11,trending_audit,MEME2027,6pFHKEQdGizPEnA4dtjKUAcYDEazcFEYnRDD9tmMpump,CLEANER POOL,12,,,,Deep liquidity ($46.7K) & no critical RugCheck danger
-2026-12-30 07:11,trending_audit,MAX,DBnPnstQcwkPc4GHu3attE75SpTPq1wR87dvJhcTpump,CAUTION,36,,,,RugCheck Warning: Copycat token; Moderate-Low Liquidity ($23.8K)
-2026-12-30 07:11,trending_audit,QZEC,7SzhLVgRiohmfYVAjJFPBB2btXDnti1Dd6NTmH1mpump,CLEANER POOL,12,,,,Deep liquidity ($69.7K) & no critical RugCheck danger
-2026-12-30 07:11,trending_audit,2027,GUXxtLxzx4WDJjgJA2mtJayJdvADUudVrqHahTmkpump,CLEANER POOL,12,,,,Deep liquidity ($47.5K) & no critical RugCheck danger
-2026-12-30 07:11,trending_audit,WOFL,EhxwYnkgFB5aJcU7xeR9toJk9tk8PGKSSzpA96UgiFhX,CLEANER POOL,24,,,,Moderate-Low Liquidity ($29.0K)
-2026-12-30 07:11,trending_audit,WUF,7arUCAkCJEdfGRQBDHYt43cgxMa6w9Da2yJQHU2mpump,HIGH RISK,98,43.5,86.2,31,Flagged by 10U Live Anti-Rug Blacklist; Bot Holders 44% (Cabal Risk)
-2026-12-30 07:11,trending_audit,WIFYEAR,6RkMyTetkeGkb4XQEYgVbKViq9x9C4MyW46gRngPpump,HIGH RISK,90,,,,RugCheck Danger: Creator history of rugged tokens; Thin Liquidity ($2.5K)
-2026-12-30 07:11,trending_audit,REKT,vBEW55jbAQo4oh25MeD6giM2KCFAik9Ks39dHUCpump,HIGH RISK,98,36.9,,1,Flagged by 10U Live Anti-Rug Blacklist; Elevated Bots (37%)
-2026-12-30 07:11,trending_audit,BRIAN,GNTBQdEjoRZfxFeXJQJSw5rUXZtXqgfYzL1jZnhBpump,HIGH RISK,98,60.7,99.5,293,Flagged by 10U Live Anti-Rug Blacklist; Bot Holders 61% (Cabal Risk)
-2026-12-30 07:11,live_shield_24h,CIV,C1VDzq69QYzNvzbDipsA4ofCeFbenXarbnT6thgW7siP,BLOCKED,90,,,,Rug高危·Bot57%·98%刷量·发31币
-2026-12-30 07:11,live_shield_24h,SIGMA,PrLcsNbBTsLuj2qz6PiEQJyHkK4sposPDD3cdb9pump,BLOCKED,90,,,,Rug高危·Bot46%
+2026-12-30 07:26,trending_audit,SI,CFdRm7hZ3acJfnn7goZ5mLx6hmafWgyzRur4hGJcpump,HIGH RISK,80,,,,RugCheck Danger: Low Liquidity; Thin Liquidity ($1.5K)
+2026-12-30 07:26,trending_audit,MEME2027,6pFHKEQdGizPEnA4dtjKUAcYDEazcFEYnRDD9tmMpump,CLEANER POOL,12,,,,Deep liquidity ($30.8K) & no critical RugCheck danger
+2026-12-30 07:26,trending_audit,MAX,DBnPnstQcwkPc4GHu3attE75SpTPq1wR87dvJhcTpump,CLEANER POOL,24,,,,RugCheck Warning: Copycat token
+2026-12-30 07:26,trending_audit,QZEC,7SzhLVgRiohmfYVAjJFPBB2btXDnti1Dd6NTmH1mpump,CLEANER POOL,12,,,,Deep liquidity ($70.9K) & no critical RugCheck danger
+2026-12-30 07:26,trending_audit,2027,GUXxtLxzx4WDJjgJA2mtJayJdvADUudVrqHahTmkpump,CLEANER POOL,12,,,,Deep liquidity ($48.5K) & no critical RugCheck danger
+2026-12-30 07:26,trending_audit,WOFL,EhxwYnkgFB5aJcU7xeR9toJk9tk8PGKSSzpA96UgiFhX,CLEANER POOL,12,,,,Deep liquidity ($30.3K) & no critical RugCheck danger
+2026-12-30 07:26,trending_audit,WUF,7arUCAkCJEdfGRQBDHYt43cgxMa6w9Da2yJQHU2mpump,HIGH RISK,98,43.5,86.2,31,Flagged by 10U Live Anti-Rug Blacklist; Bot Holders 44% (Cabal Risk)
+2026-12-30 07:26,trending_audit,OBL,Hfx5frT7yYfnvkK66tPPenL7ngm5jv48jCdR1RJkpump,CLEANER POOL,24,,,,Moderate-Low Liquidity ($27.5K)
+2026-12-30 07:26,trending_audit,WIFYEAR,6RkMyTetkeGkb4XQEYgVbKViq9x9C4MyW46gRngPpump,HIGH RISK,90,,,,RugCheck Danger: Creator history of rugged tokens; Thin Liquidity ($2.4K)
+2026-12-30 07:26,trending_audit,REKT,vBEW55jbAQo4oh25MeD6giM2KCFAik9Ks39dHUCpump,HIGH RISK,98,32.2,,1,Flagged by 10U Live Anti-Rug Blacklist; Elevated Bots (32%)
+2026-12-30 07:26,live_shield_24h,BRIAN,GNTBQdEjoRZfxFeXJQJSw5rUXZtXqgfYzL1jZnhBpump,BLOCKED,90,,,,Rug高危·Bot61%·94%刷量·发293币
+2026-12-30 07:26,live_shield_24h,CIV,C1VDzq69QYzNvzbDipsA4ofCeFbenXarbnT6thgW7siP,BLOCKED,90,,,,Rug高危·Bot57%·99%刷量·发31币
+2026-12-30 07:26,live_shield_24h,SIGMA,PrLcsNbBTsLuj2qz6PiEQJyHkK4sposPDD3cdb9pump,BLOCKED,90,,,,Rug高危·Bot46%
