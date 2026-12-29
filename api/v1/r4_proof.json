@@ -19,7 +19,7 @@
     },
     {
       "mint": "HGzBcTN2CSZUSLbMxELjzz53vkPqHrGz99wN1Yn1pump",
-      "peak_x": 1.26,
+      "peak_x": 2.05,
       "src_label": "R4大市值观察",
       "symbol": "SUCHIR",
       "trigger_liq_usd": 15080.7,
@@ -84,8 +84,19 @@
   ],
   "total_published_to_s0": 3,
   "tracked_active_count": 10,
-  "updated_sgt": "2026-12-29 13:53",
+  "updated_sgt": "2026-12-29 14:18",
   "verified_winners": [
+    {
+      "ave_url": "https://ave.ai/token/HGzBcTN2CSZUSLbMxELjzz53vkPqHrGz99wN1Yn1pump-solana",
+      "bot_audit_url": "https://t.me/u10_shield_bot?start=ca_HGzBcTN2CSZUSLbMxELjzz53vkPqHrGz99wN1Yn1pump",
+      "delay_min": 228,
+      "mint": "HGzBcTN2CSZUSLbMxELjzz53vkPqHrGz99wN1Yn1pump",
+      "peak_x": 2.05,
+      "src_label": "R4大市值观察",
+      "symbol": "SUCHIR",
+      "trigger_liq_usd": 15080.7,
+      "trigger_sgt": "2026-12-29 10:30"
+    },
     {
       "ave_url": "https://ave.ai/token/GhCoCJ1r2AuHgZvzn5zGBdH7UFfQfrfBuzyTcGT2pump-solana",
       "bot_audit_url": "https://t.me/u10_shield_bot?start=ca_GhCoCJ1r2AuHgZvzn5zGBdH7UFfQfrfBuzyTcGT2pump",
@@ -131,6 +142,6 @@
       "trigger_sgt": "2026-12-28 15:40"
     }
   ],
-  "verified_winners_count": 4,
+  "verified_winners_count": 5,
   "version": "U10-R4DelayedProof-v1.0"
 }
