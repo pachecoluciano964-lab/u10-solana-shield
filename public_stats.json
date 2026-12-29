@@ -196,7 +196,7 @@
   "today_closed_trades": [],
   "today_pnl_usd": 0,
   "total_withdrawn_usd": 0.0,
-  "toxic_ant_bot_24h": 10,
+  "toxic_ant_bot_24h": 9,
   "toxic_blocks_24h": 120,
   "toxic_top": [
     {
@@ -224,9 +224,9 @@
       "symbol": "FUN"
     }
   ],
-  "toxic_unique_24h": 75,
-  "updated_sgt": "2026-12-29 14:44",
-  "updated_ts": 1798526650.2,
+  "toxic_unique_24h": 76,
+  "updated_sgt": "2026-12-29 15:59",
+  "updated_ts": 1798531149.7,
   "vault_locked_usd": 2.04,
   "version": "U10-V7.0",
   "vip_active_seats": 0,
