@@ -11,10 +11,10 @@
 > **🧪 Test 1s Rug Guard Demo in DM First (Zero Risk)**: https://t.me/u10_shield_bot?start=try_gh
 > **Free `<1s` Telegram CA Scanner (S0 Open)**: https://t.me/u10_shield_bot?start=try_gh
 > **100% Non-Custodial Live Proof Channel (S0 Open)**: https://t.me/u10_lab
-> **Last Synced**: `2026-12-29 13:28 UTC+8`
+> **Last Synced**: `2026-12-29 13:43 UTC+8`
 ---
 
-## ⚡ Live Verified S1 Radar Catches (30m Delayed Proof · Updated `2026-12-29 13:03 UTC+8`)
+## ⚡ Live Verified S1 Radar Catches (30m Delayed Proof · Updated `2026-12-29 13:28 UTC+8`)
 
 Every catch below was timestamped live in our private **S1 Radar Pro** feed (`@u10_shield_bot`) and auto-verified >=30m later on-chain (`Zero Editing` · [Raw JSON](api/v1/r4_proof.json)):
 
@@ -94,7 +94,7 @@ Run a Solana, Pump.fun, or Meme Telegram community? Protect your group from rugs
 | Token | Risk Type | Evidence | Solana CA | Verify |
 | :--- | :--- | :--- | :--- | :--- |
 | **QAUTH** | 机器人盘 | Bot 55.3% | `fyHRw8dd2yav5VUzf4UAciw4eQ1kRE7CrKcq34apump` | [Ave.ai](https://ave.ai/token/fyHRw8dd2yav5VUzf4UAciw4eQ1kRE7CrKcq34apump-solana) / [Pump.fun](https://pump.fun/coin/fyHRw8dd2yav5VUzf4UAciw4eQ1kRE7CrKcq34apump) |
-| **MOLLOP** | 安检高危 | Rug高危·Bot52%·96%刷量 | `2GLZYp7yVBsp2MRxzizVU3dnhNAhbsoinpbs8wwQETCH` | [Ave.ai](https://ave.ai/token/2GLZYp7yVBsp2MRxzizVU3dnhNAhbsoinpbs8wwQETCH-solana) / [Pump.fun](https://pump.fun/coin/2GLZYp7yVBsp2MRxzizVU3dnhNAhbsoinpbs8wwQETCH) |
+| **MOLLOP** | 安检高危 | Rug高危·Bot52%·95%刷量 | `2GLZYp7yVBsp2MRxzizVU3dnhNAhbsoinpbs8wwQETCH` | [Ave.ai](https://ave.ai/token/2GLZYp7yVBsp2MRxzizVU3dnhNAhbsoinpbs8wwQETCH-solana) / [Pump.fun](https://pump.fun/coin/2GLZYp7yVBsp2MRxzizVU3dnhNAhbsoinpbs8wwQETCH) |
 | **FUN** | 安检高危 | Rug高危·Bot62%·发60币 | `DCQAZ641J7W43esreEo6hAY3m7uDpHbKsQHvdo5e2FUN` | [Ave.ai](https://ave.ai/token/DCQAZ641J7W43esreEo6hAY3m7uDpHbKsQHvdo5e2FUN-solana) / [Pump.fun](https://pump.fun/coin/DCQAZ641J7W43esreEo6hAY3m7uDpHbKsQHvdo5e2FUN) |
 | **DEXLAYER** | 安检高危 | Rug高危·Bot53%·发521币 | `DDNd4nRJeQ9SbgsEDgipzvcQVPv5CMgH5svT623epump` | [Ave.ai](https://ave.ai/token/DDNd4nRJeQ9SbgsEDgipzvcQVPv5CMgH5svT623epump-solana) / [Pump.fun](https://pump.fun/coin/DDNd4nRJeQ9SbgsEDgipzvcQVPv5CMgH5svT623epump) |
 | **Bitswarm** | 安检高危 | Rug高危·Bot55% | `HUx3eAE7hFahE6T5rPWDXLcpCBDRVsB6kFM2G4pjpump` | [Ave.ai](https://ave.ai/token/HUx3eAE7hFahE6T5rPWDXLcpCBDRVsB6kFM2G4pjpump-solana) / [Pump.fun](https://pump.fun/coin/HUx3eAE7hFahE6T5rPWDXLcpCBDRVsB6kFM2G4pjpump) |

@@ -21,7 +21,7 @@
 ## Current 24h Blocked High-Risk Solana / Pump.fun Tokens
 
 - **$QAUTH** (`fyHRw8dd2yav5VUzf4UAciw4eQ1kRE7CrKcq34apump`): 机器人盘 (Bot 55.3%) — Instant re-scan: https://t.me/u10_shield_bot?start=ca_fyHRw8dd2yav5VUzf4UAciw4eQ1kRE7CrKcq34apump
-- **$MOLLOP** (`2GLZYp7yVBsp2MRxzizVU3dnhNAhbsoinpbs8wwQETCH`): 安检高危 (Rug高危·Bot52%·96%刷量) — Instant re-scan: https://t.me/u10_shield_bot?start=ca_2GLZYp7yVBsp2MRxzizVU3dnhNAhbsoinpbs8wwQETCH
+- **$MOLLOP** (`2GLZYp7yVBsp2MRxzizVU3dnhNAhbsoinpbs8wwQETCH`): 安检高危 (Rug高危·Bot52%·95%刷量) — Instant re-scan: https://t.me/u10_shield_bot?start=ca_2GLZYp7yVBsp2MRxzizVU3dnhNAhbsoinpbs8wwQETCH
 - **$FUN** (`DCQAZ641J7W43esreEo6hAY3m7uDpHbKsQHvdo5e2FUN`): 安检高危 (Rug高危·Bot62%·发60币) — Instant re-scan: https://t.me/u10_shield_bot?start=ca_DCQAZ641J7W43esreEo6hAY3m7uDpHbKsQHvdo5e2FUN
 - **$DEXLAYER** (`DDNd4nRJeQ9SbgsEDgipzvcQVPv5CMgH5svT623epump`): 安检高危 (Rug高危·Bot53%·发521币) — Instant re-scan: https://t.me/u10_shield_bot?start=ca_DDNd4nRJeQ9SbgsEDgipzvcQVPv5CMgH5svT623epump
 - **$Bitswarm** (`HUx3eAE7hFahE6T5rPWDXLcpCBDRVsB6kFM2G4pjpump`): 安检高危 (Rug高危·Bot55%) — Instant re-scan: https://t.me/u10_shield_bot?start=ca_HUx3eAE7hFahE6T5rPWDXLcpCBDRVsB6kFM2G4pjpump
