@@ -2,70 +2,70 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>U10 Aegis — Solana On-Chain Risk Telemetry (Atom 1.0)</title>
   <id>https://pachecoluciano964-lab.github.io/u10-solana-shield/feed.atom</id>
-  <updated>2026-12-29T23:28:00+08:00</updated>
+  <updated>2026-12-30T00:17:00+08:00</updated>
   <link href="https://pachecoluciano964-lab.github.io/u10-solana-shield/feed.atom" rel="self" type="application/atom+xml"/>
   <link href="https://pachecoluciano964-lab.github.io/u10-solana-shield/" rel="alternate" type="text/html"/>
   <entry>
     <id>https://pachecoluciano964-lab.github.io/u10-solana-shield/toxic.html</id>
-    <title>Solana 24h High-Risk Pool Blacklist (81 Tokens / 125 Alerts)</title>
+    <title>Solana 24h High-Risk Pool Blacklist (82 Tokens / 123 Alerts)</title>
     <link href="https://pachecoluciano964-lab.github.io/u10-solana-shield/toxic.html" rel="alternate"/>
-    <updated>2026-12-29T23:28:00+08:00</updated>
-    <summary>Live read-only Solana and Pump.fun toxic pool risk telemetry (81 unique tokens intercepted in 24h).</summary>
+    <updated>2026-12-30T00:17:00+08:00</updated>
+    <summary>Live read-only Solana and Pump.fun toxic pool risk telemetry (82 unique tokens intercepted in 24h).</summary>
   </entry>
   <entry>
     <id>https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-quant-bvlw7v.html</id>
     <title>$QUANT Solana Audit — HIGH RISK (Risk 74/100)</title>
     <link href="https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-quant-bvlw7v.html" rel="alternate"/>
-    <updated>2026-12-29T23:28:00+08:00</updated>
+    <updated>2026-12-30T00:17:00+08:00</updated>
     <summary>Solana CA: BVLW7v4iiorazpemtb16q2HyH5QcV7pLFpGACMy5pump. Verdict: HIGH RISK (74/100). Full on-chain report: https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-quant-bvlw7v.html</summary>
   </entry>
   <entry>
     <id>https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-si-cfdrm7.html</id>
     <title>$SI Solana Audit — HIGH RISK (Risk 80/100)</title>
     <link href="https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-si-cfdrm7.html" rel="alternate"/>
-    <updated>2026-12-29T23:28:00+08:00</updated>
+    <updated>2026-12-30T00:17:00+08:00</updated>
     <summary>Solana CA: CFdRm7hZ3acJfnn7goZ5mLx6hmafWgyzRur4hGJcpump. Verdict: HIGH RISK (80/100). Full on-chain report: https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-si-cfdrm7.html</summary>
   </entry>
   <entry>
     <id>https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-pct-5kaxfq.html</id>
     <title>$PCT Solana Audit — CLEANER POOL (Risk 12/100)</title>
     <link href="https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-pct-5kaxfq.html" rel="alternate"/>
-    <updated>2026-12-29T23:28:00+08:00</updated>
+    <updated>2026-12-30T00:17:00+08:00</updated>
     <summary>Solana CA: 5kaXfQUep7LDEueG5emg2EwFyD6PaBCh2PRq3vcTpump. Verdict: CLEANER POOL (12/100). Full on-chain report: https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-pct-5kaxfq.html</summary>
-  </entry>
-  <entry>
-    <id>https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-max-c9e5f4.html</id>
-    <title>$MAX Solana Audit — HIGH RISK (Risk 98/100)</title>
-    <link href="https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-max-c9e5f4.html" rel="alternate"/>
-    <updated>2026-12-29T23:28:00+08:00</updated>
-    <summary>Solana CA: C9e5f4Y3sybh3wde2BW3NQUs5TK1JRyvcZAS32Gxpump. Verdict: HIGH RISK (98/100). Full on-chain report: https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-max-c9e5f4.html</summary>
   </entry>
   <entry>
     <id>https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-wuf-7aruca.html</id>
     <title>$WUF Solana Audit — HIGH RISK (Risk 98/100)</title>
     <link href="https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-wuf-7aruca.html" rel="alternate"/>
-    <updated>2026-12-29T23:28:00+08:00</updated>
+    <updated>2026-12-30T00:17:00+08:00</updated>
     <summary>Solana CA: 7arUCAkCJEdfGRQBDHYt43cgxMa6w9Da2yJQHU2mpump. Verdict: HIGH RISK (98/100). Full on-chain report: https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-wuf-7aruca.html</summary>
   </entry>
   <entry>
     <id>https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-bsol-5gimlr.html</id>
     <title>$BSOL Solana Audit — HIGH RISK (Risk 98/100)</title>
     <link href="https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-bsol-5gimlr.html" rel="alternate"/>
-    <updated>2026-12-29T23:28:00+08:00</updated>
+    <updated>2026-12-30T00:17:00+08:00</updated>
     <summary>Solana CA: 5giMLruBJggkw9FocEk6Y9H5YsvU1YHDb5Jnids5pump. Verdict: HIGH RISK (98/100). Full on-chain report: https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-bsol-5gimlr.html</summary>
-  </entry>
-  <entry>
-    <id>https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-2027-5uijst.html</id>
-    <title>$2027 Solana Audit — HIGH RISK (Risk 80/100)</title>
-    <link href="https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-2027-5uijst.html" rel="alternate"/>
-    <updated>2026-12-29T23:28:00+08:00</updated>
-    <summary>Solana CA: 5UijSTWBtz22DXft3KHkeocZQgjkm9nkpv28CANPpump. Verdict: HIGH RISK (80/100). Full on-chain report: https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-2027-5uijst.html</summary>
   </entry>
   <entry>
     <id>https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-wofl-ehxwyn.html</id>
     <title>$WOFL Solana Audit — CLEANER POOL (Risk 24/100)</title>
     <link href="https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-wofl-ehxwyn.html" rel="alternate"/>
-    <updated>2026-12-29T23:28:00+08:00</updated>
+    <updated>2026-12-30T00:17:00+08:00</updated>
     <summary>Solana CA: EhxwYnkgFB5aJcU7xeR9toJk9tk8PGKSSzpA96UgiFhX. Verdict: CLEANER POOL (24/100). Full on-chain report: https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-wofl-ehxwyn.html</summary>
+  </entry>
+  <entry>
+    <id>https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-2027-5uijst.html</id>
+    <title>$2027 Solana Audit — HIGH RISK (Risk 80/100)</title>
+    <link href="https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-2027-5uijst.html" rel="alternate"/>
+    <updated>2026-12-30T00:17:00+08:00</updated>
+    <summary>Solana CA: 5UijSTWBtz22DXft3KHkeocZQgjkm9nkpv28CANPpump. Verdict: HIGH RISK (80/100). Full on-chain report: https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-2027-5uijst.html</summary>
+  </entry>
+  <entry>
+    <id>https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-eye-7dfacj.html</id>
+    <title>$EYE Solana Audit — HIGH RISK (Risk 98/100)</title>
+    <link href="https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-eye-7dfacj.html" rel="alternate"/>
+    <updated>2026-12-30T00:17:00+08:00</updated>
+    <summary>Solana CA: 7dFAcjh6tZuJSo7ovUAuY73X7GvMt2aV1CnCMpMGpump. Verdict: HIGH RISK (98/100). Full on-chain report: https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-eye-7dfacj.html</summary>
   </entry>
 </feed>
