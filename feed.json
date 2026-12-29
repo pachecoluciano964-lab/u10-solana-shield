@@ -8,8 +8,8 @@
     {
       "id": "u10-toxic-2026-12-29",
       "url": "https://pachecoluciano964-lab.github.io/u10-solana-shield/toxic.html",
-      "title": "🚨 U10 Aegis V7.0 Solana 24h Blocked Toxic Pools (78 Flagged / 123 Hits)",
-      "content_text": "Live 24h Solana & Pump.fun toxic pool interceptions: 78 unique tokens (123 blocks). Test 1s Zero-Collision Rug Guard Demo in DM: https://t.me/u10_shield_bot?start=try_json",
+      "title": "🚨 U10 Aegis V7.0 Solana 24h Blocked Toxic Pools (78 Flagged / 122 Hits)",
+      "content_text": "Live 24h Solana & Pump.fun toxic pool interceptions: 78 unique tokens (122 blocks). Test 1s Zero-Collision Rug Guard Demo in DM: https://t.me/u10_shield_bot?start=try_json",
       "tags": [
         "solana",
         "pumpfun",
@@ -27,17 +27,6 @@
         "quant",
         "solscan",
         "non-custodial"
-      ]
-    },
-    {
-      "id": "u10-trend-4DQuaTikwvKP",
-      "url": "https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-fidel-4dquat.html",
-      "title": "🔴 Trending Solana Audit: $FIDEL — HIGH RISK (94/100)",
-      "content_text": "Solana CA: 4DQuaTikwvKPQVm6rnsAz6WuccXS6tLgdhsyNguupump. Instant <1s Telegram scan: https://t.me/u10_shield_bot?start=ca_4DQuaTikwvKPQVm6rnsAz6WuccXS6tLgdhsyNguupump · Test 1s Group Guard Demo: https://t.me/u10_shield_bot?start=try_json",
-      "tags": [
-        "solana",
-        "audit",
-        "fidel"
       ]
     },
     {
@@ -93,6 +82,17 @@
         "solana",
         "audit",
         "boop"
+      ]
+    },
+    {
+      "id": "u10-trend-2G5NerMZFH7e",
+      "url": "https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-whole-2g5ner.html",
+      "title": "🔴 Trending Solana Audit: $WHOLE — HIGH RISK (86/100)",
+      "content_text": "Solana CA: 2G5NerMZFH7egEMz3vnSrvmhPt3dUMUcC6zUqdA3pump. Instant <1s Telegram scan: https://t.me/u10_shield_bot?start=ca_2G5NerMZFH7egEMz3vnSrvmhPt3dUMUcC6zUqdA3pump · Test 1s Group Guard Demo: https://t.me/u10_shield_bot?start=try_json",
+      "tags": [
+        "solana",
+        "audit",
+        "whole"
       ]
     }
   ]
