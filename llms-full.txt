@@ -23,17 +23,6 @@
 - **$BRIAN** (`GNTBQdEjoRZfxFeXJQJSw5rUXZtXqgfYzL1jZnhBpump`): 安检高危 (Rug高危·Bot61%·100%刷量·发293币) — Instant re-scan: https://t.me/u10_shield_bot?start=ca_GNTBQdEjoRZfxFeXJQJSw5rUXZtXqgfYzL1jZnhBpump
 - **$CIV** (`C1VDzq69QYzNvzbDipsA4ofCeFbenXarbnT6thgW7siP`): 安检高危 (Rug高危·Bot57%·98%刷量·发31币) — Instant re-scan: https://t.me/u10_shield_bot?start=ca_C1VDzq69QYzNvzbDipsA4ofCeFbenXarbnT6thgW7siP
 - **$SIGMA** (`PrLcsNbBTsLuj2qz6PiEQJyHkK4sposPDD3cdb9pump`): 安检高危 (Rug高危·Bot46%) — Instant re-scan: https://t.me/u10_shield_bot?start=ca_PrLcsNbBTsLuj2qz6PiEQJyHkK4sposPDD3cdb9pump
-- **$PUMPATHON** (`5PsVcf2LoHSqjpmiU2cu6K1pA8UVPa1EoRhtfyjqpump`): 安检高危 (Rug高危·Bot51%·97%刷量·发1180币) — Instant re-scan: https://t.me/u10_shield_bot?start=ca_5PsVcf2LoHSqjpmiU2cu6K1pA8UVPa1EoRhtfyjqpump
-- **$NBA** (`FiF8he99eBR4J4W17bDKYPdtQEGcnrjXdBdrdchJpump`): 安检高危 (Rug高危·Bot65%) — Instant re-scan: https://t.me/u10_shield_bot?start=ca_FiF8he99eBR4J4W17bDKYPdtQEGcnrjXdBdrdchJpump
-- **$FUN** (`CiQRpJBqp852s54JJUhfzuQ1hieL6DB8euaKni2o4FUN`): 安检高危 (Rug高危·发61币) — Instant re-scan: https://t.me/u10_shield_bot?start=ca_CiQRpJBqp852s54JJUhfzuQ1hieL6DB8euaKni2o4FUN
-- **$CNN** (`skjaSsoZ7n32i1nRayMMz13X5C5MWQCxmhHBMVBpump`): 安检高危 (Rug高危) — Instant re-scan: https://t.me/u10_shield_bot?start=ca_skjaSsoZ7n32i1nRayMMz13X5C5MWQCxmhHBMVBpump
-- **$DUSK** (`DdvoRjhSRPxiCHSWkP8Kf8PsNRTGVGckeGWe7ajLpump`): 安检高危 (Rug高危) — Instant re-scan: https://t.me/u10_shield_bot?start=ca_DdvoRjhSRPxiCHSWkP8Kf8PsNRTGVGckeGWe7ajLpump
-- **$WUF** (`7arUCAkCJEdfGRQBDHYt43cgxMa6w9Da2yJQHU2mpump`): 安检高危 (Rug高危) — Instant re-scan: https://t.me/u10_shield_bot?start=ca_7arUCAkCJEdfGRQBDHYt43cgxMa6w9Da2yJQHU2mpump
-- **$MOLLOP** (`2GLZYp7yVBsp2MRxzizVU3dnhNAhbsoinpbs8wwQETCH`): 安检高危 (Rug高危) — Instant re-scan: https://t.me/u10_shield_bot?start=ca_2GLZYp7yVBsp2MRxzizVU3dnhNAhbsoinpbs8wwQETCH
-- **$Bitswarm** (`HUx3eAE7hFahE6T5rPWDXLcpCBDRVsB6kFM2G4pjpump`): 安检高危 (Rug高危) — Instant re-scan: https://t.me/u10_shield_bot?start=ca_HUx3eAE7hFahE6T5rPWDXLcpCBDRVsB6kFM2G4pjpump
-- **$GAPS** (`BeXastreHh4KkM1zhAm8stVgdyj4AogoRu3318iBpump`): 毕业腰斩 (高点跌74%·Bot62%·97%刷量) — Instant re-scan: https://t.me/u10_shield_bot?start=ca_BeXastreHh4KkM1zhAm8stVgdyj4AogoRu3318iBpump
-- **$moat** (`CkjEYCHmUVTpZLaaWyX6QL6s3vTwFLEpnHoWk7pApump`): 高点腰斩 (回撤>70%·Bot65%·97%刷量·发70币) — Instant re-scan: https://t.me/u10_shield_bot?start=ca_CkjEYCHmUVTpZLaaWyX6QL6s3vTwFLEpnHoWk7pApump
-- **$SLIVERS** (`7j2L3wnpFKQkMvAtzrkkx2hqDesw6kMJZE9AHpvPpump`): 毕业腰斩 (高点跌60%·Bot39%·93%刷量) — Instant re-scan: https://t.me/u10_shield_bot?start=ca_7j2L3wnpFKQkMvAtzrkkx2hqDesw6kMJZE9AHpvPpump
 
 ## Current Hourly Audited Trending Solana Tokens
 
