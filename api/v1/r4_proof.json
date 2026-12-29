@@ -11,7 +11,7 @@
     },
     {
       "mint": "HGzBcTN2CSZUSLbMxELjzz53vkPqHrGz99wN1Yn1pump",
-      "peak_x": 1.09,
+      "peak_x": 1.26,
       "src_label": "R4大市值观察",
       "symbol": "SUCHIR",
       "trigger_liq_usd": 15080.7,
@@ -75,8 +75,8 @@
     }
   ],
   "total_published_to_s0": 3,
-  "tracked_active_count": 9,
-  "updated_sgt": "2026-12-29 12:13",
+  "tracked_active_count": 10,
+  "updated_sgt": "2026-12-29 13:03",
   "verified_winners": [
     {
       "ave_url": "https://ave.ai/token/GhCoCJ1r2AuHgZvzn5zGBdH7UFfQfrfBuzyTcGT2pump-solana",

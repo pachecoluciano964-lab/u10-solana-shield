@@ -45,13 +45,13 @@
     "web_hero_cta": {
       "challenger": "B",
       "challenger_bar_en": "🛡 Reveal Sybil+Bot%",
-      "challenger_cta_en": "🚀 Free 48h On-Chain Alpha Radar + /watch Guard",
+      "challenger_cta_en": "🚀 Free 24h On-Chain Alpha Radar + /watch Guard",
       "challenger_cta_zh": "🚀 0元试用真金实盘起爆雷达 + /watch 护仓",
-      "challenger_primary_tpl": "🛡 Check ${SYM} Stealth-Sybil Cabal Free (<1s) + 48h Radar",
+      "challenger_primary_tpl": "🛡 Check ${SYM} Stealth-Sybil Cabal Free (<1s) + 24h Radar",
       "champion": "A",
       "champion_bar_en": "🔓 Unlock Bot% (1s)",
-      "champion_cta_en": "🎁 Claim Free 48h PumpSwap Alpha Radar ($0)",
-      "champion_cta_zh": "🎁 免费领 48h PumpSwap 起爆雷达（0押金）",
+      "champion_cta_en": "🎁 Claim Free 24h PumpSwap Alpha Radar ($0)",
+      "champion_cta_zh": "🎁 免费领 24h PumpSwap 起爆雷达（0押金）",
       "champion_primary_tpl": "🔓 Unlock ${SYM} Exact Bot% + Sybil Top-20 (<1s Free)",
       "experiment_id": "web_hero_cta",
       "split_pct": 50
@@ -197,7 +197,7 @@
   "today_pnl_usd": 0,
   "total_withdrawn_usd": 0.0,
   "toxic_ant_bot_24h": 10,
-  "toxic_blocks_24h": 124,
+  "toxic_blocks_24h": 121,
   "toxic_top": [
     {
       "ave_url": "https://ave.ai/token/fyHRw8dd2yav5VUzf4UAciw4eQ1kRE7CrKcq34apump-solana",
@@ -208,25 +208,25 @@
       "symbol": "QAUTH"
     },
     {
-      "ave_url": "https://ave.ai/token/DCQAZ641J7W43esreEo6hAY3m7uDpHbKsQHvdo5e2FUN-solana",
-      "evidence": "Rug高危·Bot62%·96%刷量·发60币",
-      "kind": "安检高危",
-      "mint": "DCQAZ641J7W43esreEo6hAY3m7uDpHbKsQHvdo5e2FUN",
-      "pump_url": "https://pump.fun/coin/DCQAZ641J7W43esreEo6hAY3m7uDpHbKsQHvdo5e2FUN",
-      "symbol": "FUN"
-    },
-    {
       "ave_url": "https://ave.ai/token/2GLZYp7yVBsp2MRxzizVU3dnhNAhbsoinpbs8wwQETCH-solana",
       "evidence": "Rug高危·Bot52%·96%刷量",
       "kind": "安检高危",
       "mint": "2GLZYp7yVBsp2MRxzizVU3dnhNAhbsoinpbs8wwQETCH",
       "pump_url": "https://pump.fun/coin/2GLZYp7yVBsp2MRxzizVU3dnhNAhbsoinpbs8wwQETCH",
       "symbol": "MOLLOP"
+    },
+    {
+      "ave_url": "https://ave.ai/token/DCQAZ641J7W43esreEo6hAY3m7uDpHbKsQHvdo5e2FUN-solana",
+      "evidence": "Rug高危·Bot62%·发60币",
+      "kind": "安检高危",
+      "mint": "DCQAZ641J7W43esreEo6hAY3m7uDpHbKsQHvdo5e2FUN",
+      "pump_url": "https://pump.fun/coin/DCQAZ641J7W43esreEo6hAY3m7uDpHbKsQHvdo5e2FUN",
+      "symbol": "FUN"
     }
   ],
-  "toxic_unique_24h": 78,
-  "updated_sgt": "2026-12-29 12:38",
-  "updated_ts": 1798519089.9,
+  "toxic_unique_24h": 75,
+  "updated_sgt": "2026-12-29 13:29",
+  "updated_ts": 1798522150.0,
   "vault_locked_usd": 2.04,
   "version": "U10-V7.0",
   "vip_active_seats": 0,
@@ -251,7 +251,7 @@
         "#007",
         "#008"
       ],
-      "price_usd": 169,
+      "price_usd": 699,
       "range": "004–008",
       "reserved_seats": [],
       "unlocked": false
@@ -265,7 +265,7 @@
         "#002",
         "#003"
       ],
-      "price_usd": 69,
+      "price_usd": 399,
       "public_cap": 2,
       "range": "001–003",
       "reserved_seats": [
@@ -275,9 +275,9 @@
     },
     "max_total": 20,
     "next_open_plan_id": "vip_genesis_mo",
-    "next_open_price_usd": 69.0,
+    "next_open_price_usd": 399.0,
     "next_open_seat": "#002",
-    "next_open_tier": "创世破冰席",
+    "next_open_tier": "创世私董席",
     "paid_active": 0,
     "seat_000_anchor": {
       "label_en": "Official Seat #000 Live Proof (Solscan)",
@@ -308,14 +308,15 @@
         "#019",
         "#020"
       ],
-      "price_usd": 269,
+      "price_usd": 999,
       "range": "009–020",
       "reserved_seats": [],
       "unlocked": false
     },
     "total_active": 0,
     "total_left": 19,
-    "trial7_usd": 29,
+    "trial7_retired": true,
+    "trial7_usd": 0,
     "vip_batched_display": true
   },
   "vip_status": "open",

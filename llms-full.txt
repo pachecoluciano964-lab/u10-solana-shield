@@ -1,11 +1,11 @@
-# U10 Aegis V7.0 (10U天穹 V7.0) — Solana & Pump.fun Anti-Rug Shield
+# SkyDome Command (SkyDome · 天穹指挥舱) — Solana & Pump.fun Anti-Rug Shield
 
 > Free `<1s` Solana & Pump.fun contract address anti-rug Telegram bot (`@u10_shield_bot`) with Zero-Collision Guard Mode (`/guard` — 100% silent on safe coins alongside Rick/Phanes/GMGN), 24h live toxic pool blacklist, 100% non-custodial Solscan-verified track record, and G4 Founding 30 Group Admin Partner Program (Free 30-day S1 Radar + 25% recurring USDT).
 
 ## Live Verification & Quick Entry
-- [Claim Free 48h S1 Radar Trial + /watch Rug-Exit Guard](https://t.me/u10_shield_bot?start=trial48): V4.8 Stealth-Sybil Top-20 + 1h real buy-vol audits, deep-pool radar & 10s LP-drain escape (0 card).
+- [Claim Free 24h S1 Radar Trial + /watch Rug-Exit Guard](https://t.me/u10_shield_bot?start=trial48): V4.8 Stealth-Sybil Top-20 + 1h real buy-vol audits, deep-pool radar & 10s LP-drain escape (0 card).
 - [Test 1s Zero-Collision Rug Guard Demo in DM First](https://t.me/u10_shield_bot?start=try_ai): Interactive bilingual EN/ZH rug simulation, 25% group revenue estimator & 1-tap pre-configuration.
-- [Live Web Portal & S0–S3 Pricing](https://pachecoluciano964-lab.github.io/u10-solana-shield/): Real-time 100% non-custodial Solana quant ledger (Verified 15/22 (68.2% WR · 22 Trades), 78 toxic pools / 124 hits blocked in 24h).
+- [Live Web Portal & S0–S3 Pricing](https://pachecoluciano964-lab.github.io/u10-solana-shield/): Real-time 100% non-custodial Solana quant ledger (Verified 15/22 (68.2% WR · 22 Trades), 75 toxic pools / 121 hits blocked in 24h).
 - [G4 Group Admin Partner Hub (25% Recurring USDT)](https://pachecoluciano964-lab.github.io/u10-solana-shield/partner.html): Interactive calculator, Zero-Collision Guard spec & Founding 30 perks.
 - [Seat 000 Solscan Public Wallet](https://solscan.io/account/CTXtPnkUjizVSdaC3QnvKVL69La38AE3sGKTT8LkRZiM): Independent on-chain verification for every live buy & exit.
 - [Public Telegram Proof Channel (@u10_lab)](https://t.me/u10_lab): Daily 13:00 UTC+8 toxic blacklist & 21:30 transparent ledger.
@@ -21,36 +21,36 @@
 ## Current 24h Blocked High-Risk Solana / Pump.fun Tokens
 
 - **$QAUTH** (`fyHRw8dd2yav5VUzf4UAciw4eQ1kRE7CrKcq34apump`): 机器人盘 (Bot 55.3%) — Instant re-scan: https://t.me/u10_shield_bot?start=ca_fyHRw8dd2yav5VUzf4UAciw4eQ1kRE7CrKcq34apump
-- **$FUN** (`DCQAZ641J7W43esreEo6hAY3m7uDpHbKsQHvdo5e2FUN`): 安检高危 (Rug高危·Bot62%·96%刷量·发60币) — Instant re-scan: https://t.me/u10_shield_bot?start=ca_DCQAZ641J7W43esreEo6hAY3m7uDpHbKsQHvdo5e2FUN
-- **$MOLLOP** (`2GLZYp7yVBsp2MRxzizVU3dnhNAhbsoinpbs8wwQETCH`): 安检高危 (Rug高危·Bot52%·97%刷量) — Instant re-scan: https://t.me/u10_shield_bot?start=ca_2GLZYp7yVBsp2MRxzizVU3dnhNAhbsoinpbs8wwQETCH
+- **$MOLLOP** (`2GLZYp7yVBsp2MRxzizVU3dnhNAhbsoinpbs8wwQETCH`): 安检高危 (Rug高危·Bot52%·96%刷量) — Instant re-scan: https://t.me/u10_shield_bot?start=ca_2GLZYp7yVBsp2MRxzizVU3dnhNAhbsoinpbs8wwQETCH
+- **$FUN** (`DCQAZ641J7W43esreEo6hAY3m7uDpHbKsQHvdo5e2FUN`): 安检高危 (Rug高危·Bot62%·发60币) — Instant re-scan: https://t.me/u10_shield_bot?start=ca_DCQAZ641J7W43esreEo6hAY3m7uDpHbKsQHvdo5e2FUN
 - **$DEXLAYER** (`DDNd4nRJeQ9SbgsEDgipzvcQVPv5CMgH5svT623epump`): 安检高危 (Rug高危·Bot53%·发521币) — Instant re-scan: https://t.me/u10_shield_bot?start=ca_DDNd4nRJeQ9SbgsEDgipzvcQVPv5CMgH5svT623epump
 - **$Bitswarm** (`HUx3eAE7hFahE6T5rPWDXLcpCBDRVsB6kFM2G4pjpump`): 安检高危 (Rug高危·Bot55%) — Instant re-scan: https://t.me/u10_shield_bot?start=ca_HUx3eAE7hFahE6T5rPWDXLcpCBDRVsB6kFM2G4pjpump
-- **$Cabal** (`J8pDwwVwSDm8AfWYkoKoWDf517PUeeZuWNfXENskpump`): 安检高危 (Rug高危·Bot38%·发336币) — Instant re-scan: https://t.me/u10_shield_bot?start=ca_J8pDwwVwSDm8AfWYkoKoWDf517PUeeZuWNfXENskpump
 - **$Trump** (`6MsHVk1Vv8m2YzYzhjDa7T5hahnedhtjhqXxP2Ztpump`): 蚂蚁刷单 (5m买家322) — Instant re-scan: https://t.me/u10_shield_bot?start=ca_6MsHVk1Vv8m2YzYzhjDa7T5hahnedhtjhqXxP2Ztpump
+- **$Cabal** (`J8pDwwVwSDm8AfWYkoKoWDf517PUeeZuWNfXENskpump`): 安检高危 (Rug高危·发336币) — Instant re-scan: https://t.me/u10_shield_bot?start=ca_J8pDwwVwSDm8AfWYkoKoWDf517PUeeZuWNfXENskpump
 - **$Peppy** (`GqMShZZyaEXwPbhoyG7pHUcPkWQ3qzFuhKSHUwbwpump`): 安检高危 (Rug高危·发179币) — Instant re-scan: https://t.me/u10_shield_bot?start=ca_GqMShZZyaEXwPbhoyG7pHUcPkWQ3qzFuhKSHUwbwpump
-- **$TOGI** (`HWPJbaf5AHqEZMpUNYJGXNhbsszba6ecEjWwusmypump`): 安检高危 (Rug高危·发211币) — Instant re-scan: https://t.me/u10_shield_bot?start=ca_HWPJbaf5AHqEZMpUNYJGXNhbsszba6ecEjWwusmypump
 - **$CHOMPTHUM** (`ChRU73yuYKhv2DHig3TPHZeFVjcsQNrGJcwnHf5Ppump`): 安检高危 (Rug高危) — Instant re-scan: https://t.me/u10_shield_bot?start=ca_ChRU73yuYKhv2DHig3TPHZeFVjcsQNrGJcwnHf5Ppump
 - **$SB** (`2BK97foTcR57c1io3QKMvydzFYFoKyNgQmWxVEXgETCH`): 安检高危 (Rug高危) — Instant re-scan: https://t.me/u10_shield_bot?start=ca_2BK97foTcR57c1io3QKMvydzFYFoKyNgQmWxVEXgETCH
 - **$MrBeast** (`BSMyiTYGt7QUqaJ7vrRjYuXtQxdeRJqVi1yeoBSqpump`): 安检高危 (Rug高危) — Instant re-scan: https://t.me/u10_shield_bot?start=ca_BSMyiTYGt7QUqaJ7vrRjYuXtQxdeRJqVi1yeoBSqpump
 - **$GOAT** (`DWitS26cr6m8yeaT5JCHc7PQcUUYk7sUXmQBimSspump`): 安检高危 (Rug高危) — Instant re-scan: https://t.me/u10_shield_bot?start=ca_DWitS26cr6m8yeaT5JCHc7PQcUUYk7sUXmQBimSspump
 - **$GPRO** (`KPrDnGErNUaQKMzYUjZXYHjpAnq8znfKW2GvhAZpump`): 安检高危 (Rug高危) — Instant re-scan: https://t.me/u10_shield_bot?start=ca_KPrDnGErNUaQKMzYUjZXYHjpAnq8znfKW2GvhAZpump
+- **$DEPLOY** (`DSqCxHCT4iNTuH8yqDBUquCfRsvuZRBtTauJygHGpump`): 安检高危 (Rug高危) — Instant re-scan: https://t.me/u10_shield_bot?start=ca_DSqCxHCT4iNTuH8yqDBUquCfRsvuZRBtTauJygHGpump
 
 ## Current Hourly Audited Trending Solana Tokens
 
-- **$WARCOIN** (`65CeyjZxWkvCAoES5yLThqsLfuhpyFaUdTnLdEqHpump`): CLEANER POOL (Risk 12/100) — [Full Audit](https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-warcoin-65ceyj.html) · [1s Bot Scan](https://t.me/u10_shield_bot?start=ca_65CeyjZxWkvCAoES5yLThqsLfuhpyFaUdTnLdEqHpump)
+- **$WARCOIN** (`65CeyjZxWkvCAoES5yLThqsLfuhpyFaUdTnLdEqHpump`): CAUTION (Risk 42/100) — [Full Audit](https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-warcoin-65ceyj.html) · [1s Bot Scan](https://t.me/u10_shield_bot?start=ca_65CeyjZxWkvCAoES5yLThqsLfuhpyFaUdTnLdEqHpump)
 - **$PCT** (`5kaXfQUep7LDEueG5emg2EwFyD6PaBCh2PRq3vcTpump`): CLEANER POOL (Risk 12/100) — [Full Audit](https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-pct-5kaxfq.html) · [1s Bot Scan](https://t.me/u10_shield_bot?start=ca_5kaXfQUep7LDEueG5emg2EwFyD6PaBCh2PRq3vcTpump)
-- **$FUDEL** (`6YyT8uBipqEJihYKFUenSseLC7aaw9hrg65snyswpump`): CLEANER POOL (Risk 12/100) — [Full Audit](https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-fudel-6yyt8u.html) · [1s Bot Scan](https://t.me/u10_shield_bot?start=ca_6YyT8uBipqEJihYKFUenSseLC7aaw9hrg65snyswpump)
-- **$TERREVA** (`2PHvqrnEXDsSdQJjdsmYukbrGAP8G22t8UtMnTy2pump`): HIGH RISK (Risk 60/100) — [Full Audit](https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-terreva-2phvqr.html) · [1s Bot Scan](https://t.me/u10_shield_bot?start=ca_2PHvqrnEXDsSdQJjdsmYukbrGAP8G22t8UtMnTy2pump)
-- **$WOJAK27** (`8AGvcAv5DjqMg9vtn7K9K1jRuQwvZXLR7drvCT5Mpump`): CLEANER POOL (Risk 12/100) — [Full Audit](https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-wojak27-8agvca.html) · [1s Bot Scan](https://t.me/u10_shield_bot?start=ca_8AGvcAv5DjqMg9vtn7K9K1jRuQwvZXLR7drvCT5Mpump)
+- **$FUDEL** (`6YyT8uBipqEJihYKFUenSseLC7aaw9hrg65snyswpump`): CLEANER POOL (Risk 24/100) — [Full Audit](https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-fudel-6yyt8u.html) · [1s Bot Scan](https://t.me/u10_shield_bot?start=ca_6YyT8uBipqEJihYKFUenSseLC7aaw9hrg65snyswpump)
+- **$TERREVA** (`2PHvqrnEXDsSdQJjdsmYukbrGAP8G22t8UtMnTy2pump`): HIGH RISK (Risk 97/100) — [Full Audit](https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-terreva-2phvqr.html) · [1s Bot Scan](https://t.me/u10_shield_bot?start=ca_2PHvqrnEXDsSdQJjdsmYukbrGAP8G22t8UtMnTy2pump)
+- **$WOJAK27** (`8AGvcAv5DjqMg9vtn7K9K1jRuQwvZXLR7drvCT5Mpump`): CLEANER POOL (Risk 24/100) — [Full Audit](https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-wojak27-8agvca.html) · [1s Bot Scan](https://t.me/u10_shield_bot?start=ca_8AGvcAv5DjqMg9vtn7K9K1jRuQwvZXLR7drvCT5Mpump)
 - **$SI** (`CFdRm7hZ3acJfnn7goZ5mLx6hmafWgyzRur4hGJcpump`): CLEANER POOL (Risk 12/100) — [Full Audit](https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-si-cfdrm7.html) · [1s Bot Scan](https://t.me/u10_shield_bot?start=ca_CFdRm7hZ3acJfnn7goZ5mLx6hmafWgyzRur4hGJcpump)
+- **$CUPE** (`D4qoWpaUXhk8aD6HwewAjNGmPY67hXzPmpG97Et9pump`): HIGH RISK (Risk 80/100) — [Full Audit](https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-cupe-d4qowp.html) · [1s Bot Scan](https://t.me/u10_shield_bot?start=ca_D4qoWpaUXhk8aD6HwewAjNGmPY67hXzPmpG97Et9pump)
+- **$AGI** (`GhCoCJ1r2AuHgZvzn5zGBdH7UFfQfrfBuzyTcGT2pump`): HIGH RISK (Risk 98/100) — [Full Audit](https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-agi-ghcocj.html) · [1s Bot Scan](https://t.me/u10_shield_bot?start=ca_GhCoCJ1r2AuHgZvzn5zGBdH7UFfQfrfBuzyTcGT2pump)
 - **$EPOTTER** (`AqvgjaM3kxQbg5RMNyCm4PDoyMw27FR8oY6EVC8xpump`): HIGH RISK (Risk 80/100) — [Full Audit](https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-epotter-aqvgja.html) · [1s Bot Scan](https://t.me/u10_shield_bot?start=ca_AqvgjaM3kxQbg5RMNyCm4PDoyMw27FR8oY6EVC8xpump)
 - **$486** (`9tVxVhKDmWLsG29CcfsAhLfgcZEkvemjB8TUDb4Wpump`): CLEANER POOL (Risk 12/100) — [Full Audit](https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-486-9tvxvh.html) · [1s Bot Scan](https://t.me/u10_shield_bot?start=ca_9tVxVhKDmWLsG29CcfsAhLfgcZEkvemjB8TUDb4Wpump)
-- **$AGI** (`GhCoCJ1r2AuHgZvzn5zGBdH7UFfQfrfBuzyTcGT2pump`): CAUTION (Risk 52/100) — [Full Audit](https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-agi-ghcocj.html) · [1s Bot Scan](https://t.me/u10_shield_bot?start=ca_GhCoCJ1r2AuHgZvzn5zGBdH7UFfQfrfBuzyTcGT2pump)
-- **$THREE** (`FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump`): CLEANER POOL (Risk 12/100) — [Full Audit](https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-three-fembdo.html) · [1s Bot Scan](https://t.me/u10_shield_bot?start=ca_FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump)
 
-## Key Product Facts (U10 Aegis V7.0 · V4.8-M4 Stealth-Sybil Shield)
-- **S0 Open (Free Forever)**: Free `<1s` CA scanner in DM, inline (`@u10_shield_bot <CA>`), 1x Free 48h S1 Trial (`?start=trial48`), or groups (Zero-Collision Guard Mode `/guard` + Quiet Mode).
-- **S1 Radar ($9.9/mo Early Bird, Native SOL 5s / USDT 20s Auto-Verify)**: Deep-pool (`>=$15k` LP) radar, V4.8 Stealth-Sybil Top-20 / 1h real buy-vol / 2-way impact audits, 10s rug alerts & 1-coin `/watch`.
-- **S2 Moonbag ($29.9/mo, Qtr $79.9, Yr $269, 8-coin /watch)** & **S3 Seat 001–020 (Priority Waitlist / S1·S2 First-Access until Seat-000 equity >= $110U)**: Personal V4.8-M4 exit guard (+50% breakeven / -15% LP escape) & 6-layer tiered anti-stampede.
-- **G4 Founding 30 Group Admins**: Add `@u10_shield_bot` free to any >=30-member Solana group -> Free 30-day S1 Radar + 25% permanent recurring USDT + 5% 90-day Scout Bonus.
-- **Free 48h Trial (Zero Risk)**: https://t.me/u10_shield_bot?start=trial48 · **Demo**: https://t.me/u10_shield_bot?start=try_ai
+## Key Product Facts (SkyDome Command · 破晓五锋 S1.5 Stealth-Sybil Shield)
+- **S0 Open (Free Forever)**: Free `<1s` CA scanner in DM, inline (`@u10_shield_bot <CA>`), 1x Free 24h S1 Trial (`?start=trial48`), or groups (Zero-Collision Guard Mode `/guard` + Quiet Mode).
+- **S1 Radar Pro ($69/mo Early Bird · $99/mo Std · Qtr $179 · Yr $599 · Native SOL 5s / USDT 20s Auto-Verify)**: Deep-pool & T9B mid-pool alpha radar, V4.8 Stealth-Sybil Top-20 / 1h real buy-vol / 2-way impact audits, 10s rug alerts & 1-coin `/watch`.
+- **S2 Exit Master ($169/mo Early Bird · $249/mo Std · Qtr $449 · Yr $1,499 · 8-coin `/watch`)** & **S3 Private Seat 001–020 (Genesis $399 / Early $699 / Std $999 · Qtr $2,599 · No 7d Trial · Priority Waitlist until Seat-000 equity >= $110U)**: Personal S1.5 exit guard (+50% breakeven / 2×·3×·5× ladder / -15% LP escape / 4-Lock hold guard) & 6-layer tiered anti-stampede.
+- **G4 Founding 30 Group Admins**: Add `@u10_shield_bot` free to any >=30-member Solana group -> Free 30-day S1 Radar + 25% permanent recurring USDT ($17.25/S1 · $42.25/S2 · up to $249.75/S3 per sub/mo) + 5% 90-day Scout Bonus.
+- **Free 24h Trial (Zero Risk)**: https://t.me/u10_shield_bot?start=trial48 · **Demo**: https://t.me/u10_shield_bot?start=try_ai
