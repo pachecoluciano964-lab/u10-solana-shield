@@ -3,7 +3,7 @@
   "recent_alerts": [
     {
       "mint": "5pbdDuWqwkYP162YLAL8zfyx1vRh72teC7jXeccEpump",
-      "peak_x": 2.34,
+      "peak_x": 2.63,
       "src_label": "T9·T9B",
       "symbol": "ZOE",
       "trigger_liq_usd": 6268.4,
@@ -124,14 +124,14 @@
   ],
   "total_published_to_s0": 6,
   "tracked_active_count": 15,
-  "updated_sgt": "2026-12-30 00:43",
+  "updated_sgt": "2026-12-30 01:33",
   "verified_winners": [
     {
       "ave_url": "https://ave.ai/token/5pbdDuWqwkYP162YLAL8zfyx1vRh72teC7jXeccEpump-solana",
       "bot_audit_url": "https://t.me/u10_shield_bot?start=ca_5pbdDuWqwkYP162YLAL8zfyx1vRh72teC7jXeccEpump",
       "delay_min": 45,
       "mint": "5pbdDuWqwkYP162YLAL8zfyx1vRh72teC7jXeccEpump",
-      "peak_x": 2.34,
+      "peak_x": 2.63,
       "src_label": "T9·T9B",
       "symbol": "ZOE",
       "trigger_liq_usd": 6268.4,

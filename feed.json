@@ -52,6 +52,17 @@
       ]
     },
     {
+      "id": "u10-trend-DomJ37bn16Gi",
+      "url": "https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-2028-domj37.html",
+      "title": "🔴 Trending Solana Audit: $2028 — HIGH RISK (94/100)",
+      "content_text": "Solana CA: DomJ37bn16GivmeJDdapg9CHFt3tfmfesCf61MhMpump. Instant <1s Telegram scan: https://t.me/u10_shield_bot?start=ca_DomJ37bn16GivmeJDdapg9CHFt3tfmfesCf61MhMpump · Test 1s Group Guard Demo: https://t.me/u10_shield_bot?start=try_json",
+      "tags": [
+        "solana",
+        "audit",
+        "2028"
+      ]
+    },
+    {
       "id": "u10-trend-5kaXfQUep7LD",
       "url": "https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-pct-5kaxfq.html",
       "title": "🟢 Trending Solana Audit: $PCT — CLEANER POOL (12/100)",
@@ -74,25 +85,14 @@
       ]
     },
     {
-      "id": "u10-trend-DomJ37bn16Gi",
-      "url": "https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-2028-domj37.html",
-      "title": "🔴 Trending Solana Audit: $2028 — HIGH RISK (98/100)",
-      "content_text": "Solana CA: DomJ37bn16GivmeJDdapg9CHFt3tfmfesCf61MhMpump. Instant <1s Telegram scan: https://t.me/u10_shield_bot?start=ca_DomJ37bn16GivmeJDdapg9CHFt3tfmfesCf61MhMpump · Test 1s Group Guard Demo: https://t.me/u10_shield_bot?start=try_json",
+      "id": "u10-trend-EhxwYnkgFB5a",
+      "url": "https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-wofl-ehxwyn.html",
+      "title": "🟢 Trending Solana Audit: $WOFL — CLEANER POOL (12/100)",
+      "content_text": "Solana CA: EhxwYnkgFB5aJcU7xeR9toJk9tk8PGKSSzpA96UgiFhX. Instant <1s Telegram scan: https://t.me/u10_shield_bot?start=ca_EhxwYnkgFB5aJcU7xeR9toJk9tk8PGKSSzpA96UgiFhX · Test 1s Group Guard Demo: https://t.me/u10_shield_bot?start=try_json",
       "tags": [
         "solana",
         "audit",
-        "2028"
-      ]
-    },
-    {
-      "id": "u10-trend-5giMLruBJggk",
-      "url": "https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-bsol-5gimlr.html",
-      "title": "🔴 Trending Solana Audit: $BSOL — HIGH RISK (98/100)",
-      "content_text": "Solana CA: 5giMLruBJggkw9FocEk6Y9H5YsvU1YHDb5Jnids5pump. Instant <1s Telegram scan: https://t.me/u10_shield_bot?start=ca_5giMLruBJggkw9FocEk6Y9H5YsvU1YHDb5Jnids5pump · Test 1s Group Guard Demo: https://t.me/u10_shield_bot?start=try_json",
-      "tags": [
-        "solana",
-        "audit",
-        "bsol"
+        "wofl"
       ]
     }
   ]
