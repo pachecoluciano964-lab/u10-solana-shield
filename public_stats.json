@@ -197,7 +197,7 @@
   "today_pnl_usd": 0,
   "total_withdrawn_usd": 0.0,
   "toxic_ant_bot_24h": 10,
-  "toxic_blocks_24h": 124,
+  "toxic_blocks_24h": 120,
   "toxic_top": [
     {
       "ave_url": "https://ave.ai/token/7arUCAkCJEdfGRQBDHYt43cgxMa6w9Da2yJQHU2mpump-solana",
@@ -224,9 +224,9 @@
       "symbol": "Trump"
     }
   ],
-  "toxic_unique_24h": 79,
-  "updated_sgt": "2026-12-29 21:47",
-  "updated_ts": 1798552029.9,
+  "toxic_unique_24h": 77,
+  "updated_sgt": "2026-12-29 22:38",
+  "updated_ts": 1798555090.1,
   "vault_locked_usd": 2.04,
   "version": "U10-V7.0",
   "vip_active_seats": 0,
