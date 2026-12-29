@@ -4,32 +4,32 @@
   "channel_url": "https://t.me/u10_lab",
   "top": [
     {
+      "ave_url": "https://ave.ai/token/DdvoRjhSRPxiCHSWkP8Kf8PsNRTGVGckeGWe7ajLpump-solana",
+      "evidence": "Rug高危·Bot57%·96%刷量",
+      "kind": "安检高危",
+      "mint": "DdvoRjhSRPxiCHSWkP8Kf8PsNRTGVGckeGWe7ajLpump",
+      "pump_url": "https://pump.fun/coin/DdvoRjhSRPxiCHSWkP8Kf8PsNRTGVGckeGWe7ajLpump",
+      "symbol": "DUSK"
+    },
+    {
+      "ave_url": "https://ave.ai/token/Dni98WjpdT4Z1RL2aDvRMtbQWVrLwewtdJ1oEWAbpump-solana",
+      "evidence": "Rug高危·Bot44%·99%刷量",
+      "kind": "安检高危",
+      "mint": "Dni98WjpdT4Z1RL2aDvRMtbQWVrLwewtdJ1oEWAbpump",
+      "pump_url": "https://pump.fun/coin/Dni98WjpdT4Z1RL2aDvRMtbQWVrLwewtdJ1oEWAbpump",
+      "symbol": "Trending"
+    },
+    {
       "ave_url": "https://ave.ai/token/7arUCAkCJEdfGRQBDHYt43cgxMa6w9Da2yJQHU2mpump-solana",
-      "evidence": "Rug高危·Bot60%·96%刷量·发31币",
+      "evidence": "Rug高危·Bot60%·94%刷量·发31币",
       "kind": "安检高危",
       "mint": "7arUCAkCJEdfGRQBDHYt43cgxMa6w9Da2yJQHU2mpump",
       "pump_url": "https://pump.fun/coin/7arUCAkCJEdfGRQBDHYt43cgxMa6w9Da2yJQHU2mpump",
       "symbol": "WUF"
-    },
-    {
-      "ave_url": "",
-      "evidence": "5m买家276",
-      "kind": "蚂蚁刷单",
-      "mint": "",
-      "pump_url": "",
-      "symbol": "SUCHIR"
-    },
-    {
-      "ave_url": "https://ave.ai/token/6MsHVk1Vv8m2YzYzhjDa7T5hahnedhtjhqXxP2Ztpump-solana",
-      "evidence": "5m买家322",
-      "kind": "蚂蚁刷单",
-      "mint": "6MsHVk1Vv8m2YzYzhjDa7T5hahnedhtjhqXxP2Ztpump",
-      "pump_url": "https://pump.fun/coin/6MsHVk1Vv8m2YzYzhjDa7T5hahnedhtjhqXxP2Ztpump",
-      "symbol": "Trump"
     }
   ],
-  "total_blocks_24h": 120,
-  "unique_tokens_24h": 77,
-  "updated_sgt": "2026-12-29 22:38",
+  "total_blocks_24h": 125,
+  "unique_tokens_24h": 81,
+  "updated_sgt": "2026-12-29 23:29",
   "version": "U10-V7.0"
 }

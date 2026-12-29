@@ -107,7 +107,7 @@
     },
     {
       "mint": "EqfSD47XKaURieEn2JNSD5Tpa9hvL9KhcMSaHv8pump",
-      "peak_x": 1.14,
+      "peak_x": 2.97,
       "src_label": "R4早期深池",
       "symbol": "GOAT",
       "trigger_liq_usd": 16795.2,
@@ -116,8 +116,19 @@
   ],
   "total_published_to_s0": 3,
   "tracked_active_count": 14,
-  "updated_sgt": "2026-12-29 22:13",
+  "updated_sgt": "2026-12-29 23:03",
   "verified_winners": [
+    {
+      "ave_url": "https://ave.ai/token/EqfSD47XKaURieEn2JNSD5Tpa9hvL9KhcMSaHv8pump-solana",
+      "bot_audit_url": "https://t.me/u10_shield_bot?start=ca_EqfSD47XKaURieEn2JNSD5Tpa9hvL9KhcMSaHv8pump",
+      "delay_min": 1893,
+      "mint": "EqfSD47XKaURieEn2JNSD5Tpa9hvL9KhcMSaHv8pump",
+      "peak_x": 2.97,
+      "src_label": "R4早期深池",
+      "symbol": "GOAT",
+      "trigger_liq_usd": 16795.2,
+      "trigger_sgt": "2026-12-28 15:04"
+    },
     {
       "ave_url": "https://ave.ai/token/2gAY7N8ebZ4oFqpHYRLXvuQ4os31D3dLNHN4Myompump-solana",
       "bot_audit_url": "https://t.me/u10_shield_bot?start=ca_2gAY7N8ebZ4oFqpHYRLXvuQ4os31D3dLNHN4Myompump",
@@ -185,6 +196,6 @@
       "trigger_sgt": "2026-12-28 15:40"
     }
   ],
-  "verified_winners_count": 6,
+  "verified_winners_count": 7,
   "version": "U10-R4DelayedProof-v1.0"
 }
