@@ -236,13 +236,14 @@
       "probe_status": "ok",
       "t4_non_pump": {
         "buys": 4,
-        "days_collected": 11,
+        "days_collected": 0,
         "locked_pnl_usd": -0.8171,
-        "mode": "1U_live_probe+8gate",
+        "mode": "retired_negative_ev",
         "open": 0,
         "pnl_usd": -0.8171,
+        "retired": true,
         "total_pnl_usd": -0.8171,
-        "unique_spl_mints": 367
+        "unique_spl_mints": 0
       },
       "t5_second_wave": {
         "buys": 0,
@@ -253,14 +254,12 @@
         "total_pnl_usd": 0.0
       },
       "t6_crosschain": {
-        "by_chain": {
-          "base": 280,
-          "bsc": 280
-        },
-        "days_collected": 8,
-        "goplus_coverage_pct": 100.0,
-        "mode": "read_only_8gate",
-        "unique_tokens": 560
+        "by_chain": {},
+        "days_collected": 0,
+        "goplus_coverage_pct": 0.0,
+        "mode": "retired_negative_ev",
+        "retired": true,
+        "unique_tokens": 0
       },
       "v46_frozen_sha": "cb271401746fd03d",
       "v46_zero_touch_law": true
@@ -452,8 +451,8 @@
       }
     ],
     "toxic_unique_24h": 78,
-    "updated_sgt": "2026-12-29 10:08",
-    "updated_ts": 1798510089.9,
+    "updated_sgt": "2026-12-29 10:32",
+    "updated_ts": 1798511530.0,
     "vault_locked_usd": 2.04,
     "version": "U10-V7.0",
     "vip_active_seats": 0,
@@ -583,7 +582,7 @@
     ],
     "total_blocks_24h": 118,
     "unique_tokens_24h": 78,
-    "updated_sgt": "2026-12-29 10:08",
+    "updated_sgt": "2026-12-29 10:32",
     "version": "U10-V7.0"
   },
   "version": "U10-V7.0"
