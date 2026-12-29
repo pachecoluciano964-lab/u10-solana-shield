@@ -2,8 +2,16 @@
   "delay_policy_min": 30,
   "recent_alerts": [
     {
+      "mint": "GhCoCJ1r2AuHgZvzn5zGBdH7UFfQfrfBuzyTcGT2pump",
+      "peak_x": 2.16,
+      "src_label": "T9·T9B",
+      "symbol": "AGI",
+      "trigger_liq_usd": 6091.0,
+      "trigger_sgt": "2026-12-29 11:28"
+    },
+    {
       "mint": "HGzBcTN2CSZUSLbMxELjzz53vkPqHrGz99wN1Yn1pump",
-      "peak_x": 1.0,
+      "peak_x": 1.09,
       "src_label": "R4大市值观察",
       "symbol": "SUCHIR",
       "trigger_liq_usd": 15080.7,
@@ -66,10 +74,21 @@
       "trigger_sgt": "2026-12-28 15:04"
     }
   ],
-  "total_published_to_s0": 0,
-  "tracked_active_count": 8,
-  "updated_sgt": "2026-12-29 11:23",
+  "total_published_to_s0": 3,
+  "tracked_active_count": 9,
+  "updated_sgt": "2026-12-29 12:08",
   "verified_winners": [
+    {
+      "ave_url": "https://ave.ai/token/GhCoCJ1r2AuHgZvzn5zGBdH7UFfQfrfBuzyTcGT2pump-solana",
+      "bot_audit_url": "https://t.me/u10_shield_bot?start=ca_GhCoCJ1r2AuHgZvzn5zGBdH7UFfQfrfBuzyTcGT2pump",
+      "delay_min": 40,
+      "mint": "GhCoCJ1r2AuHgZvzn5zGBdH7UFfQfrfBuzyTcGT2pump",
+      "peak_x": 2.16,
+      "src_label": "T9·T9B",
+      "symbol": "AGI",
+      "trigger_liq_usd": 6091.0,
+      "trigger_sgt": "2026-12-29 11:28"
+    },
     {
       "ave_url": "https://ave.ai/token/Atx11QcfwoApAnSfrTRyXX7th8oe9aiLSoEYHz9Lpump-solana",
       "bot_audit_url": "https://t.me/u10_shield_bot?start=ca_Atx11QcfwoApAnSfrTRyXX7th8oe9aiLSoEYHz9Lpump",
@@ -104,6 +123,6 @@
       "trigger_sgt": "2026-12-28 15:40"
     }
   ],
-  "verified_winners_count": 3,
+  "verified_winners_count": 4,
   "version": "U10-R4DelayedProof-v1.0"
 }
