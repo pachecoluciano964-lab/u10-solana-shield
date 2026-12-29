@@ -20,20 +20,9 @@
 
 ## Current 24h Blocked High-Risk Solana / Pump.fun Tokens
 
-- **$FUN** (`CiQRpJBqp852s54JJUhfzuQ1hieL6DB8euaKni2o4FUN`): 安检高危 (Rug高危·Bot50%·97%刷量·发61币) — Instant re-scan: https://t.me/u10_shield_bot?start=ca_CiQRpJBqp852s54JJUhfzuQ1hieL6DB8euaKni2o4FUN
+- **$FUN** (`CiQRpJBqp852s54JJUhfzuQ1hieL6DB8euaKni2o4FUN`): 安检高危 (Rug高危·Bot50%·发61币) — Instant re-scan: https://t.me/u10_shield_bot?start=ca_CiQRpJBqp852s54JJUhfzuQ1hieL6DB8euaKni2o4FUN
 - **$DUSK** (`DdvoRjhSRPxiCHSWkP8Kf8PsNRTGVGckeGWe7ajLpump`): 安检高危 (Rug高危·Bot57%) — Instant re-scan: https://t.me/u10_shield_bot?start=ca_DdvoRjhSRPxiCHSWkP8Kf8PsNRTGVGckeGWe7ajLpump
 - **$WUF** (`7arUCAkCJEdfGRQBDHYt43cgxMa6w9Da2yJQHU2mpump`): 安检高危 (Rug高危·Bot57%·86%刷量·发31币) — Instant re-scan: https://t.me/u10_shield_bot?start=ca_7arUCAkCJEdfGRQBDHYt43cgxMa6w9Da2yJQHU2mpump
-- **$MOLLOP** (`2GLZYp7yVBsp2MRxzizVU3dnhNAhbsoinpbs8wwQETCH`): 安检高危 (Rug高危) — Instant re-scan: https://t.me/u10_shield_bot?start=ca_2GLZYp7yVBsp2MRxzizVU3dnhNAhbsoinpbs8wwQETCH
-- **$Bitswarm** (`HUx3eAE7hFahE6T5rPWDXLcpCBDRVsB6kFM2G4pjpump`): 安检高危 (Rug高危) — Instant re-scan: https://t.me/u10_shield_bot?start=ca_HUx3eAE7hFahE6T5rPWDXLcpCBDRVsB6kFM2G4pjpump
-- **$Peppy** (`GqMShZZyaEXwPbhoyG7pHUcPkWQ3qzFuhKSHUwbwpump`): 安检高危 (Rug高危) — Instant re-scan: https://t.me/u10_shield_bot?start=ca_GqMShZZyaEXwPbhoyG7pHUcPkWQ3qzFuhKSHUwbwpump
-- **$GPRO** (`KPrDnGErNUaQKMzYUjZXYHjpAnq8znfKW2GvhAZpump`): 安检高危 (Rug高危) — Instant re-scan: https://t.me/u10_shield_bot?start=ca_KPrDnGErNUaQKMzYUjZXYHjpAnq8znfKW2GvhAZpump
-- **$claudio** (`9JDopb1viVqejM31r1pnD31HeAtBqgqPTHW7eAebpump`): 毕业腰斩 (高点跌78%·Bot68%·98%刷量·发735币) — Instant re-scan: https://t.me/u10_shield_bot?start=ca_9JDopb1viVqejM31r1pnD31HeAtBqgqPTHW7eAebpump
-- **$DEATH** (`HNNCGfwRFWKi8J5UjwZxdcEWr2GuW9ZWLZ1WAqe7pump`): 毕业腰斩 (高点跌64%·Bot73%·96%刷量·发526币) — Instant re-scan: https://t.me/u10_shield_bot?start=ca_HNNCGfwRFWKi8J5UjwZxdcEWr2GuW9ZWLZ1WAqe7pump
-- **$BLUE** (`4FS8krRUuvuAB4NRvtfBj7TiC2mB973vQRGvupY3pump`): 毕业腰斩 (高点跌55%·Bot73%·100%刷量·发1897币) — Instant re-scan: https://t.me/u10_shield_bot?start=ca_4FS8krRUuvuAB4NRvtfBj7TiC2mB973vQRGvupY3pump
-- **$LUNARLINK** (`BZpKPmVP75LgAFSM3WeA8yasREzmFqyD71XcPcaApump`): 高点腰斩 (回撤>70%·Bot53%·发2232币) — Instant re-scan: https://t.me/u10_shield_bot?start=ca_BZpKPmVP75LgAFSM3WeA8yasREzmFqyD71XcPcaApump
-- **$gln** (`EJ5vQemFoSWAhSDLM3xMTcKwJWPuB4YyoFQJgWjcUHdK`): 毕业腰斩 (高点跌54%·Bot76%·99%刷量·发202490币) — Instant re-scan: https://t.me/u10_shield_bot?start=ca_EJ5vQemFoSWAhSDLM3xMTcKwJWPuB4YyoFQJgWjcUHdK
-- **$REKT** (`vBEW55jbAQo4oh25MeD6giM2KCFAik9Ks39dHUCpump`): 毕业腰斩 (高点跌66%·Bot61%·95%刷量) — Instant re-scan: https://t.me/u10_shield_bot?start=ca_vBEW55jbAQo4oh25MeD6giM2KCFAik9Ks39dHUCpump
-- **$GL𝓃** (`8RJBeGVuNYf3KPxBRR1DP8TZGKXwzehovD9EAsQMpump`): 高点腰斩 (回撤>70%·Bot61%·发9484币) — Instant re-scan: https://t.me/u10_shield_bot?start=ca_8RJBeGVuNYf3KPxBRR1DP8TZGKXwzehovD9EAsQMpump
 
 ## Current Hourly Audited Trending Solana Tokens
 
