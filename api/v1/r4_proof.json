@@ -2,6 +2,14 @@
   "delay_policy_min": 30,
   "recent_alerts": [
     {
+      "mint": "BVLW7v4iiorazpemtb16q2HyH5QcV7pLFpGACMy5pump",
+      "peak_x": 1.09,
+      "src_label": "R4大市值观察",
+      "symbol": "QUANT",
+      "trigger_liq_usd": 65171.2,
+      "trigger_sgt": "2026-12-29 17:45"
+    },
+    {
       "mint": "vmyEdr4fSC5eLX6NBEHDpfs3iKn8fEF3QzdaeVNdGD7",
       "peak_x": 1.0,
       "src_label": "000实盘·毕业增补",
@@ -92,7 +100,7 @@
   ],
   "total_published_to_s0": 3,
   "tracked_active_count": 12,
-  "updated_sgt": "2026-12-29 18:03",
+  "updated_sgt": "2026-12-29 18:53",
   "verified_winners": [
     {
       "ave_url": "https://ave.ai/token/HGzBcTN2CSZUSLbMxELjzz53vkPqHrGz99wN1Yn1pump-solana",
