@@ -423,7 +423,7 @@
     "today_pnl_usd": 0,
     "total_withdrawn_usd": 0.0,
     "toxic_ant_bot_24h": 3,
-    "toxic_blocks_24h": 104,
+    "toxic_blocks_24h": 105,
     "toxic_top": [
       {
         "ave_url": "https://ave.ai/token/2UXA6ieZwUYdU5yRp9v9avC3aBV1jdAaVczEy4Z8pump-solana",
@@ -435,7 +435,7 @@
       },
       {
         "ave_url": "https://ave.ai/token/A5fudG1urdRBGLit2kVif6iB3f1L25uMfD4Tnphxpump-solana",
-        "evidence": "Rug高危·Bot39%·91%刷量",
+        "evidence": "Rug高危·Bot39%·90%刷量",
         "kind": "安检高危",
         "mint": "A5fudG1urdRBGLit2kVif6iB3f1L25uMfD4Tnphxpump",
         "pump_url": "https://pump.fun/coin/A5fudG1urdRBGLit2kVif6iB3f1L25uMfD4Tnphxpump",
@@ -450,9 +450,9 @@
         "symbol": "D00M"
       }
     ],
-    "toxic_unique_24h": 73,
-    "updated_sgt": "2026-12-31 02:08",
-    "updated_ts": 1798654089.5,
+    "toxic_unique_24h": 74,
+    "updated_sgt": "2026-12-31 02:32",
+    "updated_ts": 1798655529.6,
     "vault_locked_usd": 2.04,
     "version": "U10-V7.0",
     "vip_active_seats": 0,
@@ -566,7 +566,7 @@
       },
       {
         "ave_url": "https://ave.ai/token/A5fudG1urdRBGLit2kVif6iB3f1L25uMfD4Tnphxpump-solana",
-        "evidence": "Rug高危·Bot39%·91%刷量",
+        "evidence": "Rug高危·Bot39%·90%刷量",
         "kind": "安检高危",
         "mint": "A5fudG1urdRBGLit2kVif6iB3f1L25uMfD4Tnphxpump",
         "pump_url": "https://pump.fun/coin/A5fudG1urdRBGLit2kVif6iB3f1L25uMfD4Tnphxpump",
@@ -581,9 +581,9 @@
         "symbol": "D00M"
       }
     ],
-    "total_blocks_24h": 104,
-    "unique_tokens_24h": 73,
-    "updated_sgt": "2026-12-31 02:08",
+    "total_blocks_24h": 105,
+    "unique_tokens_24h": 74,
+    "updated_sgt": "2026-12-31 02:32",
     "version": "U10-V7.0"
   },
   "version": "U10-V7.0"
