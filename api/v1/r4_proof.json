@@ -1,19 +1,19 @@
 {
   "delay_policy_min": 30,
   "full_denominator": {
-    "hit_1_5x": 10,
+    "hit_1_5x": 11,
     "hit_2x": 9,
     "hit_2x_rate_pct": 47.4,
     "hit_3x": 2,
     "later_rugged_le_0_15x": 14,
     "max_peak_x": 4.83,
-    "median_peak_x": 1.81,
+    "median_peak_x": 1.83,
     "tracked_total": 19
   },
   "recent_alerts": [
     {
       "mint": "7LpRAe2eSVZeEtJkFJafofWxBL6w5Jt8ZqSLKey8pump",
-      "peak_x": 1.49,
+      "peak_x": 1.83,
       "src_label": "R4大市值观察",
       "symbol": "MM",
       "trigger_liq_usd": 16720.6,
@@ -166,8 +166,19 @@
   ],
   "total_published_to_s0": 9,
   "tracked_active_count": 19,
-  "updated_sgt": "2026-12-31 00:28",
+  "updated_sgt": "2026-12-31 00:53",
   "verified_winners": [
+    {
+      "ave_url": "https://ave.ai/token/7LpRAe2eSVZeEtJkFJafofWxBL6w5Jt8ZqSLKey8pump-solana",
+      "bot_audit_url": "https://t.me/u10_shield_bot?start=ca_7LpRAe2eSVZeEtJkFJafofWxBL6w5Jt8ZqSLKey8pump",
+      "delay_min": 94,
+      "mint": "7LpRAe2eSVZeEtJkFJafofWxBL6w5Jt8ZqSLKey8pump",
+      "peak_x": 1.83,
+      "src_label": "R4大市值观察",
+      "symbol": "MM",
+      "trigger_liq_usd": 16720.6,
+      "trigger_sgt": "2026-12-30 23:19"
+    },
     {
       "ave_url": "https://ave.ai/token/5cR3u3ax99cVMWmkRBGHByueAhPaLohU2La6qzuBpump-solana",
       "bot_audit_url": "https://t.me/u10_shield_bot?start=ca_5cR3u3ax99cVMWmkRBGHByueAhPaLohU2La6qzuBpump",
@@ -279,6 +290,6 @@
       "trigger_sgt": "2026-12-28 15:40"
     }
   ],
-  "verified_winners_count": 10,
+  "verified_winners_count": 11,
   "version": "U10-R4DelayedProof-v1.0"
 }
