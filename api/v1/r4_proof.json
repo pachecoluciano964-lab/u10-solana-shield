@@ -1,7 +1,7 @@
 {
   "delay_policy_min": 30,
   "full_denominator": {
-    "hit_1_5x": 9,
+    "hit_1_5x": 10,
     "hit_2x": 7,
     "hit_2x_rate_pct": 38.9,
     "hit_3x": 1,
@@ -13,7 +13,7 @@
   "recent_alerts": [
     {
       "mint": "kYviW4zcJdkZ4ChbCurxr1aZPKCtSgWwLgqceqjpump",
-      "peak_x": 1.45,
+      "peak_x": 1.66,
       "src_label": "R4大市值观察",
       "symbol": "AINN",
       "trigger_liq_usd": 55276.5,
@@ -158,7 +158,7 @@
   ],
   "total_published_to_s0": 6,
   "tracked_active_count": 18,
-  "updated_sgt": "2026-12-30 18:13",
+  "updated_sgt": "2026-12-30 18:38",
   "verified_winners": [
     {
       "ave_url": "https://ave.ai/token/5pbdDuWqwkYP162YLAL8zfyx1vRh72teC7jXeccEpump-solana",

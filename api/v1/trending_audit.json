@@ -1,6 +1,6 @@
 {
   "schema": "u10.trending_solana_audit.v1",
-  "updated_sgt": "2026-12-30 18:38",
+  "updated_sgt": "2026-12-30 19:03",
   "count": 18,
   "portal_url": "https://pachecoluciano964-lab.github.io/u10-solana-shield/",
   "bot_url": "https://t.me/u10_shield_bot",
@@ -12,16 +12,16 @@
       "mint": "GGUBQzLJSHoKnWj8bTQFTG5cHKS8EM5DD8GjB1rzpump",
       "slug": "trend-claudinator-ggubqz",
       "dex_id": "pumpswap",
-      "price_usd": "0.0005442",
-      "vol24h_usd": 2061700.41,
-      "vol1h_usd": 156965.14,
-      "liq_usd": 73925.33,
-      "fdv_usd": 542214.0,
-      "fdv_liq_ratio": 7.3,
-      "chg_24h_pct": 1295.0,
-      "chg_1h_pct": 8.0,
-      "buys_24h": 67316,
-      "sells_24h": 37026,
+      "price_usd": "0.0003780",
+      "vol24h_usd": 2115015.29,
+      "vol1h_usd": 183444.76,
+      "liq_usd": 61594.17,
+      "fdv_usd": 376586.0,
+      "fdv_liq_ratio": 6.1,
+      "chg_24h_pct": 869.0,
+      "chg_1h_pct": -10.7,
+      "buys_24h": 70356,
+      "sells_24h": 38177,
       "boost_amount": 500,
       "rugcheck_score_norm": 1,
       "rugcheck_dangers": [],
@@ -37,10 +37,10 @@
       "verdict_zh": "相对干净",
       "verdict_emoji": "🟢",
       "flags_en": [
-        "Deep liquidity ($73.9K) & no critical RugCheck danger"
+        "Deep liquidity ($61.6K) & no critical RugCheck danger"
       ],
       "flags_zh": [
-        "池深$73.9K·暂未见严重Rug高危项"
+        "池深$61.6K·暂未见严重Rug高危项"
       ],
       "audit_url": "https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-claudinator-ggubqz.html",
       "bot_scan_url": "https://t.me/u10_shield_bot?start=ca_GGUBQzLJSHoKnWj8bTQFTG5cHKS8EM5DD8GjB1rzpump",
@@ -48,7 +48,7 @@
       "pump_url": "https://pump.fun/coin/GGUBQzLJSHoKnWj8bTQFTG5cHKS8EM5DD8GjB1rzpump",
       "solscan_url": "https://solscan.io/token/GGUBQzLJSHoKnWj8bTQFTG5cHKS8EM5DD8GjB1rzpump",
       "dex_url": "https://dexscreener.com/solana/8henqqoagxj3g9wgx1dgpb5x6yxpdyfzjk3nfzq2giym",
-      "updated_sgt": "2026-12-30 18:38"
+      "updated_sgt": "2026-12-30 19:03"
     },
     {
       "symbol": "MAX",
@@ -56,16 +56,16 @@
       "mint": "DBnPnstQcwkPc4GHu3attE75SpTPq1wR87dvJhcTpump",
       "slug": "trend-max-dbnpns",
       "dex_id": "pumpswap",
-      "price_usd": "0.000001427",
-      "vol24h_usd": 1927960.93,
-      "vol1h_usd": 0.0,
-      "liq_usd": 1624.75,
-      "fdv_usd": 1422.0,
+      "price_usd": "0.000001420",
+      "vol24h_usd": 1927961.01,
+      "vol1h_usd": 0.07,
+      "liq_usd": 1615.84,
+      "fdv_usd": 1415.0,
       "fdv_liq_ratio": 0.9,
       "chg_24h_pct": -98.3,
-      "chg_1h_pct": 0.0,
+      "chg_1h_pct": -0.6,
       "buys_24h": 80603,
-      "sells_24h": 47781,
+      "sells_24h": 47782,
       "boost_amount": 100,
       "rugcheck_score_norm": 40,
       "rugcheck_dangers": [
@@ -100,7 +100,7 @@
       "pump_url": "https://pump.fun/coin/DBnPnstQcwkPc4GHu3attE75SpTPq1wR87dvJhcTpump",
       "solscan_url": "https://solscan.io/token/DBnPnstQcwkPc4GHu3attE75SpTPq1wR87dvJhcTpump",
       "dex_url": "https://dexscreener.com/solana/arfbfr7yg9xmezwryjzrnsdhbwcrczlfixxx5vhi2cpm",
-      "updated_sgt": "2026-12-30 18:38"
+      "updated_sgt": "2026-12-30 19:03"
     },
     {
       "symbol": "QZEC",
@@ -150,7 +150,7 @@
       "pump_url": "https://pump.fun/coin/7SzhLVgRiohmfYVAjJFPBB2btXDnti1Dd6NTmH1mpump",
       "solscan_url": "https://solscan.io/token/7SzhLVgRiohmfYVAjJFPBB2btXDnti1Dd6NTmH1mpump",
       "dex_url": "https://dexscreener.com/solana/7hgxjx98f8jftsdxdepxwgjbshbyvwymrmejhcvaxmot",
-      "updated_sgt": "2026-12-30 18:38"
+      "updated_sgt": "2026-12-30 19:03"
     },
     {
       "symbol": "2027",
@@ -158,16 +158,16 @@
       "mint": "GUXxtLxzx4WDJjgJA2mtJayJdvADUudVrqHahTmkpump",
       "slug": "trend-2027-guxxtl",
       "dex_id": "pumpswap",
-      "price_usd": "0.000001527",
-      "vol24h_usd": 1432916.57,
-      "vol1h_usd": 90.95,
-      "liq_usd": 1698.47,
-      "fdv_usd": 1518.0,
+      "price_usd": "0.000001496",
+      "vol24h_usd": 1432927.05,
+      "vol1h_usd": 40.77,
+      "liq_usd": 1671.74,
+      "fdv_usd": 1488.0,
       "fdv_liq_ratio": 0.9,
-      "chg_24h_pct": -97.7,
-      "chg_1h_pct": -2.9,
-      "buys_24h": 128477,
-      "sells_24h": 31556,
+      "chg_24h_pct": -97.8,
+      "chg_1h_pct": -2.5,
+      "buys_24h": 128478,
+      "sells_24h": 31558,
       "boost_amount": 100,
       "rugcheck_score_norm": 32,
       "rugcheck_dangers": [
@@ -200,7 +200,7 @@
       "pump_url": "https://pump.fun/coin/GUXxtLxzx4WDJjgJA2mtJayJdvADUudVrqHahTmkpump",
       "solscan_url": "https://solscan.io/token/GUXxtLxzx4WDJjgJA2mtJayJdvADUudVrqHahTmkpump",
       "dex_url": "https://dexscreener.com/solana/g9shs1uvujr2vhwg16nharpmv1hsxmcf9f2jn2zdbgde",
-      "updated_sgt": "2026-12-30 18:38"
+      "updated_sgt": "2026-12-30 19:03"
     },
     {
       "symbol": "QUINNIE",
@@ -208,16 +208,16 @@
       "mint": "BTRjU8Z8cAxaWgeC9j2wbFtZMJ1eBcmFDXAjwmXqpump",
       "slug": "trend-quinnie-btrju8",
       "dex_id": "pumpswap",
-      "price_usd": "0.0002125",
-      "vol24h_usd": 706092.56,
-      "vol1h_usd": 27582.63,
-      "liq_usd": 30774.38,
-      "fdv_usd": 210280.0,
-      "fdv_liq_ratio": 6.8,
-      "chg_24h_pct": 489.0,
-      "chg_1h_pct": 10.9,
-      "buys_24h": 4224,
-      "sells_24h": 4283,
+      "price_usd": "0.0001994",
+      "vol24h_usd": 716665.46,
+      "vol1h_usd": 25995.78,
+      "liq_usd": 29898.65,
+      "fdv_usd": 197380.0,
+      "fdv_liq_ratio": 6.6,
+      "chg_24h_pct": 453.0,
+      "chg_1h_pct": 4.0,
+      "buys_24h": 4347,
+      "sells_24h": 4404,
       "boost_amount": 100,
       "rugcheck_score_norm": 1,
       "rugcheck_dangers": [],
@@ -227,16 +227,16 @@
       "organic_buy_pct": null,
       "wash_vol_pct": null,
       "dev_mints": null,
-      "risk_score": 12,
+      "risk_score": 24,
       "verdict_code": "CLEANER",
       "verdict_en": "CLEANER POOL",
       "verdict_zh": "相对干净",
       "verdict_emoji": "🟢",
       "flags_en": [
-        "Deep liquidity ($30.8K) & no critical RugCheck danger"
+        "Moderate-Low Liquidity ($29.9K)"
       ],
       "flags_zh": [
-        "池深$30.8K·暂未见严重Rug高危项"
+        "池深偏薄($29.9K)"
       ],
       "audit_url": "https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-quinnie-btrju8.html",
       "bot_scan_url": "https://t.me/u10_shield_bot?start=ca_BTRjU8Z8cAxaWgeC9j2wbFtZMJ1eBcmFDXAjwmXqpump",
@@ -244,7 +244,7 @@
       "pump_url": "https://pump.fun/coin/BTRjU8Z8cAxaWgeC9j2wbFtZMJ1eBcmFDXAjwmXqpump",
       "solscan_url": "https://solscan.io/token/BTRjU8Z8cAxaWgeC9j2wbFtZMJ1eBcmFDXAjwmXqpump",
       "dex_url": "https://dexscreener.com/solana/eqfvjhtrrzkcvqxcjxkyniucazn1tuthbnzzpjjrpaz6",
-      "updated_sgt": "2026-12-30 18:38"
+      "updated_sgt": "2026-12-30 19:03"
     },
     {
       "symbol": "WOFL",
@@ -252,16 +252,16 @@
       "mint": "EhxwYnkgFB5aJcU7xeR9toJk9tk8PGKSSzpA96UgiFhX",
       "slug": "trend-wofl-ehxwyn",
       "dex_id": "raydium",
-      "price_usd": "0.0002365",
-      "vol24h_usd": 692401.49,
-      "vol1h_usd": 17805.42,
-      "liq_usd": 34868.86,
-      "fdv_usd": 236547.0,
-      "fdv_liq_ratio": 6.8,
-      "chg_24h_pct": 673.0,
-      "chg_1h_pct": -6.1,
-      "buys_24h": 5202,
-      "sells_24h": 5046,
+      "price_usd": "0.0002184",
+      "vol24h_usd": 695548.76,
+      "vol1h_usd": 6307.42,
+      "liq_usd": 33556.73,
+      "fdv_usd": 218439.0,
+      "fdv_liq_ratio": 6.5,
+      "chg_24h_pct": 614.0,
+      "chg_1h_pct": -8.7,
+      "buys_24h": 5237,
+      "sells_24h": 5065,
       "boost_amount": 100,
       "rugcheck_score_norm": 1,
       "rugcheck_dangers": [],
@@ -277,10 +277,10 @@
       "verdict_zh": "相对干净",
       "verdict_emoji": "🟢",
       "flags_en": [
-        "Deep liquidity ($34.9K) & no critical RugCheck danger"
+        "Deep liquidity ($33.6K) & no critical RugCheck danger"
       ],
       "flags_zh": [
-        "池深$34.9K·暂未见严重Rug高危项"
+        "池深$33.6K·暂未见严重Rug高危项"
       ],
       "audit_url": "https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-wofl-ehxwyn.html",
       "bot_scan_url": "https://t.me/u10_shield_bot?start=ca_EhxwYnkgFB5aJcU7xeR9toJk9tk8PGKSSzpA96UgiFhX",
@@ -288,7 +288,7 @@
       "pump_url": "https://pump.fun/coin/EhxwYnkgFB5aJcU7xeR9toJk9tk8PGKSSzpA96UgiFhX",
       "solscan_url": "https://solscan.io/token/EhxwYnkgFB5aJcU7xeR9toJk9tk8PGKSSzpA96UgiFhX",
       "dex_url": "https://dexscreener.com/solana/dfvc4dg3wqbkntwearrvfznckqxjhwun55cyscbfw3ot",
-      "updated_sgt": "2026-12-30 18:38"
+      "updated_sgt": "2026-12-30 19:03"
     },
     {
       "symbol": "7M",
@@ -296,16 +296,16 @@
       "mint": "6f4cHAj5UuhP4fFsghWGZXVsSLumaU51np2kHjGXpump",
       "slug": "trend-7m-6f4cha",
       "dex_id": "pumpswap",
-      "price_usd": "0.00001120",
-      "vol24h_usd": 489804.9,
-      "vol1h_usd": 1220.77,
-      "liq_usd": 6240.75,
-      "fdv_usd": 10744.0,
+      "price_usd": "0.00001160",
+      "vol24h_usd": 490251.9,
+      "vol1h_usd": 915.63,
+      "liq_usd": 6386.64,
+      "fdv_usd": 11124.0,
       "fdv_liq_ratio": 1.7,
-      "chg_24h_pct": -55.8,
-      "chg_1h_pct": 1.1,
-      "buys_24h": 10423,
-      "sells_24h": 10507,
+      "chg_24h_pct": -54.2,
+      "chg_1h_pct": 1.4,
+      "buys_24h": 10445,
+      "sells_24h": 10519,
       "boost_amount": 100,
       "rugcheck_score_norm": 79,
       "rugcheck_dangers": [
@@ -329,16 +329,16 @@
         "Bot Holders 40% (Cabal Risk)",
         "Serial Dev (1193 Mints)",
         "RugCheck Danger: Creator history of rugged tokens",
-        "Thin Liquidity ($6.2K)",
-        "Sharp 24h Drawdown (-56%)"
+        "Thin Liquidity ($6.4K)",
+        "Sharp 24h Drawdown (-54%)"
       ],
       "flags_zh": [
         "命中10U黑榜(毕业腰斩)",
         "Bot持币40%(高危控盘)",
         "流水线连发1193币",
         "RugCheck高危项(1项)",
-        "浅池高滑点($6.2K)",
-        "24h暴跌(-56%)"
+        "浅池高滑点($6.4K)",
+        "24h暴跌(-54%)"
       ],
       "audit_url": "https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-7m-6f4cha.html",
       "bot_scan_url": "https://t.me/u10_shield_bot?start=ca_6f4cHAj5UuhP4fFsghWGZXVsSLumaU51np2kHjGXpump",
@@ -346,7 +346,7 @@
       "pump_url": "https://pump.fun/coin/6f4cHAj5UuhP4fFsghWGZXVsSLumaU51np2kHjGXpump",
       "solscan_url": "https://solscan.io/token/6f4cHAj5UuhP4fFsghWGZXVsSLumaU51np2kHjGXpump",
       "dex_url": "https://dexscreener.com/solana/gwyhfuxdp69fjdbqdtnuamyruv8wdoa26nvnbncvnut",
-      "updated_sgt": "2026-12-30 18:38"
+      "updated_sgt": "2026-12-30 19:03"
     },
     {
       "symbol": "FIDEL",
@@ -354,16 +354,16 @@
       "mint": "4DQuaTikwvKPQVm6rnsAz6WuccXS6tLgdhsyNguupump",
       "slug": "trend-fidel-4dquat",
       "dex_id": "pumpswap",
-      "price_usd": "0.0001021",
-      "vol24h_usd": 473951.55,
-      "vol1h_usd": 11905.62,
-      "liq_usd": 24440.26,
-      "fdv_usd": 97067.0,
-      "fdv_liq_ratio": 4.0,
-      "chg_24h_pct": -52.8,
-      "chg_1h_pct": -28.4,
-      "buys_24h": 7914,
-      "sells_24h": 6457,
+      "price_usd": "0.0001121",
+      "vol24h_usd": 465657.26,
+      "vol1h_usd": 6397.1,
+      "liq_usd": 25749.27,
+      "fdv_usd": 106586.0,
+      "fdv_liq_ratio": 4.1,
+      "chg_24h_pct": -46.9,
+      "chg_1h_pct": -1.9,
+      "buys_24h": 7848,
+      "sells_24h": 6324,
       "boost_amount": 100,
       "rugcheck_score_norm": 1,
       "rugcheck_dangers": [],
@@ -379,12 +379,12 @@
       "verdict_zh": "谨慎观察",
       "verdict_emoji": "🟡",
       "flags_en": [
-        "Moderate-Low Liquidity ($24.4K)",
-        "Sharp 24h Drawdown (-53%)"
+        "Moderate-Low Liquidity ($25.7K)",
+        "Sharp 24h Drawdown (-47%)"
       ],
       "flags_zh": [
-        "池深偏薄($24.4K)",
-        "24h暴跌(-53%)"
+        "池深偏薄($25.7K)",
+        "24h暴跌(-47%)"
       ],
       "audit_url": "https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-fidel-4dquat.html",
       "bot_scan_url": "https://t.me/u10_shield_bot?start=ca_4DQuaTikwvKPQVm6rnsAz6WuccXS6tLgdhsyNguupump",
@@ -392,7 +392,7 @@
       "pump_url": "https://pump.fun/coin/4DQuaTikwvKPQVm6rnsAz6WuccXS6tLgdhsyNguupump",
       "solscan_url": "https://solscan.io/token/4DQuaTikwvKPQVm6rnsAz6WuccXS6tLgdhsyNguupump",
       "dex_url": "https://dexscreener.com/solana/yrbx4c9hthd3balkdlwofu8udg12jjkgqx79e5fkp79",
-      "updated_sgt": "2026-12-30 18:38"
+      "updated_sgt": "2026-12-30 19:03"
     },
     {
       "symbol": "USEDGTR",
@@ -400,16 +400,16 @@
       "mint": "DKBEScwn2op1k1PvLH8ZdMGdE5awUmNcmxy2WLCNpump",
       "slug": "trend-usedgtr-dkbesc",
       "dex_id": "pumpswap",
-      "price_usd": "0.000001272",
-      "vol24h_usd": 403645.75,
-      "vol1h_usd": 21.79,
-      "liq_usd": 1363.07,
-      "fdv_usd": 1228.0,
+      "price_usd": "0.000001250",
+      "vol24h_usd": 403645.83,
+      "vol1h_usd": 9.34,
+      "liq_usd": 1342.09,
+      "fdv_usd": 1206.0,
       "fdv_liq_ratio": 0.9,
-      "chg_24h_pct": -95.0,
-      "chg_1h_pct": 2.9,
+      "chg_24h_pct": -95.1,
+      "chg_1h_pct": 1.7,
       "buys_24h": 16583,
-      "sells_24h": 9705,
+      "sells_24h": 9706,
       "boost_amount": 0,
       "rugcheck_score_norm": 33,
       "rugcheck_dangers": [
@@ -429,13 +429,13 @@
       "flags_en": [
         "99% Wash Vol (Only 1.0% Organic)",
         "RugCheck Danger: Low Liquidity",
-        "Thin Liquidity ($1.4K)",
+        "Thin Liquidity ($1.3K)",
         "Sharp 24h Drawdown (-95%)"
       ],
       "flags_zh": [
         "99%对倒刷量(真买仅1.0%)",
         "RugCheck高危项(1项)",
-        "浅池高滑点($1.4K)",
+        "浅池高滑点($1.3K)",
         "24h暴跌(-95%)"
       ],
       "audit_url": "https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-usedgtr-dkbesc.html",
@@ -444,7 +444,7 @@
       "pump_url": "https://pump.fun/coin/DKBEScwn2op1k1PvLH8ZdMGdE5awUmNcmxy2WLCNpump",
       "solscan_url": "https://solscan.io/token/DKBEScwn2op1k1PvLH8ZdMGdE5awUmNcmxy2WLCNpump",
       "dex_url": "https://dexscreener.com/solana/4edzd6sqfpewtj26hrzgsgc7arno8qhacpsxjhqjwawr",
-      "updated_sgt": "2026-12-30 18:38"
+      "updated_sgt": "2026-12-30 19:03"
     },
     {
       "symbol": "WIFYEAR",
@@ -452,16 +452,16 @@
       "mint": "6RkMyTetkeGkb4XQEYgVbKViq9x9C4MyW46gRngPpump",
       "slug": "trend-wifyear-6rkmyt",
       "dex_id": "pumpswap",
-      "price_usd": "0.000002533",
-      "vol24h_usd": 397487.99,
-      "vol1h_usd": 0.12,
-      "liq_usd": 2336.79,
-      "fdv_usd": 2503.0,
+      "price_usd": "0.000002538",
+      "vol24h_usd": 397488.02,
+      "vol1h_usd": 0.03,
+      "liq_usd": 2341.29,
+      "fdv_usd": 2508.0,
       "fdv_liq_ratio": 1.1,
       "chg_24h_pct": -90.2,
-      "chg_1h_pct": -0.5,
+      "chg_1h_pct": 0.2,
       "buys_24h": 3399,
-      "sells_24h": 3432,
+      "sells_24h": 3433,
       "boost_amount": 200,
       "rugcheck_score_norm": 53,
       "rugcheck_dangers": [
@@ -497,7 +497,7 @@
       "pump_url": "https://pump.fun/coin/6RkMyTetkeGkb4XQEYgVbKViq9x9C4MyW46gRngPpump",
       "solscan_url": "https://solscan.io/token/6RkMyTetkeGkb4XQEYgVbKViq9x9C4MyW46gRngPpump",
       "dex_url": "https://dexscreener.com/solana/22fyw2rf9wjbzwmjr3xtxqvf1degfd5aupwiuwxf7jrq",
-      "updated_sgt": "2026-12-30 18:38"
+      "updated_sgt": "2026-12-30 19:03"
     },
     {
       "symbol": "DRIPNODE",
@@ -505,16 +505,16 @@
       "mint": "5QzSz4Cwxe3jfQ2r5hdo9GKVsaXX5m45TUhoXnj5pump",
       "slug": "trend-dripnode-5qzsz4",
       "dex_id": "pumpswap",
-      "price_usd": "0.000001381",
-      "vol24h_usd": 396857.12,
-      "vol1h_usd": 0.0,
-      "liq_usd": 1469.02,
-      "fdv_usd": 1334.0,
+      "price_usd": "0.000001373",
+      "vol24h_usd": 396860.11,
+      "vol1h_usd": 2.99,
+      "liq_usd": 1460.83,
+      "fdv_usd": 1326.0,
       "fdv_liq_ratio": 0.9,
       "chg_24h_pct": -94.4,
-      "chg_1h_pct": 0.0,
+      "chg_1h_pct": -0.6,
       "buys_24h": 8807,
-      "sells_24h": 7797,
+      "sells_24h": 7798,
       "boost_amount": 30,
       "rugcheck_score_norm": 33,
       "rugcheck_dangers": [
@@ -551,7 +551,7 @@
       "pump_url": "https://pump.fun/coin/5QzSz4Cwxe3jfQ2r5hdo9GKVsaXX5m45TUhoXnj5pump",
       "solscan_url": "https://solscan.io/token/5QzSz4Cwxe3jfQ2r5hdo9GKVsaXX5m45TUhoXnj5pump",
       "dex_url": "https://dexscreener.com/solana/gffua77yp1nnprb5ynaimezflhucqrvimmmwmfazwdz5",
-      "updated_sgt": "2026-12-30 18:38"
+      "updated_sgt": "2026-12-30 19:03"
     },
     {
       "symbol": "RUSH",
@@ -559,18 +559,18 @@
       "mint": "HzJ7t8a6JRqsQGm4MGAFi1uMVZ7UsiqQ5gYsTriXpump",
       "slug": "trend-rush-hzj7t8",
       "dex_id": "pumpswap",
-      "price_usd": "0.000003298",
-      "vol24h_usd": 275322.59,
-      "vol1h_usd": 3405.38,
-      "liq_usd": 2828.11,
-      "fdv_usd": 3196.0,
-      "fdv_liq_ratio": 1.1,
-      "chg_24h_pct": -86.8,
-      "chg_1h_pct": -51.7,
-      "buys_24h": 5535,
-      "sells_24h": 5214,
+      "price_usd": "0.000004709",
+      "vol24h_usd": 275857.95,
+      "vol1h_usd": 1080.26,
+      "liq_usd": 3597.87,
+      "fdv_usd": 4564.0,
+      "fdv_liq_ratio": 1.3,
+      "chg_24h_pct": -81.1,
+      "chg_1h_pct": 38.3,
+      "buys_24h": 5560,
+      "sells_24h": 5231,
       "boost_amount": 0,
-      "rugcheck_score_norm": 38,
+      "rugcheck_score_norm": 37,
       "rugcheck_dangers": [
         "Low Liquidity"
       ],
@@ -579,8 +579,8 @@
       ],
       "local_toxic_hit": true,
       "bot_pct": 55.3,
-      "organic_buy_pct": 0.8,
-      "wash_vol_pct": 99.2,
+      "organic_buy_pct": null,
+      "wash_vol_pct": null,
       "dev_mints": 1,
       "risk_score": 98,
       "verdict_code": "HIGH_RISK",
@@ -591,15 +591,15 @@
         "Flagged by 10U Live Anti-Rug Blacklist",
         "Bot Holders 55% (Cabal Risk)",
         "RugCheck Danger: Low Liquidity",
-        "Thin Liquidity ($2.8K)",
-        "Sharp 24h Drawdown (-87%)"
+        "Thin Liquidity ($3.6K)",
+        "Sharp 24h Drawdown (-81%)"
       ],
       "flags_zh": [
         "命中10U黑榜(毕业腰斩)",
         "Bot持币55%(高危控盘)",
         "RugCheck高危项(1项)",
-        "浅池高滑点($2.8K)",
-        "24h暴跌(-87%)"
+        "浅池高滑点($3.6K)",
+        "24h暴跌(-81%)"
       ],
       "audit_url": "https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-rush-hzj7t8.html",
       "bot_scan_url": "https://t.me/u10_shield_bot?start=ca_HzJ7t8a6JRqsQGm4MGAFi1uMVZ7UsiqQ5gYsTriXpump",
@@ -607,7 +607,7 @@
       "pump_url": "https://pump.fun/coin/HzJ7t8a6JRqsQGm4MGAFi1uMVZ7UsiqQ5gYsTriXpump",
       "solscan_url": "https://solscan.io/token/HzJ7t8a6JRqsQGm4MGAFi1uMVZ7UsiqQ5gYsTriXpump",
       "dex_url": "https://dexscreener.com/solana/4wwmmg4lzzsnwl51xranpelr1rejbd5ycjk4wgmtnjak",
-      "updated_sgt": "2026-12-30 18:38"
+      "updated_sgt": "2026-12-30 19:03"
     },
     {
       "symbol": "WORTHLESS",
@@ -615,24 +615,24 @@
       "mint": "9jW23gDKP1SD77bcymbp9eYiea16fvSCDS1AWQyipump",
       "slug": "trend-worthless-9jw23g",
       "dex_id": "pumpswap",
-      "price_usd": "0.00004536",
-      "vol24h_usd": 219429.7,
-      "vol1h_usd": 37872.68,
-      "liq_usd": 13269.7,
-      "fdv_usd": 42778.0,
-      "fdv_liq_ratio": 3.2,
-      "chg_24h_pct": 80.3,
-      "chg_1h_pct": 138.0,
-      "buys_24h": 5111,
-      "sells_24h": 4531,
+      "price_usd": "0.00003682",
+      "vol24h_usd": 227752.9,
+      "vol1h_usd": 32785.99,
+      "liq_usd": 11867.21,
+      "fdv_usd": 34665.0,
+      "fdv_liq_ratio": 2.9,
+      "chg_24h_pct": 46.3,
+      "chg_1h_pct": 1.3,
+      "buys_24h": 5358,
+      "sells_24h": 4760,
       "boost_amount": 10,
       "rugcheck_score_norm": 1,
       "rugcheck_dangers": [],
       "rugcheck_warns": [],
       "local_toxic_hit": true,
       "bot_pct": 69.4,
-      "organic_buy_pct": 1.3,
-      "wash_vol_pct": 98.7,
+      "organic_buy_pct": 1.4,
+      "wash_vol_pct": 98.6,
       "dev_mints": 6641,
       "risk_score": 98,
       "verdict_code": "HIGH_RISK",
@@ -642,16 +642,16 @@
       "flags_en": [
         "Flagged by 10U Live Anti-Rug Blacklist",
         "Bot Holders 69% (Cabal Risk)",
-        "99% Wash Vol (Only 1.3% Organic)",
+        "99% Wash Vol (Only 1.4% Organic)",
         "Serial Dev (6641 Mints)",
-        "Moderate-Low Liquidity ($13.3K)"
+        "Moderate-Low Liquidity ($11.9K)"
       ],
       "flags_zh": [
         "命中10U黑榜(毕业腰斩)",
         "Bot持币69%(高危控盘)",
-        "99%对倒刷量(真买仅1.3%)",
+        "99%对倒刷量(真买仅1.4%)",
         "流水线连发6641币",
-        "池深偏薄($13.3K)"
+        "池深偏薄($11.9K)"
       ],
       "audit_url": "https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-worthless-9jw23g.html",
       "bot_scan_url": "https://t.me/u10_shield_bot?start=ca_9jW23gDKP1SD77bcymbp9eYiea16fvSCDS1AWQyipump",
@@ -659,57 +659,7 @@
       "pump_url": "https://pump.fun/coin/9jW23gDKP1SD77bcymbp9eYiea16fvSCDS1AWQyipump",
       "solscan_url": "https://solscan.io/token/9jW23gDKP1SD77bcymbp9eYiea16fvSCDS1AWQyipump",
       "dex_url": "https://dexscreener.com/solana/eqeusehwzr1htl3qx1kxk6zy9de7umz7u5canqmxwkgd",
-      "updated_sgt": "2026-12-30 18:38"
-    },
-    {
-      "symbol": "DITTMANN",
-      "name": "Dittmann Coin",
-      "mint": "XB4QxhQ9ZtkqGKQfTJYbHUMEqZNuEh3wzEdnRBbpump",
-      "slug": "trend-dittmann-xb4qxh",
-      "dex_id": "pumpswap",
-      "price_usd": "0.000001713",
-      "vol24h_usd": 191186.61,
-      "vol1h_usd": 189.15,
-      "liq_usd": 1708.76,
-      "fdv_usd": 1689.0,
-      "fdv_liq_ratio": 1.0,
-      "chg_24h_pct": -92.9,
-      "chg_1h_pct": -17.9,
-      "buys_24h": 2230,
-      "sells_24h": 2126,
-      "boost_amount": 0,
-      "rugcheck_score_norm": 32,
-      "rugcheck_dangers": [
-        "Low Liquidity"
-      ],
-      "rugcheck_warns": [],
-      "local_toxic_hit": false,
-      "bot_pct": null,
-      "organic_buy_pct": null,
-      "wash_vol_pct": null,
-      "dev_mints": null,
-      "risk_score": 80,
-      "verdict_code": "HIGH_RISK",
-      "verdict_en": "HIGH RISK",
-      "verdict_zh": "高危警惕",
-      "verdict_emoji": "🔴",
-      "flags_en": [
-        "RugCheck Danger: Low Liquidity",
-        "Thin Liquidity ($1.7K)",
-        "Sharp 24h Drawdown (-93%)"
-      ],
-      "flags_zh": [
-        "RugCheck高危项(1项)",
-        "浅池高滑点($1.7K)",
-        "24h暴跌(-93%)"
-      ],
-      "audit_url": "https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-dittmann-xb4qxh.html",
-      "bot_scan_url": "https://t.me/u10_shield_bot?start=ca_XB4QxhQ9ZtkqGKQfTJYbHUMEqZNuEh3wzEdnRBbpump",
-      "ave_url": "https://ave.ai/token/XB4QxhQ9ZtkqGKQfTJYbHUMEqZNuEh3wzEdnRBbpump-solana",
-      "pump_url": "https://pump.fun/coin/XB4QxhQ9ZtkqGKQfTJYbHUMEqZNuEh3wzEdnRBbpump",
-      "solscan_url": "https://solscan.io/token/XB4QxhQ9ZtkqGKQfTJYbHUMEqZNuEh3wzEdnRBbpump",
-      "dex_url": "https://dexscreener.com/solana/hpcdf6k4ynn96poqn5elfkdhgfy3arirnylzxzxh5o6w",
-      "updated_sgt": "2026-12-30 18:38"
+      "updated_sgt": "2026-12-30 19:03"
     },
     {
       "symbol": "VERITY",
@@ -717,24 +667,24 @@
       "mint": "6ztN42qMWvG2mPs3mgYY8RTBKGUgLkMbSzWnuPeApump",
       "slug": "trend-verity-6ztn42",
       "dex_id": "pumpswap",
-      "price_usd": "0.0001174",
-      "vol24h_usd": 175692.74,
-      "vol1h_usd": 93288.98,
-      "liq_usd": 21962.46,
-      "fdv_usd": 112622.0,
-      "fdv_liq_ratio": 5.1,
-      "chg_24h_pct": 363.0,
-      "chg_1h_pct": 172.0,
-      "buys_24h": 3110,
-      "sells_24h": 2695,
+      "price_usd": "0.0001045",
+      "vol24h_usd": 220502.19,
+      "vol1h_usd": 116103.59,
+      "liq_usd": 20657.47,
+      "fdv_usd": 100295.0,
+      "fdv_liq_ratio": 4.9,
+      "chg_24h_pct": 313.0,
+      "chg_1h_pct": 236.0,
+      "buys_24h": 3871,
+      "sells_24h": 3556,
       "boost_amount": 0,
       "rugcheck_score_norm": 1,
       "rugcheck_dangers": [],
       "rugcheck_warns": [],
       "local_toxic_hit": true,
       "bot_pct": 66.9,
-      "organic_buy_pct": 4.4,
-      "wash_vol_pct": 95.6,
+      "organic_buy_pct": 3.6,
+      "wash_vol_pct": 96.4,
       "dev_mints": 643,
       "risk_score": 98,
       "verdict_code": "HIGH_RISK",
@@ -744,16 +694,16 @@
       "flags_en": [
         "Flagged by 10U Live Anti-Rug Blacklist",
         "Bot Holders 67% (Cabal Risk)",
-        "96% Wash Vol (Only 4.4% Organic)",
+        "96% Wash Vol (Only 3.6% Organic)",
         "Serial Dev (643 Mints)",
-        "Moderate-Low Liquidity ($22.0K)"
+        "Moderate-Low Liquidity ($20.7K)"
       ],
       "flags_zh": [
         "命中10U黑榜(高点腰斩)",
         "Bot持币67%(高危控盘)",
-        "96%对倒刷量(真买仅4.4%)",
+        "96%对倒刷量(真买仅3.6%)",
         "流水线连发643币",
-        "池深偏薄($22.0K)"
+        "池深偏薄($20.7K)"
       ],
       "audit_url": "https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-verity-6ztn42.html",
       "bot_scan_url": "https://t.me/u10_shield_bot?start=ca_6ztN42qMWvG2mPs3mgYY8RTBKGUgLkMbSzWnuPeApump",
@@ -761,7 +711,7 @@
       "pump_url": "https://pump.fun/coin/6ztN42qMWvG2mPs3mgYY8RTBKGUgLkMbSzWnuPeApump",
       "solscan_url": "https://solscan.io/token/6ztN42qMWvG2mPs3mgYY8RTBKGUgLkMbSzWnuPeApump",
       "dex_url": "https://dexscreener.com/solana/9l4x59rnhrdab7ee75m62hchd8gdpqf2nvggjqf2spy9",
-      "updated_sgt": "2026-12-30 18:38"
+      "updated_sgt": "2026-12-30 19:03"
     },
     {
       "symbol": "2028",
@@ -769,16 +719,16 @@
       "mint": "9V8w3VDRwhXVQNdBYfWanrUcZ5oGYMZ1T1KfhJsgpump",
       "slug": "trend-2028-9v8w3v",
       "dex_id": "pumpswap",
-      "price_usd": "0.000009060",
-      "vol24h_usd": 146762.57,
-      "vol1h_usd": 39.25,
-      "liq_usd": 5042.0,
-      "fdv_usd": 8939.0,
+      "price_usd": "0.000008337",
+      "vol24h_usd": 146805.82,
+      "vol1h_usd": 81.73,
+      "liq_usd": 4666.84,
+      "fdv_usd": 8226.0,
       "fdv_liq_ratio": 1.8,
-      "chg_24h_pct": -53.8,
-      "chg_1h_pct": 0.9,
-      "buys_24h": 1601,
-      "sells_24h": 1506,
+      "chg_24h_pct": -57.4,
+      "chg_1h_pct": -14.9,
+      "buys_24h": 1603,
+      "sells_24h": 1508,
       "boost_amount": 100,
       "rugcheck_score_norm": 77,
       "rugcheck_dangers": [
@@ -803,13 +753,13 @@
       "verdict_emoji": "🔴",
       "flags_en": [
         "RugCheck Danger: Creator history of rugged tokens",
-        "Thin Liquidity ($5.0K)",
-        "Sharp 24h Drawdown (-54%)"
+        "Thin Liquidity ($4.7K)",
+        "Sharp 24h Drawdown (-57%)"
       ],
       "flags_zh": [
         "RugCheck高危项(6项)",
-        "浅池高滑点($5.0K)",
-        "24h暴跌(-54%)"
+        "浅池高滑点($4.7K)",
+        "24h暴跌(-57%)"
       ],
       "audit_url": "https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-2028-9v8w3v.html",
       "bot_scan_url": "https://t.me/u10_shield_bot?start=ca_9V8w3VDRwhXVQNdBYfWanrUcZ5oGYMZ1T1KfhJsgpump",
@@ -817,7 +767,7 @@
       "pump_url": "https://pump.fun/coin/9V8w3VDRwhXVQNdBYfWanrUcZ5oGYMZ1T1KfhJsgpump",
       "solscan_url": "https://solscan.io/token/9V8w3VDRwhXVQNdBYfWanrUcZ5oGYMZ1T1KfhJsgpump",
       "dex_url": "https://dexscreener.com/solana/c3pqajuvdkbsdmqnwt5uy3qshqabkvqj7gt3rhkvfkau",
-      "updated_sgt": "2026-12-30 18:38"
+      "updated_sgt": "2026-12-30 19:03"
     },
     {
       "symbol": "NEBULA",
@@ -825,16 +775,16 @@
       "mint": "GpckvAwYQwhaDDiFV2T6LzMdnc8u77Z2bhYo5nopump",
       "slug": "trend-nebula-gpckva",
       "dex_id": "pumpswap",
-      "price_usd": "0.00003977",
-      "vol24h_usd": 145699.84,
-      "vol1h_usd": 1041.17,
-      "liq_usd": 12127.07,
-      "fdv_usd": 26943.0,
-      "fdv_liq_ratio": 2.2,
-      "chg_24h_pct": 57.0,
-      "chg_1h_pct": 9.4,
-      "buys_24h": 2697,
-      "sells_24h": 1906,
+      "price_usd": "0.00003409",
+      "vol24h_usd": 146620.63,
+      "vol1h_usd": 1862.9,
+      "liq_usd": 11185.36,
+      "fdv_usd": 23096.0,
+      "fdv_liq_ratio": 2.1,
+      "chg_24h_pct": 34.6,
+      "chg_1h_pct": -2.7,
+      "buys_24h": 2707,
+      "sells_24h": 1913,
       "boost_amount": 50,
       "rugcheck_score_norm": 1,
       "rugcheck_dangers": [],
@@ -850,10 +800,10 @@
       "verdict_zh": "相对干净",
       "verdict_emoji": "🟢",
       "flags_en": [
-        "Moderate-Low Liquidity ($12.1K)"
+        "Moderate-Low Liquidity ($11.2K)"
       ],
       "flags_zh": [
-        "池深偏薄($12.1K)"
+        "池深偏薄($11.2K)"
       ],
       "audit_url": "https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-nebula-gpckva.html",
       "bot_scan_url": "https://t.me/u10_shield_bot?start=ca_GpckvAwYQwhaDDiFV2T6LzMdnc8u77Z2bhYo5nopump",
@@ -861,7 +811,7 @@
       "pump_url": "https://pump.fun/coin/GpckvAwYQwhaDDiFV2T6LzMdnc8u77Z2bhYo5nopump",
       "solscan_url": "https://solscan.io/token/GpckvAwYQwhaDDiFV2T6LzMdnc8u77Z2bhYo5nopump",
       "dex_url": "https://dexscreener.com/solana/4ts8tbbwwagcskxldksthtjgnattcoqfmunxam4wswzw",
-      "updated_sgt": "2026-12-30 18:38"
+      "updated_sgt": "2026-12-30 19:03"
     },
     {
       "symbol": "DEATH",
@@ -869,15 +819,15 @@
       "mint": "HNNCGfwRFWKi8J5UjwZxdcEWr2GuW9ZWLZ1WAqe7pump",
       "slug": "trend-death-hnncgf",
       "dex_id": "pumpswap",
-      "price_usd": "0.000001565",
-      "vol24h_usd": 84000.07,
-      "vol1h_usd": 26.87,
-      "liq_usd": 1528.29,
+      "price_usd": "0.000001564",
+      "vol24h_usd": 84000.12,
+      "vol1h_usd": 24.87,
+      "liq_usd": 1527.81,
       "fdv_usd": 1503.0,
       "fdv_liq_ratio": 1.0,
       "chg_24h_pct": -93.7,
-      "chg_1h_pct": -3.5,
-      "buys_24h": 1767,
+      "chg_1h_pct": -2.7,
+      "buys_24h": 1768,
       "sells_24h": 1727,
       "boost_amount": 100,
       "rugcheck_score_norm": 79,
@@ -916,7 +866,51 @@
       "pump_url": "https://pump.fun/coin/HNNCGfwRFWKi8J5UjwZxdcEWr2GuW9ZWLZ1WAqe7pump",
       "solscan_url": "https://solscan.io/token/HNNCGfwRFWKi8J5UjwZxdcEWr2GuW9ZWLZ1WAqe7pump",
       "dex_url": "https://dexscreener.com/solana/4wqfbycbhqtrsqw9nuuny8lmiqff726wvgchqjpjpiyn",
-      "updated_sgt": "2026-12-30 18:38"
+      "updated_sgt": "2026-12-30 19:03"
+    },
+    {
+      "symbol": "LOOKSMAX",
+      "name": "looksmax.org",
+      "mint": "GPzpoXpD74E2C4CJNayuoyBqPQJEsPtdse3nhntrpump",
+      "slug": "trend-looksmax-gpzpox",
+      "dex_id": "pumpswap",
+      "price_usd": "0.0001376",
+      "vol24h_usd": 82313.51,
+      "vol1h_usd": 370.5,
+      "liq_usd": 45064.95,
+      "fdv_usd": 131468.0,
+      "fdv_liq_ratio": 2.9,
+      "chg_24h_pct": -23.5,
+      "chg_1h_pct": 2.3,
+      "buys_24h": 796,
+      "sells_24h": 717,
+      "boost_amount": 10,
+      "rugcheck_score_norm": 1,
+      "rugcheck_dangers": [],
+      "rugcheck_warns": [],
+      "local_toxic_hit": false,
+      "bot_pct": null,
+      "organic_buy_pct": null,
+      "wash_vol_pct": null,
+      "dev_mints": null,
+      "risk_score": 12,
+      "verdict_code": "CLEANER",
+      "verdict_en": "CLEANER POOL",
+      "verdict_zh": "相对干净",
+      "verdict_emoji": "🟢",
+      "flags_en": [
+        "Deep liquidity ($45.1K) & no critical RugCheck danger"
+      ],
+      "flags_zh": [
+        "池深$45.1K·暂未见严重Rug高危项"
+      ],
+      "audit_url": "https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-looksmax-gpzpox.html",
+      "bot_scan_url": "https://t.me/u10_shield_bot?start=ca_GPzpoXpD74E2C4CJNayuoyBqPQJEsPtdse3nhntrpump",
+      "ave_url": "https://ave.ai/token/GPzpoXpD74E2C4CJNayuoyBqPQJEsPtdse3nhntrpump-solana",
+      "pump_url": "https://pump.fun/coin/GPzpoXpD74E2C4CJNayuoyBqPQJEsPtdse3nhntrpump",
+      "solscan_url": "https://solscan.io/token/GPzpoXpD74E2C4CJNayuoyBqPQJEsPtdse3nhntrpump",
+      "dex_url": "https://dexscreener.com/solana/awiirvwxxrjxmdrmdzk3dbxj73zfmsqgk5pcp5zf8uw8",
+      "updated_sgt": "2026-12-30 19:03"
     }
   ]
 }
