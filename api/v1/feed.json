@@ -423,7 +423,7 @@
     "today_pnl_usd": 0,
     "total_withdrawn_usd": 0.0,
     "toxic_ant_bot_24h": 2,
-    "toxic_blocks_24h": 107,
+    "toxic_blocks_24h": 108,
     "toxic_top": [
       {
         "ave_url": "https://ave.ai/token/6g9kbPgBHdbhAx9TqKWUF2Vt11cRSMjSJy6ER3Gapump-solana",
@@ -451,8 +451,8 @@
       }
     ],
     "toxic_unique_24h": 76,
-    "updated_sgt": "2026-12-31 05:02",
-    "updated_ts": 1798664529.9,
+    "updated_sgt": "2026-12-31 05:29",
+    "updated_ts": 1798666150.0,
     "vault_locked_usd": 2.04,
     "version": "U10-V7.0",
     "vip_active_seats": 0,
@@ -581,9 +581,9 @@
         "symbol": "SPUNK"
       }
     ],
-    "total_blocks_24h": 107,
+    "total_blocks_24h": 108,
     "unique_tokens_24h": 76,
-    "updated_sgt": "2026-12-31 05:02",
+    "updated_sgt": "2026-12-31 05:29",
     "version": "U10-V7.0"
   },
   "version": "U10-V7.0"
