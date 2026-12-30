@@ -8,8 +8,8 @@
     {
       "id": "u10-toxic-2026-12-31",
       "url": "https://pachecoluciano964-lab.github.io/u10-solana-shield/toxic.html",
-      "title": "🚨 U10 Aegis V7.0 Solana 24h Blocked Toxic Pools (76 Flagged / 108 Hits)",
-      "content_text": "Live 24h Solana & Pump.fun toxic pool interceptions: 76 unique tokens (108 blocks). Test 1s Zero-Collision Rug Guard Demo in DM: https://t.me/u10_shield_bot?start=try_json",
+      "title": "🚨 U10 Aegis V7.0 Solana 24h Blocked Toxic Pools (75 Flagged / 108 Hits)",
+      "content_text": "Live 24h Solana & Pump.fun toxic pool interceptions: 75 unique tokens (108 blocks). Test 1s Zero-Collision Rug Guard Demo in DM: https://t.me/u10_shield_bot?start=try_json",
       "tags": [
         "solana",
         "pumpfun",
@@ -52,25 +52,14 @@
       ]
     },
     {
-      "id": "u10-trend-DBnPnstQcwkP",
-      "url": "https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-max-dbnpns.html",
-      "title": "🔴 Trending Solana Audit: $MAX — HIGH RISK (80/100)",
-      "content_text": "Solana CA: DBnPnstQcwkPc4GHu3attE75SpTPq1wR87dvJhcTpump. Instant <1s Telegram scan: https://t.me/u10_shield_bot?start=ca_DBnPnstQcwkPc4GHu3attE75SpTPq1wR87dvJhcTpump · Test 1s Group Guard Demo: https://t.me/u10_shield_bot?start=try_json",
+      "id": "u10-trend-BTRjU8Z8cAxa",
+      "url": "https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-quinnie-btrju8.html",
+      "title": "🟢 Trending Solana Audit: $QUINNIE — CLEANER POOL (24/100)",
+      "content_text": "Solana CA: BTRjU8Z8cAxaWgeC9j2wbFtZMJ1eBcmFDXAjwmXqpump. Instant <1s Telegram scan: https://t.me/u10_shield_bot?start=ca_BTRjU8Z8cAxaWgeC9j2wbFtZMJ1eBcmFDXAjwmXqpump · Test 1s Group Guard Demo: https://t.me/u10_shield_bot?start=try_json",
       "tags": [
         "solana",
         "audit",
-        "max"
-      ]
-    },
-    {
-      "id": "u10-trend-7SzhLVgRiohm",
-      "url": "https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-qzec-7szhlv.html",
-      "title": "🔴 Trending Solana Audit: $QZEC — HIGH RISK (80/100)",
-      "content_text": "Solana CA: 7SzhLVgRiohmfYVAjJFPBB2btXDnti1Dd6NTmH1mpump. Instant <1s Telegram scan: https://t.me/u10_shield_bot?start=ca_7SzhLVgRiohmfYVAjJFPBB2btXDnti1Dd6NTmH1mpump · Test 1s Group Guard Demo: https://t.me/u10_shield_bot?start=try_json",
-      "tags": [
-        "solana",
-        "audit",
-        "qzec"
+        "quinnie"
       ]
     },
     {
@@ -85,14 +74,25 @@
       ]
     },
     {
-      "id": "u10-trend-BTRjU8Z8cAxa",
-      "url": "https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-quinnie-btrju8.html",
-      "title": "🟢 Trending Solana Audit: $QUINNIE — CLEANER POOL (24/100)",
-      "content_text": "Solana CA: BTRjU8Z8cAxaWgeC9j2wbFtZMJ1eBcmFDXAjwmXqpump. Instant <1s Telegram scan: https://t.me/u10_shield_bot?start=ca_BTRjU8Z8cAxaWgeC9j2wbFtZMJ1eBcmFDXAjwmXqpump · Test 1s Group Guard Demo: https://t.me/u10_shield_bot?start=try_json",
+      "id": "u10-trend-6f4cHAj5UuhP",
+      "url": "https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-7m-6f4cha.html",
+      "title": "🔴 Trending Solana Audit: $7M — HIGH RISK (90/100)",
+      "content_text": "Solana CA: 6f4cHAj5UuhP4fFsghWGZXVsSLumaU51np2kHjGXpump. Instant <1s Telegram scan: https://t.me/u10_shield_bot?start=ca_6f4cHAj5UuhP4fFsghWGZXVsSLumaU51np2kHjGXpump · Test 1s Group Guard Demo: https://t.me/u10_shield_bot?start=try_json",
       "tags": [
         "solana",
         "audit",
-        "quinnie"
+        "7m"
+      ]
+    },
+    {
+      "id": "u10-trend-HXr6iwnikUyy",
+      "url": "https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-max-hxr6iw.html",
+      "title": "🔴 Trending Solana Audit: $MAX — HIGH RISK (80/100)",
+      "content_text": "Solana CA: HXr6iwnikUyytSBQHEJftyrnuAGjm79D5Qg3Hyc8pump. Instant <1s Telegram scan: https://t.me/u10_shield_bot?start=ca_HXr6iwnikUyytSBQHEJftyrnuAGjm79D5Qg3Hyc8pump · Test 1s Group Guard Demo: https://t.me/u10_shield_bot?start=try_json",
+      "tags": [
+        "solana",
+        "audit",
+        "max"
       ]
     }
   ]
