@@ -2,18 +2,18 @@
   "delay_policy_min": 30,
   "full_denominator": {
     "hit_1_5x": 10,
-    "hit_2x": 7,
-    "hit_2x_rate_pct": 38.9,
+    "hit_2x": 9,
+    "hit_2x_rate_pct": 50.0,
     "hit_3x": 1,
     "later_rugged_le_0_15x": 14,
     "max_peak_x": 4.83,
-    "median_peak_x": 1.71,
+    "median_peak_x": 2.03,
     "tracked_total": 18
   },
   "recent_alerts": [
     {
       "mint": "kYviW4zcJdkZ4ChbCurxr1aZPKCtSgWwLgqceqjpump",
-      "peak_x": 1.66,
+      "peak_x": 2.44,
       "src_label": "R4大市值观察",
       "symbol": "AINN",
       "trigger_liq_usd": 55276.5,
@@ -29,7 +29,7 @@
     },
     {
       "mint": "5cR3u3ax99cVMWmkRBGHByueAhPaLohU2La6qzuBpump",
-      "peak_x": 1.71,
+      "peak_x": 2.03,
       "src_label": "T9·T9A",
       "symbol": "ZMASK",
       "trigger_liq_usd": 8058.2,
@@ -158,8 +158,30 @@
   ],
   "total_published_to_s0": 6,
   "tracked_active_count": 18,
-  "updated_sgt": "2026-12-30 18:38",
+  "updated_sgt": "2026-12-30 19:28",
   "verified_winners": [
+    {
+      "ave_url": "https://ave.ai/token/5cR3u3ax99cVMWmkRBGHByueAhPaLohU2La6qzuBpump-solana",
+      "bot_audit_url": "https://t.me/u10_shield_bot?start=ca_5cR3u3ax99cVMWmkRBGHByueAhPaLohU2La6qzuBpump",
+      "delay_min": 647,
+      "mint": "5cR3u3ax99cVMWmkRBGHByueAhPaLohU2La6qzuBpump",
+      "peak_x": 2.03,
+      "src_label": "T9·T9A",
+      "symbol": "ZMASK",
+      "trigger_liq_usd": 8058.2,
+      "trigger_sgt": "2026-12-30 08:41"
+    },
+    {
+      "ave_url": "https://ave.ai/token/kYviW4zcJdkZ4ChbCurxr1aZPKCtSgWwLgqceqjpump-solana",
+      "bot_audit_url": "https://t.me/u10_shield_bot?start=ca_kYviW4zcJdkZ4ChbCurxr1aZPKCtSgWwLgqceqjpump",
+      "delay_min": 331,
+      "mint": "kYviW4zcJdkZ4ChbCurxr1aZPKCtSgWwLgqceqjpump",
+      "peak_x": 2.44,
+      "src_label": "R4大市值观察",
+      "symbol": "AINN",
+      "trigger_liq_usd": 55276.5,
+      "trigger_sgt": "2026-12-30 13:32"
+    },
     {
       "ave_url": "https://ave.ai/token/5pbdDuWqwkYP162YLAL8zfyx1vRh72teC7jXeccEpump-solana",
       "bot_audit_url": "https://t.me/u10_shield_bot?start=ca_5pbdDuWqwkYP162YLAL8zfyx1vRh72teC7jXeccEpump",
@@ -249,6 +271,6 @@
       "trigger_sgt": "2026-12-28 15:40"
     }
   ],
-  "verified_winners_count": 8,
+  "verified_winners_count": 10,
   "version": "U10-R4DelayedProof-v1.0"
 }
