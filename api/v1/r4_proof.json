@@ -7,13 +7,13 @@
     "hit_3x": 1,
     "later_rugged_le_0_15x": 14,
     "max_peak_x": 4.83,
-    "median_peak_x": 2.03,
+    "median_peak_x": 2.05,
     "tracked_total": 18
   },
   "recent_alerts": [
     {
       "mint": "kYviW4zcJdkZ4ChbCurxr1aZPKCtSgWwLgqceqjpump",
-      "peak_x": 2.44,
+      "peak_x": 2.78,
       "src_label": "R4大市值观察",
       "symbol": "AINN",
       "trigger_liq_usd": 55276.5,
@@ -29,7 +29,7 @@
     },
     {
       "mint": "5cR3u3ax99cVMWmkRBGHByueAhPaLohU2La6qzuBpump",
-      "peak_x": 2.03,
+      "peak_x": 2.12,
       "src_label": "T9·T9A",
       "symbol": "ZMASK",
       "trigger_liq_usd": 8058.2,
@@ -158,14 +158,14 @@
   ],
   "total_published_to_s0": 6,
   "tracked_active_count": 18,
-  "updated_sgt": "2026-12-30 19:28",
+  "updated_sgt": "2026-12-30 20:18",
   "verified_winners": [
     {
       "ave_url": "https://ave.ai/token/5cR3u3ax99cVMWmkRBGHByueAhPaLohU2La6qzuBpump-solana",
       "bot_audit_url": "https://t.me/u10_shield_bot?start=ca_5cR3u3ax99cVMWmkRBGHByueAhPaLohU2La6qzuBpump",
       "delay_min": 647,
       "mint": "5cR3u3ax99cVMWmkRBGHByueAhPaLohU2La6qzuBpump",
-      "peak_x": 2.03,
+      "peak_x": 2.12,
       "src_label": "T9·T9A",
       "symbol": "ZMASK",
       "trigger_liq_usd": 8058.2,
@@ -176,7 +176,7 @@
       "bot_audit_url": "https://t.me/u10_shield_bot?start=ca_kYviW4zcJdkZ4ChbCurxr1aZPKCtSgWwLgqceqjpump",
       "delay_min": 331,
       "mint": "kYviW4zcJdkZ4ChbCurxr1aZPKCtSgWwLgqceqjpump",
-      "peak_x": 2.44,
+      "peak_x": 2.78,
       "src_label": "R4大市值观察",
       "symbol": "AINN",
       "trigger_liq_usd": 55276.5,
