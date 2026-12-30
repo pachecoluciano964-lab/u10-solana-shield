@@ -13,7 +13,7 @@
   "recent_alerts": [
     {
       "mint": "7LpRAe2eSVZeEtJkFJafofWxBL6w5Jt8ZqSLKey8pump",
-      "peak_x": 1.25,
+      "peak_x": 1.49,
       "src_label": "R4大市值观察",
       "symbol": "MM",
       "trigger_liq_usd": 16720.6,
@@ -166,7 +166,7 @@
   ],
   "total_published_to_s0": 9,
   "tracked_active_count": 19,
-  "updated_sgt": "2026-12-31 00:03",
+  "updated_sgt": "2026-12-31 00:28",
   "verified_winners": [
     {
       "ave_url": "https://ave.ai/token/5cR3u3ax99cVMWmkRBGHByueAhPaLohU2La6qzuBpump-solana",
