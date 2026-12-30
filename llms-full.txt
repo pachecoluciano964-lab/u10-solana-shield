@@ -5,7 +5,7 @@
 ## Live Verification & Quick Entry
 - [Claim Free 24h S1 Radar Trial + /watch Rug-Exit Guard](https://t.me/u10_shield_bot?start=trial48): V4.8 Stealth-Sybil Top-20 + 1h real buy-vol audits, deep-pool radar & 10s LP-drain escape (0 card).
 - [Test 1s Zero-Collision Rug Guard Demo in DM First](https://t.me/u10_shield_bot?start=try_ai): Interactive bilingual EN/ZH rug simulation, 25% group revenue estimator & 1-tap pre-configuration.
-- [Live Web Portal & S0–S3 Pricing](https://pachecoluciano964-lab.github.io/u10-solana-shield/): Real-time 100% non-custodial Solana quant ledger (Verified 15/22 (68.2% WR · 22 Trades), 83 toxic pools / 115 hits blocked in 24h).
+- [Live Web Portal & S0–S3 Pricing](https://pachecoluciano964-lab.github.io/u10-solana-shield/): Real-time 100% non-custodial Solana quant ledger (Verified 15/22 (68.2% WR · 22 Trades), 85 toxic pools / 117 hits blocked in 24h).
 - [G4 Group Admin Partner Hub (25% Recurring USDT)](https://pachecoluciano964-lab.github.io/u10-solana-shield/partner.html): Interactive calculator, Zero-Collision Guard spec & Founding 30 perks.
 - [Seat 000 Solscan Public Wallet](https://solscan.io/account/CTXtPnkUjizVSdaC3QnvKVL69La38AE3sGKTT8LkRZiM): Independent on-chain verification for every live buy & exit.
 - [Public Telegram Proof Channel (@u10_lab)](https://t.me/u10_lab): Daily 13:00 UTC+8 toxic blacklist & 21:30 transparent ledger.
@@ -20,6 +20,7 @@
 
 ## Current 24h Blocked High-Risk Solana / Pump.fun Tokens
 
+- **$D00M** (`CUURhF4QYuhj9tQioWLfxhuFfz4fiwuET3ix6QZpump`): 安检高危 (Rug高危·Bot36%·98%刷量) — Instant re-scan: https://t.me/u10_shield_bot?start=ca_CUURhF4QYuhj9tQioWLfxhuFfz4fiwuET3ix6QZpump
 - **$speedrun** (`EdRyoQE6gP1Hy1kW1VUXi7Ghv2LUUkbcgvHjE6NFpump`): 安检高危 (Rug高危·Bot44%·发430币) — Instant re-scan: https://t.me/u10_shield_bot?start=ca_EdRyoQE6gP1Hy1kW1VUXi7Ghv2LUUkbcgvHjE6NFpump
 - **$WRS** (`A7KkUHPj4KbVimjAPbJjcY7XZwNa3mETxHEPtcTpump`): 安检高危 (Rug高危·发32币) — Instant re-scan: https://t.me/u10_shield_bot?start=ca_A7KkUHPj4KbVimjAPbJjcY7XZwNa3mETxHEPtcTpump
 - **$fomo** (`ErdGPdZuHQvAo3J6S8GzSfWhM9JpFczzdy2YZurX7SNG`): 安检高危 (Rug高危) — Instant re-scan: https://t.me/u10_shield_bot?start=ca_ErdGPdZuHQvAo3J6S8GzSfWhM9JpFczzdy2YZurX7SNG
@@ -32,9 +33,8 @@
 - **$NBA** (`FiF8he99eBR4J4W17bDKYPdtQEGcnrjXdBdrdchJpump`): 安检高危 (Rug高危) — Instant re-scan: https://t.me/u10_shield_bot?start=ca_FiF8he99eBR4J4W17bDKYPdtQEGcnrjXdBdrdchJpump
 - **$FUN** (`CiQRpJBqp852s54JJUhfzuQ1hieL6DB8euaKni2o4FUN`): 安检高危 (Rug高危) — Instant re-scan: https://t.me/u10_shield_bot?start=ca_CiQRpJBqp852s54JJUhfzuQ1hieL6DB8euaKni2o4FUN
 - **$DUSK** (`DdvoRjhSRPxiCHSWkP8Kf8PsNRTGVGckeGWe7ajLpump`): 安检高危 (Rug高危) — Instant re-scan: https://t.me/u10_shield_bot?start=ca_DdvoRjhSRPxiCHSWkP8Kf8PsNRTGVGckeGWe7ajLpump
+- **$2027** (`FXhVEjoFuVjhdhM5DkqQNcUAHuarq9CrSfiTfLPPpump`): 毕业腰斩 (高点跌72%·99%刷量) — Instant re-scan: https://t.me/u10_shield_bot?start=ca_FXhVEjoFuVjhdhM5DkqQNcUAHuarq9CrSfiTfLPPpump
 - **$Zoie** (`7mSgpkEtHZXoWrzqhex4jdCeXGNWQxo8hy1tS8N9pump`): 毕业腰斩 (高点跌73%·Bot72%·96%刷量) — Instant re-scan: https://t.me/u10_shield_bot?start=ca_7mSgpkEtHZXoWrzqhex4jdCeXGNWQxo8hy1tS8N9pump
-- **$PENGUIN** (`Cek3nCGzp74zvH45VAHxP1HU7Tfvwpm2waQaRFuPpump`): 毕业腰斩 (高点跌63%·Bot55%·97%刷量) — Instant re-scan: https://t.me/u10_shield_bot?start=ca_Cek3nCGzp74zvH45VAHxP1HU7Tfvwpm2waQaRFuPpump
-- **$TNN** (`8oYkyaGfWJA9fLf7Qp4Yhceq6PZgCgauAzzSEHuTpump`): 毕业腰斩 (高点跌83%·Bot69%) — Instant re-scan: https://t.me/u10_shield_bot?start=ca_8oYkyaGfWJA9fLf7Qp4Yhceq6PZgCgauAzzSEHuTpump
 
 ## Current Hourly Audited Trending Solana Tokens
 

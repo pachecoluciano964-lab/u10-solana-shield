@@ -13,7 +13,7 @@
   "recent_alerts": [
     {
       "mint": "kYviW4zcJdkZ4ChbCurxr1aZPKCtSgWwLgqceqjpump",
-      "peak_x": 2.78,
+      "peak_x": 2.88,
       "src_label": "R4大市值观察",
       "symbol": "AINN",
       "trigger_liq_usd": 55276.5,
@@ -158,7 +158,7 @@
   ],
   "total_published_to_s0": 6,
   "tracked_active_count": 18,
-  "updated_sgt": "2026-12-30 21:08",
+  "updated_sgt": "2026-12-30 21:33",
   "verified_winners": [
     {
       "ave_url": "https://ave.ai/token/5cR3u3ax99cVMWmkRBGHByueAhPaLohU2La6qzuBpump-solana",
@@ -176,7 +176,7 @@
       "bot_audit_url": "https://t.me/u10_shield_bot?start=ca_kYviW4zcJdkZ4ChbCurxr1aZPKCtSgWwLgqceqjpump",
       "delay_min": 331,
       "mint": "kYviW4zcJdkZ4ChbCurxr1aZPKCtSgWwLgqceqjpump",
-      "peak_x": 2.78,
+      "peak_x": 2.88,
       "src_label": "R4大市值观察",
       "symbol": "AINN",
       "trigger_liq_usd": 55276.5,
