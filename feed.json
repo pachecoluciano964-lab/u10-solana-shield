@@ -8,8 +8,8 @@
     {
       "id": "u10-toxic-2026-12-31",
       "url": "https://pachecoluciano964-lab.github.io/u10-solana-shield/toxic.html",
-      "title": "🚨 U10 Aegis V7.0 Solana 24h Blocked Toxic Pools (86 Flagged / 119 Hits)",
-      "content_text": "Live 24h Solana & Pump.fun toxic pool interceptions: 86 unique tokens (119 blocks). Test 1s Zero-Collision Rug Guard Demo in DM: https://t.me/u10_shield_bot?start=try_json",
+      "title": "🚨 U10 Aegis V7.0 Solana 24h Blocked Toxic Pools (86 Flagged / 117 Hits)",
+      "content_text": "Live 24h Solana & Pump.fun toxic pool interceptions: 86 unique tokens (117 blocks). Test 1s Zero-Collision Rug Guard Demo in DM: https://t.me/u10_shield_bot?start=try_json",
       "tags": [
         "solana",
         "pumpfun",
@@ -85,14 +85,14 @@
       ]
     },
     {
-      "id": "u10-trend-6M88dZGF3aKe",
-      "url": "https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-claude-6m88dz.html",
-      "title": "🔴 Trending Solana Audit: $CLAUDE — HIGH RISK (96/100)",
-      "content_text": "Solana CA: 6M88dZGF3aKeLAoW4THsSB8aSQkq2kT121bA6dnSpump. Instant <1s Telegram scan: https://t.me/u10_shield_bot?start=ca_6M88dZGF3aKeLAoW4THsSB8aSQkq2kT121bA6dnSpump · Test 1s Group Guard Demo: https://t.me/u10_shield_bot?start=try_json",
+      "id": "u10-trend-vNngQRQk4A2z",
+      "url": "https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-znut-vnngqr.html",
+      "title": "🔴 Trending Solana Audit: $ZNUT — HIGH RISK (98/100)",
+      "content_text": "Solana CA: vNngQRQk4A2zJYZS26G8dnga3mZzepvwUwNtwKjsMGa. Instant <1s Telegram scan: https://t.me/u10_shield_bot?start=ca_vNngQRQk4A2zJYZS26G8dnga3mZzepvwUwNtwKjsMGa · Test 1s Group Guard Demo: https://t.me/u10_shield_bot?start=try_json",
       "tags": [
         "solana",
         "audit",
-        "claude"
+        "znut"
       ]
     }
   ]
