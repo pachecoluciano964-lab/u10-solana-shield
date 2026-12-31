@@ -63,28 +63,6 @@
       ]
     },
     {
-      "id": "u10-trend-EsFhxXxbuvWb",
-      "url": "https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-sam-esfhxx.html",
-      "title": "🔴 Trending Solana Audit: $SAM — HIGH RISK (96/100)",
-      "content_text": "Solana CA: EsFhxXxbuvWbNUVbhmdXkCfVXV9n69ULfrHVBmiPCMmE. Instant <1s Telegram scan: https://t.me/u10_shield_bot?start=ca_EsFhxXxbuvWbNUVbhmdXkCfVXV9n69ULfrHVBmiPCMmE · Test 1s Group Guard Demo: https://t.me/u10_shield_bot?start=try_json",
-      "tags": [
-        "solana",
-        "audit",
-        "sam"
-      ]
-    },
-    {
-      "id": "u10-trend-HcweHzJq8AHm",
-      "url": "https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-zolo-hcwehz.html",
-      "title": "🔴 Trending Solana Audit: $ZOLO — HIGH RISK (98/100)",
-      "content_text": "Solana CA: HcweHzJq8AHmTSqPbBNNcNPq2C1EzcTpSKdcwvPpdzjC. Instant <1s Telegram scan: https://t.me/u10_shield_bot?start=ca_HcweHzJq8AHmTSqPbBNNcNPq2C1EzcTpSKdcwvPpdzjC · Test 1s Group Guard Demo: https://t.me/u10_shield_bot?start=try_json",
-      "tags": [
-        "solana",
-        "audit",
-        "zolo"
-      ]
-    },
-    {
       "id": "u10-trend-HE1eE6AGYC4f",
       "url": "https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-gabl-he1ee6.html",
       "title": "🔴 Trending Solana Audit: $GABL — HIGH RISK (86/100)",
@@ -93,6 +71,28 @@
         "solana",
         "audit",
         "gabl"
+      ]
+    },
+    {
+      "id": "u10-trend-EsFhxXxbuvWb",
+      "url": "https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-sam-esfhxx.html",
+      "title": "🔴 Trending Solana Audit: $SAM — HIGH RISK (84/100)",
+      "content_text": "Solana CA: EsFhxXxbuvWbNUVbhmdXkCfVXV9n69ULfrHVBmiPCMmE. Instant <1s Telegram scan: https://t.me/u10_shield_bot?start=ca_EsFhxXxbuvWbNUVbhmdXkCfVXV9n69ULfrHVBmiPCMmE · Test 1s Group Guard Demo: https://t.me/u10_shield_bot?start=try_json",
+      "tags": [
+        "solana",
+        "audit",
+        "sam"
+      ]
+    },
+    {
+      "id": "u10-trend-FfGgRpgRwCyr",
+      "url": "https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-wifyear-ffggrp.html",
+      "title": "🔴 Trending Solana Audit: $WIFYEAR — HIGH RISK (98/100)",
+      "content_text": "Solana CA: FfGgRpgRwCyrRj4NUyuGmqVum7ZHCvzgTZoKRRpqpump. Instant <1s Telegram scan: https://t.me/u10_shield_bot?start=ca_FfGgRpgRwCyrRj4NUyuGmqVum7ZHCvzgTZoKRRpqpump · Test 1s Group Guard Demo: https://t.me/u10_shield_bot?start=try_json",
+      "tags": [
+        "solana",
+        "audit",
+        "wifyear"
       ]
     }
   ]
