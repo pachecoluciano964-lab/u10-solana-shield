@@ -4,8 +4,8 @@
 > **🧪 1s Live Rug Demo & 25% Admin Calc (Test in DM First — Zero Risk)**: https://t.me/u10_shield_bot?start=try_gh
 > **3-Second Direct Group Install**: https://t.me/u10_shield_bot?startgroup=true
 > **Interactive Revenue Calculator & Partner Portal**: https://pachecoluciano964-lab.github.io/u10-solana-shield/partner.html
-> **Seat 000 Public Live Track Record (Auto-Syncing)**: **15/22 wins (68.2% WR · Solscan-Verified 20+)** · Realized `-6.30 U` · [Solscan Proof](https://solscan.io/account/CTXtPnkUjizVSdaC3QnvKVL69La38AE3sGKTT8LkRZiM) · [Live Channel @u10_lab](https://t.me/u10_lab)
-> **24h Shield Protection**: `71` unique Solana/Pump.fun toxic pools blocked (`100` hits) · Updated `2027-01-01 01:53 UTC+8`
+> **Seat 000 Public Live Track Record (Auto-Syncing)**: **15/22 wins (68.2% WR · Solscan-Verified 20+)** · Realized `-6.30 U` · [Solscan Proof](（已脱敏）) · [Live Channel @u10_lab](https://t.me/u10_lab)
+> **24h Shield Protection**: `71` unique Solana/Pump.fun toxic pools blocked (`102` hits) · Updated `2027-01-01 02:17 UTC+8`
 
 ---
 
@@ -46,6 +46,6 @@
 - 👉 **🧪 1 秒私聊先试玩防撞车拦截 + 预配机器人（零风险）**：https://t.me/u10_shield_bot?start=try_gh
 - 👉 **3 秒免费直接装进你的群**：https://t.me/u10_shield_bot?startgroup=true
 - 👉 **查看归因数据与伯乐链接**：https://t.me/u10_shield_bot?start=partner
-- 👉 **Solscan 000 实盘验真**：https://solscan.io/account/CTXtPnkUjizVSdaC3QnvKVL69La38AE3sGKTT8LkRZiM
+- 👉 **Solscan 000 实盘验真**：（已脱敏）
 
 *Objective on-chain risk data only. 100% Non-Custodial. Not financial advice.*
