@@ -8,8 +8,8 @@
     {
       "id": "u10-toxic-2026-12-31",
       "url": "https://pachecoluciano964-lab.github.io/u10-solana-shield/toxic.html",
-      "title": "🚨 U10 Aegis V7.0 Solana 24h Blocked Toxic Pools (89 Flagged / 121 Hits)",
-      "content_text": "Live 24h Solana & Pump.fun toxic pool interceptions: 89 unique tokens (121 blocks). Test 1s Zero-Collision Rug Guard Demo in DM: https://t.me/u10_shield_bot?start=try_json",
+      "title": "🚨 U10 Aegis V7.0 Solana 24h Blocked Toxic Pools (88 Flagged / 120 Hits)",
+      "content_text": "Live 24h Solana & Pump.fun toxic pool interceptions: 88 unique tokens (120 blocks). Test 1s Zero-Collision Rug Guard Demo in DM: https://t.me/u10_shield_bot?start=try_json",
       "tags": [
         "solana",
         "pumpfun",
@@ -27,6 +27,17 @@
         "quant",
         "solscan",
         "non-custodial"
+      ]
+    },
+    {
+      "id": "u10-trend-6MSpyx7tvRpF",
+      "url": "https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-katniss-6mspyx.html",
+      "title": "🔴 Trending Solana Audit: $KATNISS — HIGH RISK (98/100)",
+      "content_text": "Solana CA: 6MSpyx7tvRpF9R65iciRkohnHbDPbLTi4ysnt9eCpump. Instant <1s Telegram scan: https://t.me/u10_shield_bot?start=ca_6MSpyx7tvRpF9R65iciRkohnHbDPbLTi4ysnt9eCpump · Test 1s Group Guard Demo: https://t.me/u10_shield_bot?start=try_json",
+      "tags": [
+        "solana",
+        "audit",
+        "katniss"
       ]
     },
     {
@@ -52,6 +63,17 @@
       ]
     },
     {
+      "id": "u10-trend-EsFhxXxbuvWb",
+      "url": "https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-sam-esfhxx.html",
+      "title": "🔴 Trending Solana Audit: $SAM — HIGH RISK (96/100)",
+      "content_text": "Solana CA: EsFhxXxbuvWbNUVbhmdXkCfVXV9n69ULfrHVBmiPCMmE. Instant <1s Telegram scan: https://t.me/u10_shield_bot?start=ca_EsFhxXxbuvWbNUVbhmdXkCfVXV9n69ULfrHVBmiPCMmE · Test 1s Group Guard Demo: https://t.me/u10_shield_bot?start=try_json",
+      "tags": [
+        "solana",
+        "audit",
+        "sam"
+      ]
+    },
+    {
       "id": "u10-trend-HcweHzJq8AHm",
       "url": "https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-zolo-hcwehz.html",
       "title": "🔴 Trending Solana Audit: $ZOLO — HIGH RISK (98/100)",
@@ -63,36 +85,14 @@
       ]
     },
     {
-      "id": "u10-trend-FfGgRpgRwCyr",
-      "url": "https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-wifyear-ffggrp.html",
-      "title": "🔴 Trending Solana Audit: $WIFYEAR — HIGH RISK (98/100)",
-      "content_text": "Solana CA: FfGgRpgRwCyrRj4NUyuGmqVum7ZHCvzgTZoKRRpqpump. Instant <1s Telegram scan: https://t.me/u10_shield_bot?start=ca_FfGgRpgRwCyrRj4NUyuGmqVum7ZHCvzgTZoKRRpqpump · Test 1s Group Guard Demo: https://t.me/u10_shield_bot?start=try_json",
+      "id": "u10-trend-HE1eE6AGYC4f",
+      "url": "https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-gabl-he1ee6.html",
+      "title": "🔴 Trending Solana Audit: $GABL — HIGH RISK (86/100)",
+      "content_text": "Solana CA: HE1eE6AGYC4f7wrRUSdzSqGK9x1AsnCPA85jjP9Fpump. Instant <1s Telegram scan: https://t.me/u10_shield_bot?start=ca_HE1eE6AGYC4f7wrRUSdzSqGK9x1AsnCPA85jjP9Fpump · Test 1s Group Guard Demo: https://t.me/u10_shield_bot?start=try_json",
       "tags": [
         "solana",
         "audit",
-        "wifyear"
-      ]
-    },
-    {
-      "id": "u10-trend-4uV6MUjrjH6u",
-      "url": "https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-virus-4uv6mu.html",
-      "title": "🔴 Trending Solana Audit: $VIRUS — HIGH RISK (98/100)",
-      "content_text": "Solana CA: 4uV6MUjrjH6uJkM1kHEWDr5B3d8gfDR9dFtxaK3nEyMQ. Instant <1s Telegram scan: https://t.me/u10_shield_bot?start=ca_4uV6MUjrjH6uJkM1kHEWDr5B3d8gfDR9dFtxaK3nEyMQ · Test 1s Group Guard Demo: https://t.me/u10_shield_bot?start=try_json",
-      "tags": [
-        "solana",
-        "audit",
-        "virus"
-      ]
-    },
-    {
-      "id": "u10-trend-vNngQRQk4A2z",
-      "url": "https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-znut-vnngqr.html",
-      "title": "🔴 Trending Solana Audit: $ZNUT — HIGH RISK (98/100)",
-      "content_text": "Solana CA: vNngQRQk4A2zJYZS26G8dnga3mZzepvwUwNtwKjsMGa. Instant <1s Telegram scan: https://t.me/u10_shield_bot?start=ca_vNngQRQk4A2zJYZS26G8dnga3mZzepvwUwNtwKjsMGa · Test 1s Group Guard Demo: https://t.me/u10_shield_bot?start=try_json",
-      "tags": [
-        "solana",
-        "audit",
-        "znut"
+        "gabl"
       ]
     }
   ]
