@@ -3,12 +3,12 @@
   "full_denominator": {
     "hit_1_5x": 9,
     "hit_2x": 6,
-    "hit_2x_rate_pct": 33.3,
+    "hit_2x_rate_pct": 31.6,
     "hit_3x": 2,
-    "later_rugged_le_0_15x": 13,
+    "later_rugged_le_0_15x": 15,
     "max_peak_x": 5.23,
-    "median_peak_x": 1.66,
-    "tracked_total": 18
+    "median_peak_x": 1.49,
+    "tracked_total": 19
   },
   "recent_alerts": [
     {
@@ -157,8 +157,8 @@
     }
   ],
   "total_published_to_s0": 9,
-  "tracked_active_count": 18,
-  "updated_sgt": "2026-12-31 22:33",
+  "tracked_active_count": 19,
+  "updated_sgt": "2026-12-31 22:58",
   "verified_winners": [
     {
       "ave_url": "https://ave.ai/token/7LpRAe2eSVZeEtJkFJafofWxBL6w5Jt8ZqSLKey8pump-solana",
