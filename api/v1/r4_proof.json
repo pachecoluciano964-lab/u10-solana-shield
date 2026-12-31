@@ -5,12 +5,20 @@
     "hit_2x": 9,
     "hit_2x_rate_pct": 45.0,
     "hit_3x": 3,
-    "later_rugged_le_0_15x": 14,
+    "later_rugged_le_0_15x": 15,
     "max_peak_x": 5.05,
     "median_peak_x": 1.9,
     "tracked_total": 20
   },
   "recent_alerts": [
+    {
+      "mint": "78T3wpbmneNBLqtjWMTHU5w5S4K5z4Rtky2kqRGfpump",
+      "peak_x": 1.0,
+      "src_label": "T9·T9B",
+      "symbol": "ELON",
+      "trigger_liq_usd": 6947.3,
+      "trigger_sgt": "2026-12-31 11:35"
+    },
     {
       "mint": "7LpRAe2eSVZeEtJkFJafofWxBL6w5Jt8ZqSLKey8pump",
       "peak_x": 1.9,
@@ -166,7 +174,7 @@
   ],
   "total_published_to_s0": 9,
   "tracked_active_count": 20,
-  "updated_sgt": "2026-12-31 11:43",
+  "updated_sgt": "2026-12-31 12:08",
   "verified_winners": [
     {
       "ave_url": "https://ave.ai/token/7LpRAe2eSVZeEtJkFJafofWxBL6w5Jt8ZqSLKey8pump-solana",
