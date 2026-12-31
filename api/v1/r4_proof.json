@@ -3,12 +3,12 @@
   "full_denominator": {
     "hit_1_5x": 9,
     "hit_2x": 6,
-    "hit_2x_rate_pct": 33.3,
+    "hit_2x_rate_pct": 35.3,
     "hit_3x": 2,
-    "later_rugged_le_0_15x": 14,
-    "max_peak_x": 5.23,
+    "later_rugged_le_0_15x": 13,
+    "max_peak_x": 5.42,
     "median_peak_x": 1.66,
-    "tracked_total": 18
+    "tracked_total": 17
   },
   "recent_alerts": [
     {
@@ -69,7 +69,7 @@
     },
     {
       "mint": "5cR3u3ax99cVMWmkRBGHByueAhPaLohU2La6qzuBpump",
-      "peak_x": 5.14,
+      "peak_x": 5.42,
       "src_label": "T9·T9A",
       "symbol": "ZMASK",
       "trigger_liq_usd": 8058.2,
@@ -146,19 +146,11 @@
       "symbol": "NIFE",
       "trigger_liq_usd": 80772.4,
       "trigger_sgt": "2026-12-29 05:44"
-    },
-    {
-      "mint": "J6h9mua2Nszm3ZCUJU1EnSfUZ48yiYxKxcdnHShMxASC",
-      "peak_x": 1.49,
-      "src_label": "R4大市值观察",
-      "symbol": "ASC",
-      "trigger_liq_usd": 37438.8,
-      "trigger_sgt": "2026-12-29 02:19"
     }
   ],
   "total_published_to_s0": 12,
-  "tracked_active_count": 18,
-  "updated_sgt": "2027-01-01 02:24",
+  "tracked_active_count": 17,
+  "updated_sgt": "2027-01-01 02:43",
   "verified_winners": [
     {
       "ave_url": "https://ave.ai/token/GntEKXpUQeGSyViPAX2ym5bEYW3HTgtN92DZueFipump-solana",
@@ -187,7 +179,7 @@
       "bot_audit_url": "https://t.me/u10_shield_bot?start=ca_5cR3u3ax99cVMWmkRBGHByueAhPaLohU2La6qzuBpump",
       "delay_min": 647,
       "mint": "5cR3u3ax99cVMWmkRBGHByueAhPaLohU2La6qzuBpump",
-      "peak_x": 5.14,
+      "peak_x": 5.42,
       "src_label": "T9·T9A",
       "symbol": "ZMASK",
       "trigger_liq_usd": 8058.2,

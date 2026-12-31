@@ -197,11 +197,11 @@
   "today_pnl_usd": 0,
   "total_withdrawn_usd": 0.0,
   "toxic_ant_bot_24h": 3,
-  "toxic_blocks_24h": 104,
+  "toxic_blocks_24h": 103,
   "toxic_top": [
     {
       "ave_url": "https://ave.ai/token/F7ZMmoVdxeGWg1ont2MW6WggMtHyM4RgzjjufLS8pump-solana",
-      "evidence": "Bot 35.6%·97%刷量",
+      "evidence": "Bot 35.6%·95%刷量",
       "kind": "机器人盘",
       "mint": "F7ZMmoVdxeGWg1ont2MW6WggMtHyM4RgzjjufLS8pump",
       "pump_url": "https://pump.fun/coin/F7ZMmoVdxeGWg1ont2MW6WggMtHyM4RgzjjufLS8pump",
@@ -217,7 +217,7 @@
     },
     {
       "ave_url": "https://ave.ai/token/Boa9fe2bPr3SohRPtrWmZKtBBPbya8UAsdTe8jBhpump-solana",
-      "evidence": "Rug高危·Bot47%·92%刷量·发27币",
+      "evidence": "Rug高危·Bot47%·94%刷量·发27币",
       "kind": "安检高危",
       "mint": "Boa9fe2bPr3SohRPtrWmZKtBBPbya8UAsdTe8jBhpump",
       "pump_url": "https://pump.fun/coin/Boa9fe2bPr3SohRPtrWmZKtBBPbya8UAsdTe8jBhpump",
@@ -225,8 +225,8 @@
     }
   ],
   "toxic_unique_24h": 73,
-  "updated_sgt": "2027-01-01 02:44",
-  "updated_ts": 1798742649.8,
+  "updated_sgt": "2027-01-01 03:08",
+  "updated_ts": 1798744089.8,
   "vault_locked_usd": 2.04,
   "version": "U10-V7.0",
   "vip_active_seats": 0,
