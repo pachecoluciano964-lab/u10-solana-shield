@@ -22,17 +22,6 @@
 
 - **$LASTCOIN** (`F7ZMmoVdxeGWg1ont2MW6WggMtHyM4RgzjjufLS8pump`): 机器人盘 (Bot 35.6%·98%刷量) — Instant re-scan: https://t.me/u10_shield_bot?start=ca_F7ZMmoVdxeGWg1ont2MW6WggMtHyM4RgzjjufLS8pump
 - **$ATOMS** (`Boa9fe2bPr3SohRPtrWmZKtBBPbya8UAsdTe8jBhpump`): 安检高危 (Rug高危·Bot47%·94%刷量·发27币) — Instant re-scan: https://t.me/u10_shield_bot?start=ca_Boa9fe2bPr3SohRPtrWmZKtBBPbya8UAsdTe8jBhpump
-- **$LUNA** (`9etjwMdsEHvmy91ASPiVNfG1mcbiT6gM6W5DFfLqpump`): 安检高危 (Rug高危·Bot47%) — Instant re-scan: https://t.me/u10_shield_bot?start=ca_9etjwMdsEHvmy91ASPiVNfG1mcbiT6gM6W5DFfLqpump
-- **$gawt** (`DJuEQZHdLVUtTsiSwv6EtxJCcP6fPutiiPd4xjippump`): 毕业腰斩 (高点跌84%·Bot57%·93%刷量) — Instant re-scan: https://t.me/u10_shield_bot?start=ca_DJuEQZHdLVUtTsiSwv6EtxJCcP6fPutiiPd4xjippump
-- **$Bobcat** (`EBSikiCbbCD9gPwdWjk2ufUA9CGRX727FfZqVEwmpump`): 毕业腰斩 (高点跌85%·Bot69%·97%刷量·发5451币) — Instant re-scan: https://t.me/u10_shield_bot?start=ca_EBSikiCbbCD9gPwdWjk2ufUA9CGRX727FfZqVEwmpump
-- **$FROQ** (`86W7KXoUNhnwDi9S2u3AKbF6cS57Eh9Z8UdCEQ5fpump`): 高点腰斩 (回撤>70%·Bot36%·98%刷量) — Instant re-scan: https://t.me/u10_shield_bot?start=ca_86W7KXoUNhnwDi9S2u3AKbF6cS57Eh9Z8UdCEQ5fpump
-- **$ADAM** (`94wrpS9bMYguPRPuPZt8TmQN1YZ1avftpUvpE9m6pump`): 毕业腰斩 (高点跌83%·Bot65%·93%刷量) — Instant re-scan: https://t.me/u10_shield_bot?start=ca_94wrpS9bMYguPRPuPZt8TmQN1YZ1avftpUvpE9m6pump
-- **$Dirtgod** (`HLdmQ7NzTa1kVZf2W13hSevU2LZGFgWxxM5XBarQpump`): 毕业腰斩 (高点跌70%·Bot68%·96%刷量) — Instant re-scan: https://t.me/u10_shield_bot?start=ca_HLdmQ7NzTa1kVZf2W13hSevU2LZGFgWxxM5XBarQpump
-- **$2027** (`2JoDV5dfDCzUkweESMfA1WYfKbSWgAjJ78BdK5x2pump`): 毕业腰斩 (高点跌90%·Bot69%·发32745币) — Instant re-scan: https://t.me/u10_shield_bot?start=ca_2JoDV5dfDCzUkweESMfA1WYfKbSWgAjJ78BdK5x2pump
-- **$EVE** (`ABzQSuSNQexYYUVjnPVSCDqhh1Z8zwq7wq9gm3HXpump`): 毕业腰斩 (高点跌76%·Bot61%·94%刷量) — Instant re-scan: https://t.me/u10_shield_bot?start=ca_ABzQSuSNQexYYUVjnPVSCDqhh1Z8zwq7wq9gm3HXpump
-- **$SIRM** (`EWsU1D2S1Z5Uba2UBY5ADS9NTmRtrAqenp15JJQZpump`): 毕业腰斩 (高点跌82%·Bot54%·98%刷量) — Instant re-scan: https://t.me/u10_shield_bot?start=ca_EWsU1D2S1Z5Uba2UBY5ADS9NTmRtrAqenp15JJQZpump
-- **$ZOLTOAD** (`4Y86oodM3ef3fL4mrwWVxkgtdzSQS6K2sbD7Dde8pump`): 毕业腰斩 (高点跌58%·Bot37%·100%刷量) — Instant re-scan: https://t.me/u10_shield_bot?start=ca_4Y86oodM3ef3fL4mrwWVxkgtdzSQS6K2sbD7Dde8pump
-- **$Moonbase** (`Dpod6oAUdL2XtuPyiCBJbPf23mMZAekFvPriPKfspump`): 毕业腰斩 (高点跌92%·Bot67%·发746币) — Instant re-scan: https://t.me/u10_shield_bot?start=ca_Dpod6oAUdL2XtuPyiCBJbPf23mMZAekFvPriPKfspump
 
 ## Current Hourly Audited Trending Solana Tokens
 
