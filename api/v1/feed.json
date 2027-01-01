@@ -307,6 +307,11 @@
     ],
     "latest_stories": [
       {
+        "slug": "solana-telegram-group-founding30-partner-25pct",
+        "tg_url": "https://telegra.ph/%E5%85%8D%E8%B4%B9%E5%B7%A5%E5%85%B7%E4%B8%8E%E5%90%88%E4%BD%9C%E6%8B%9B%E5%8B%9F%E5%89%8D-30-%E4%BD%8D-Solana-%E6%89%93%E7%8B%97%E7%BE%A4-G4-%E5%88%9B%E4%B8%96%E5%90%88%E4%BC%99%E7%BE%A4%E4%B8%BB%E5%85%8D%E8%B4%B9%E8%A3%85%E7%BE%A4%E7%AB%8B%E9%80%81-30-%E5%A4%A9-S1-%E9%9B%B7%E8%BE%BE--%E9%9B%B6%E6%93%8D%E4%BD%9C%E8%87%AA%E5%8A%A8%E5%BD%92%E5%9B%A0-25-USDT-12-22",
+        "title": "【免费工具与合作】招募前 30 位 Solana 打狗群 G4 创世合伙群主：免费装群立送 30 天 S1 雷达 + 零操作自动归因 25% USDT"
+      },
+      {
         "slug": "free-solana-rug-check-telegram-bot-quiet-mode",
         "tg_url": "https://telegra.ph/%E9%93%BE%E4%B8%8A%E5%AE%9E%E6%B5%8B%E6%8B%86%E8%A7%A3%E4%B8%BA%E4%BB%80%E4%B9%88-Solana-%E7%BE%A4%E4%B8%BB%E8%AE%A8%E5%8E%8C%E6%B5%81%E6%B0%93%E6%9F%A5%E5%B8%81%E6%9C%BA%E5%99%A8%E4%BA%BA%E6%8B%86%E8%A7%A3-u10-shield-bot%E9%BB%98%E8%AE%A4%E6%9E%81%E5%87%80-0-%E5%88%B7%E5%B1%8F--1-%E7%A7%92%E6%9F%A5-Bot%E8%9A%82%E8%9A%81%E7%9B%98-01-01",
         "title": "【链上实测拆解】为什么 Solana 群主讨厌流氓查币机器人？拆解 @u10_shield_bot「默认极净 0 刷屏 + 1 秒查 Bot/蚂蚁盘」"
@@ -325,11 +330,6 @@
         "slug": "solana-247-micro-tape-buyer-sensing",
         "tg_url": "https://telegra.ph/%E6%8B%92%E7%BB%9D%E5%96%8A%E5%8D%95%E9%BB%91%E7%AE%B1%E4%B8%BA%E4%BB%80%E4%B9%88%E5%8D%95%E8%84%9A%E6%9C%AC%E6%89%93%E7%8B%97%E5%BF%85%E8%B4%A5%E6%9B%9D%E5%85%89-10U-%E5%A4%A9%E7%A9%B9%E5%BA%95%E5%B1%82-57-%E9%A1%B9-247-%E9%93%BE%E4%B8%8A%E7%BB%86%E8%A1%8C%E6%83%85%E4%B8%8E%E7%9C%9F%E5%AE%9E%E4%B9%B0%E5%AE%B6%E7%94%BB%E5%83%8F%E7%AE%A1%E9%81%93-12-21",
         "title": "【拒绝喊单黑箱】为什么单脚本打狗必败？曝光 10U 天穹底层 57 项 24/7 链上细行情与真实买家画像管道"
-      },
-      {
-        "slug": "v44-graduation-bull-hunter-5lock-rugcheck",
-        "tg_url": "https://telegra.ph/%E5%A4%A9%E7%A9%B9%E6%9E%B6%E6%9E%84%E6%97%A5%E5%BF%9710U%E5%A4%A9%E7%A9%B9-V70-T3-%E6%AF%95%E4%B8%9A%E5%BC%95%E6%93%8ESOL-%E8%81%94%E5%8A%A8%E5%8A%A8%E6%80%81%E6%B1%A0%E5%BA%95--%E5%89%8D%E5%8D%81%E6%8C%81%E4%BB%93%E9%94%81%E5%A6%82%E4%BD%95%E8%AE%A9%E8%83%9C%E7%8E%87%E7%A8%B3%E5%B1%85%E9%AB%98%E4%BD%8D%E5%9B%9E%E6%92%A4%E7%A0%8D%E5%8D%8A-12-31",
-        "title": "【天穹架构日志】10U天穹 V7.0 T3 毕业引擎：SOL 联动动态池底 + 前十持仓锁如何让胜率稳居高位、回撤砍半"
       }
     ],
     "losses_total": 7,
@@ -366,7 +366,7 @@
     "today_pnl_usd": 9.72,
     "total_withdrawn_usd": 0.0,
     "toxic_ant_bot_24h": 5,
-    "toxic_blocks_24h": 116,
+    "toxic_blocks_24h": 117,
     "toxic_top": [
       {
         "ave_url": "https://ave.ai/token/F7ZMmoVdxeGWg1ont2MW6WggMtHyM4RgzjjufLS8pump-solana",
@@ -393,9 +393,9 @@
         "symbol": "ANTICANCER"
       }
     ],
-    "toxic_unique_24h": 80,
-    "updated_sgt": "2027-01-01 19:47",
-    "updated_ts": 1798804029.7,
+    "toxic_unique_24h": 81,
+    "updated_sgt": "2027-01-01 20:11",
+    "updated_ts": 1798805469.8,
     "vault_locked_usd": 2.04,
     "version": "U10-V7.0",
     "vip_active_seats": 0,
@@ -524,9 +524,9 @@
         "symbol": "ANTICANCER"
       }
     ],
-    "total_blocks_24h": 116,
-    "unique_tokens_24h": 80,
-    "updated_sgt": "2027-01-01 19:47",
+    "total_blocks_24h": 117,
+    "unique_tokens_24h": 81,
+    "updated_sgt": "2027-01-01 20:11",
     "version": "U10-V7.0"
   },
   "version": "U10-V7.0"
