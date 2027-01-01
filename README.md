@@ -11,10 +11,10 @@
 > **🧪 Test 1s Rug Guard Demo in DM First (Zero Risk)**: https://t.me/u10_shield_bot?start=try_gh
 > **Free `<1s` Telegram CA Scanner (S0 Open)**: https://t.me/u10_shield_bot?start=try_gh
 > **100% Non-Custodial Live Proof Channel (S0 Open)**: https://t.me/u10_lab
-> **Last Synced**: `2027-01-01 09:26 UTC+8`
+> **Last Synced**: `2027-01-01 09:35 UTC+8`
 ---
 
-## ⚡ Live Verified S1 Radar Catches (30m Delayed · Full Denominator · Updated `2027-01-01 09:23 UTC+8`)
+## ⚡ Live Verified S1 Radar Catches (30m Delayed · Full Denominator · Updated `2027-01-01 09:37 UTC+8`)
 
 > 📊 **Full Denominator Honesty**: `6/17` tracked alerts hit >=2x (`35.3%`, median `×1.66`), while `13/17` later retraced <=0.15x (**peak ≠ realized profit** · [Raw JSON](api/v1/r4_proof.json)).
 
@@ -43,7 +43,7 @@ Every catch below was timestamped live in our private **S1 Radar Pro** feed (`@u
 | **System Version & Trading Core** | **SkyDome · 天穹指挥舱（破晓五锋 S1.5）** (`T0` Flywheel · `T1` Core · `T3` Grad · `T9B` Mid-Pool) |
 | **Seat 000 Public Live Track Record** | Day 16 · **Verified 16/23 (69.6% WR · 23 Trades)** · Realized `+3.42 U` *(auto-updated on every closed trade)* |
 | **T4 Non-Pump Probe (LaunchLab / DBC · Isolated 1U)** | **4 buys** · Net `-0.82 U` *(physically isolated from V4.8-M4 core)* |
-| **24h Blocked Unique Toxic Tokens** | **78** tokens (115 total blocks, 3 ant-bot wash traps) |
+| **24h Blocked Unique Toxic Tokens** | **78** tokens (114 total blocks, 3 ant-bot wash traps) |
 | **S3 Private Seat Tier (001–020 · 0% Fee)** | **Ultra-Scarce 20-Seat Cap** *(Public opens when Seat-000 equity >= $110U · Genesis `$399` / Early `$699` / Std `$999` · No 7d Trial)* ([Join Waitlist](https://t.me/u10_shield_bot?start=vipwait)) |
 | **Seat 000 Wallet (Solscan Proof)** | [`（已脱敏）`](（已脱敏）) |
 | **Open Machine-Readable Feeds** | [RSS 2.0](https://pachecoluciano964-lab.github.io/u10-solana-shield/feed.xml) · [Trending Audit JSON](https://pachecoluciano964-lab.github.io/u10-solana-shield/api/v1/trending_audit.json) · [R4 Proof JSON](https://pachecoluciano964-lab.github.io/u10-solana-shield/api/v1/r4_proof.json) · [Toxic 24h JSON](https://pachecoluciano964-lab.github.io/u10-solana-shield/api/v1/toxic_24h.json) · [Public Feed JSON](https://pachecoluciano964-lab.github.io/u10-solana-shield/api/v1/feed.json) |
@@ -102,25 +102,13 @@ Run a Solana, Pump.fun, or Meme Telegram community? Protect your group from rugs
 | **LASTCOIN** | 机器人盘 | Bot 35.6%·99%刷量 | `F7ZMmoVdxeGWg1ont2MW6WggMtHyM4RgzjjufLS8pump` | [Ave.ai](https://ave.ai/token/F7ZMmoVdxeGWg1ont2MW6WggMtHyM4RgzjjufLS8pump-solana) / [Pump.fun](https://pump.fun/coin/F7ZMmoVdxeGWg1ont2MW6WggMtHyM4RgzjjufLS8pump) |
 | **speedrun** | 安检高危 | Rug高危·Bot59%·发439币 | `H6b3qreKs5nfqnZBkVWcgw1EfGFTN7MG4oXYtnVHpump` | [Ave.ai](https://ave.ai/token/H6b3qreKs5nfqnZBkVWcgw1EfGFTN7MG4oXYtnVHpump-solana) / [Pump.fun](https://pump.fun/coin/H6b3qreKs5nfqnZBkVWcgw1EfGFTN7MG4oXYtnVHpump) |
 | **Mikol** | 安检高危 | Rug高危·Bot54%·发1151币 | `3az4o3xKsozgLHaCgarhnsEpG1aUJ58Nfm8sVoe5pump` | [Ave.ai](https://ave.ai/token/3az4o3xKsozgLHaCgarhnsEpG1aUJ58Nfm8sVoe5pump-solana) / [Pump.fun](https://pump.fun/coin/3az4o3xKsozgLHaCgarhnsEpG1aUJ58Nfm8sVoe5pump) |
-| **365** | 蚂蚁刷单 | 5m买家331 | — | — |
-| **LUL** | 蚂蚁刷单 | 5m买家342 | — | — |
-| **ATOMS** | 安检高危 | Rug高危·Bot30%·发27币 | `Boa9fe2bPr3SohRPtrWmZKtBBPbya8UAsdTe8jBhpump` | [Ave.ai](https://ave.ai/token/Boa9fe2bPr3SohRPtrWmZKtBBPbya8UAsdTe8jBhpump-solana) / [Pump.fun](https://pump.fun/coin/Boa9fe2bPr3SohRPtrWmZKtBBPbya8UAsdTe8jBhpump) |
-| **Groklet** | 安检高危 | Rug高危 | `5w8ZdVnqnRPnar873nkKyLRdwe4T4Qv5YEXZ9S9upump` | [Ave.ai](https://ave.ai/token/5w8ZdVnqnRPnar873nkKyLRdwe4T4Qv5YEXZ9S9upump-solana) / [Pump.fun](https://pump.fun/coin/5w8ZdVnqnRPnar873nkKyLRdwe4T4Qv5YEXZ9S9upump) |
-| **2027NYC** | 安检高危 | Rug高危 | `GJax39x5AW1GAYHXCubTYi8uqKG7SuSVums9Pxipump` | [Ave.ai](https://ave.ai/token/GJax39x5AW1GAYHXCubTYi8uqKG7SuSVums9Pxipump-solana) / [Pump.fun](https://pump.fun/coin/GJax39x5AW1GAYHXCubTYi8uqKG7SuSVums9Pxipump) |
-| **LUNA** | 安检高危 | Rug高危 | `9etjwMdsEHvmy91ASPiVNfG1mcbiT6gM6W5DFfLqpump` | [Ave.ai](https://ave.ai/token/9etjwMdsEHvmy91ASPiVNfG1mcbiT6gM6W5DFfLqpump-solana) / [Pump.fun](https://pump.fun/coin/9etjwMdsEHvmy91ASPiVNfG1mcbiT6gM6W5DFfLqpump) |
-| **2027** | 毕业腰斩 | 高点跌92%·Bot75%·98%刷量·发203323币 | `G6vGkuDZwr5LkmXhenmZfYZAdd587eTcGYbhzK391y6T` | [Ave.ai](https://ave.ai/token/G6vGkuDZwr5LkmXhenmZfYZAdd587eTcGYbhzK391y6T-solana) / [Pump.fun](https://pump.fun/coin/G6vGkuDZwr5LkmXhenmZfYZAdd587eTcGYbhzK391y6T) |
-| **FINAL** | 毕业腰斩 | 高点跌73%·Bot66%·100%刷量·发7823币 | `2jc56nMKpfygaGtLBLkgcKMX7BzNDSzYUeGNdxKqpump` | [Ave.ai](https://ave.ai/token/2jc56nMKpfygaGtLBLkgcKMX7BzNDSzYUeGNdxKqpump-solana) / [Pump.fun](https://pump.fun/coin/2jc56nMKpfygaGtLBLkgcKMX7BzNDSzYUeGNdxKqpump) |
-| **RSI** | 高点腰斩 | 回撤>70%·Bot62%·100%刷量·发203323币 | `Dj6KPBwYxhejr3eGWhVS7FLNGu2udTBr4ZE5JArYphgx` | [Ave.ai](https://ave.ai/token/Dj6KPBwYxhejr3eGWhVS7FLNGu2udTBr4ZE5JArYphgx-solana) / [Pump.fun](https://pump.fun/coin/Dj6KPBwYxhejr3eGWhVS7FLNGu2udTBr4ZE5JArYphgx) |
-| **STD** | 毕业腰斩 | 高点跌57%·Bot65%·96%刷量 | `4GKiQSEWPvEdHq9jtHgECk9ttHxMvrLEwmbArQBH1Gpw` | [Ave.ai](https://ave.ai/token/4GKiQSEWPvEdHq9jtHgECk9ttHxMvrLEwmbArQBH1Gpw-solana) / [Pump.fun](https://pump.fun/coin/4GKiQSEWPvEdHq9jtHgECk9ttHxMvrLEwmbArQBH1Gpw) |
-| **LHOOK** | 高点腰斩 | 回撤>70%·Bot41% | `HnK76zcWntC1XnPEi1SHNyohG1FBbPXUdwwc3bgJpump` | [Ave.ai](https://ave.ai/token/HnK76zcWntC1XnPEi1SHNyohG1FBbPXUdwwc3bgJpump-solana) / [Pump.fun](https://pump.fun/coin/HnK76zcWntC1XnPEi1SHNyohG1FBbPXUdwwc3bgJpump) |
-| **10M** | 毕业腰斩 | 高点跌80%·Bot60% | `4cscPLXVBmxFQnuZgxTxXy4Vzw9nMJbzeV5xiJaZpump` | [Ave.ai](https://ave.ai/token/4cscPLXVBmxFQnuZgxTxXy4Vzw9nMJbzeV5xiJaZpump-solana) / [Pump.fun](https://pump.fun/coin/4cscPLXVBmxFQnuZgxTxXy4Vzw9nMJbzeV5xiJaZpump) |
 ---
 
 ## 🏆 Verified On-Chain Hero Case Studies (Solscan Proofs)
 
-- 🏆 **$GMP (+44.1%)** — [实战复盘｜$GMP 冲高 ×1.67 实盘落袋 +9.71U（+44.1%）全流程拆解](https://pachecoluciano964-lab.github.io/u10-solana-shield/articles/case-gmp-20270101.html?ref=gh)
-- 🏆 **$INK (+21.9%)** — [实战复盘｜$INK 实盘净赚 +21.9% 精准清仓，4 分钟后暴跌 -97% 池子归零！](https://pachecoluciano964-lab.github.io/u10-solana-shield/articles/case-ink-20261228.html?ref=gh)
-- 🏆 **$MISO (+30.9%)** — [实战复盘｜$MISO 冲高 ×1.75 实盘落袋 +5.56U（+30.9%）全流程拆解](https://pachecoluciano964-lab.github.io/u10-solana-shield/articles/case-miso-20261228.html?ref=gh)
+- 🏆 **$ (+0.0%)** — [匿名案例 CASE-16｜阶梯止盈（尾仓） · 收益区间 25–50%](https://pachecoluciano964-lab.github.io/u10-solana-shield/cases.html#case-16?ref=gh)
+- 🏆 **$ (+0.0%)** — [匿名案例 CASE-15｜阶梯止盈（尾仓） · 收益区间 0–25%](https://pachecoluciano964-lab.github.io/u10-solana-shield/cases.html#case-15?ref=gh)
+- 🏆 **$ (+0.0%)** — [匿名案例 CASE-14｜外部抛压前离场 · 收益区间 25–50%](https://pachecoluciano964-lab.github.io/u10-solana-shield/cases.html#case-14?ref=gh)
 
 
 ---
