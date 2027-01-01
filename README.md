@@ -11,10 +11,10 @@
 > **🧪 Test 1s Rug Guard Demo in DM First (Zero Risk)**: https://t.me/u10_shield_bot?start=try_gh
 > **Free `<1s` Telegram CA Scanner (S0 Open)**: https://t.me/u10_shield_bot?start=try_gh
 > **100% Non-Custodial Live Proof Channel (S0 Open)**: https://t.me/u10_lab
-> **Last Synced**: `2027-01-01 09:23 UTC+8`
+> **Last Synced**: `2027-01-01 09:26 UTC+8`
 ---
 
-## ⚡ Live Verified S1 Radar Catches (30m Delayed · Full Denominator · Updated `2027-01-01 08:58 UTC+8`)
+## ⚡ Live Verified S1 Radar Catches (30m Delayed · Full Denominator · Updated `2027-01-01 09:23 UTC+8`)
 
 > 📊 **Full Denominator Honesty**: `6/17` tracked alerts hit >=2x (`35.3%`, median `×1.66`), while `13/17` later retraced <=0.15x (**peak ≠ realized profit** · [Raw JSON](api/v1/r4_proof.json)).
 
@@ -109,8 +109,8 @@ Run a Solana, Pump.fun, or Meme Telegram community? Protect your group from rugs
 | **2027NYC** | 安检高危 | Rug高危 | `GJax39x5AW1GAYHXCubTYi8uqKG7SuSVums9Pxipump` | [Ave.ai](https://ave.ai/token/GJax39x5AW1GAYHXCubTYi8uqKG7SuSVums9Pxipump-solana) / [Pump.fun](https://pump.fun/coin/GJax39x5AW1GAYHXCubTYi8uqKG7SuSVums9Pxipump) |
 | **LUNA** | 安检高危 | Rug高危 | `9etjwMdsEHvmy91ASPiVNfG1mcbiT6gM6W5DFfLqpump` | [Ave.ai](https://ave.ai/token/9etjwMdsEHvmy91ASPiVNfG1mcbiT6gM6W5DFfLqpump-solana) / [Pump.fun](https://pump.fun/coin/9etjwMdsEHvmy91ASPiVNfG1mcbiT6gM6W5DFfLqpump) |
 | **2027** | 毕业腰斩 | 高点跌92%·Bot75%·98%刷量·发203323币 | `G6vGkuDZwr5LkmXhenmZfYZAdd587eTcGYbhzK391y6T` | [Ave.ai](https://ave.ai/token/G6vGkuDZwr5LkmXhenmZfYZAdd587eTcGYbhzK391y6T-solana) / [Pump.fun](https://pump.fun/coin/G6vGkuDZwr5LkmXhenmZfYZAdd587eTcGYbhzK391y6T) |
-| **FINAL** | 毕业腰斩 | 高点跌73%·Bot66%·98%刷量·发7823币 | `2jc56nMKpfygaGtLBLkgcKMX7BzNDSzYUeGNdxKqpump` | [Ave.ai](https://ave.ai/token/2jc56nMKpfygaGtLBLkgcKMX7BzNDSzYUeGNdxKqpump-solana) / [Pump.fun](https://pump.fun/coin/2jc56nMKpfygaGtLBLkgcKMX7BzNDSzYUeGNdxKqpump) |
-| **RSI** | 高点腰斩 | 回撤>70%·Bot62%·100%刷量·发203321币 | `Dj6KPBwYxhejr3eGWhVS7FLNGu2udTBr4ZE5JArYphgx` | [Ave.ai](https://ave.ai/token/Dj6KPBwYxhejr3eGWhVS7FLNGu2udTBr4ZE5JArYphgx-solana) / [Pump.fun](https://pump.fun/coin/Dj6KPBwYxhejr3eGWhVS7FLNGu2udTBr4ZE5JArYphgx) |
+| **FINAL** | 毕业腰斩 | 高点跌73%·Bot66%·100%刷量·发7823币 | `2jc56nMKpfygaGtLBLkgcKMX7BzNDSzYUeGNdxKqpump` | [Ave.ai](https://ave.ai/token/2jc56nMKpfygaGtLBLkgcKMX7BzNDSzYUeGNdxKqpump-solana) / [Pump.fun](https://pump.fun/coin/2jc56nMKpfygaGtLBLkgcKMX7BzNDSzYUeGNdxKqpump) |
+| **RSI** | 高点腰斩 | 回撤>70%·Bot62%·100%刷量·发203323币 | `Dj6KPBwYxhejr3eGWhVS7FLNGu2udTBr4ZE5JArYphgx` | [Ave.ai](https://ave.ai/token/Dj6KPBwYxhejr3eGWhVS7FLNGu2udTBr4ZE5JArYphgx-solana) / [Pump.fun](https://pump.fun/coin/Dj6KPBwYxhejr3eGWhVS7FLNGu2udTBr4ZE5JArYphgx) |
 | **STD** | 毕业腰斩 | 高点跌57%·Bot65%·96%刷量 | `4GKiQSEWPvEdHq9jtHgECk9ttHxMvrLEwmbArQBH1Gpw` | [Ave.ai](https://ave.ai/token/4GKiQSEWPvEdHq9jtHgECk9ttHxMvrLEwmbArQBH1Gpw-solana) / [Pump.fun](https://pump.fun/coin/4GKiQSEWPvEdHq9jtHgECk9ttHxMvrLEwmbArQBH1Gpw) |
 | **LHOOK** | 高点腰斩 | 回撤>70%·Bot41% | `HnK76zcWntC1XnPEi1SHNyohG1FBbPXUdwwc3bgJpump` | [Ave.ai](https://ave.ai/token/HnK76zcWntC1XnPEi1SHNyohG1FBbPXUdwwc3bgJpump-solana) / [Pump.fun](https://pump.fun/coin/HnK76zcWntC1XnPEi1SHNyohG1FBbPXUdwwc3bgJpump) |
 | **10M** | 毕业腰斩 | 高点跌80%·Bot60% | `4cscPLXVBmxFQnuZgxTxXy4Vzw9nMJbzeV5xiJaZpump` | [Ave.ai](https://ave.ai/token/4cscPLXVBmxFQnuZgxTxXy4Vzw9nMJbzeV5xiJaZpump-solana) / [Pump.fun](https://pump.fun/coin/4cscPLXVBmxFQnuZgxTxXy4Vzw9nMJbzeV5xiJaZpump) |
@@ -118,9 +118,9 @@ Run a Solana, Pump.fun, or Meme Telegram community? Protect your group from rugs
 
 ## 🏆 Verified On-Chain Hero Case Studies (Solscan Proofs)
 
+- 🏆 **$GMP (+44.1%)** — [实战复盘｜$GMP 冲高 ×1.67 实盘落袋 +9.71U（+44.1%）全流程拆解](https://pachecoluciano964-lab.github.io/u10-solana-shield/articles/case-gmp-20270101.html?ref=gh)
 - 🏆 **$INK (+21.9%)** — [实战复盘｜$INK 实盘净赚 +21.9% 精准清仓，4 分钟后暴跌 -97% 池子归零！](https://pachecoluciano964-lab.github.io/u10-solana-shield/articles/case-ink-20261228.html?ref=gh)
 - 🏆 **$MISO (+30.9%)** — [实战复盘｜$MISO 冲高 ×1.75 实盘落袋 +5.56U（+30.9%）全流程拆解](https://pachecoluciano964-lab.github.io/u10-solana-shield/articles/case-miso-20261228.html?ref=gh)
-- 🏆 **$Trump (+23.1%)** — [实战复盘｜$Trump 实盘净赚 +23.1% 精准清仓，3 分钟后暴跌 -97% 池子归零！](https://pachecoluciano964-lab.github.io/u10-solana-shield/articles/case-8imywi-20261222.html?ref=gh)
 
 
 ---

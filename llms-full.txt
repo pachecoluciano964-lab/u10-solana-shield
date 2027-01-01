@@ -28,8 +28,8 @@
 - **$2027NYC** (`GJax39x5AW1GAYHXCubTYi8uqKG7SuSVums9Pxipump`): 安检高危 (Rug高危) — Instant re-scan: https://t.me/u10_shield_bot?start=ca_GJax39x5AW1GAYHXCubTYi8uqKG7SuSVums9Pxipump
 - **$LUNA** (`9etjwMdsEHvmy91ASPiVNfG1mcbiT6gM6W5DFfLqpump`): 安检高危 (Rug高危) — Instant re-scan: https://t.me/u10_shield_bot?start=ca_9etjwMdsEHvmy91ASPiVNfG1mcbiT6gM6W5DFfLqpump
 - **$2027** (`G6vGkuDZwr5LkmXhenmZfYZAdd587eTcGYbhzK391y6T`): 毕业腰斩 (高点跌92%·Bot75%·98%刷量·发203323币) — Instant re-scan: https://t.me/u10_shield_bot?start=ca_G6vGkuDZwr5LkmXhenmZfYZAdd587eTcGYbhzK391y6T
-- **$FINAL** (`2jc56nMKpfygaGtLBLkgcKMX7BzNDSzYUeGNdxKqpump`): 毕业腰斩 (高点跌73%·Bot66%·98%刷量·发7823币) — Instant re-scan: https://t.me/u10_shield_bot?start=ca_2jc56nMKpfygaGtLBLkgcKMX7BzNDSzYUeGNdxKqpump
-- **$RSI** (`Dj6KPBwYxhejr3eGWhVS7FLNGu2udTBr4ZE5JArYphgx`): 高点腰斩 (回撤>70%·Bot62%·100%刷量·发203321币) — Instant re-scan: https://t.me/u10_shield_bot?start=ca_Dj6KPBwYxhejr3eGWhVS7FLNGu2udTBr4ZE5JArYphgx
+- **$FINAL** (`2jc56nMKpfygaGtLBLkgcKMX7BzNDSzYUeGNdxKqpump`): 毕业腰斩 (高点跌73%·Bot66%·100%刷量·发7823币) — Instant re-scan: https://t.me/u10_shield_bot?start=ca_2jc56nMKpfygaGtLBLkgcKMX7BzNDSzYUeGNdxKqpump
+- **$RSI** (`Dj6KPBwYxhejr3eGWhVS7FLNGu2udTBr4ZE5JArYphgx`): 高点腰斩 (回撤>70%·Bot62%·100%刷量·发203323币) — Instant re-scan: https://t.me/u10_shield_bot?start=ca_Dj6KPBwYxhejr3eGWhVS7FLNGu2udTBr4ZE5JArYphgx
 - **$STD** (`4GKiQSEWPvEdHq9jtHgECk9ttHxMvrLEwmbArQBH1Gpw`): 毕业腰斩 (高点跌57%·Bot65%·96%刷量) — Instant re-scan: https://t.me/u10_shield_bot?start=ca_4GKiQSEWPvEdHq9jtHgECk9ttHxMvrLEwmbArQBH1Gpw
 - **$LHOOK** (`HnK76zcWntC1XnPEi1SHNyohG1FBbPXUdwwc3bgJpump`): 高点腰斩 (回撤>70%·Bot41%) — Instant re-scan: https://t.me/u10_shield_bot?start=ca_HnK76zcWntC1XnPEi1SHNyohG1FBbPXUdwwc3bgJpump
 - **$10M** (`4cscPLXVBmxFQnuZgxTxXy4Vzw9nMJbzeV5xiJaZpump`): 毕业腰斩 (高点跌80%·Bot60%) — Instant re-scan: https://t.me/u10_shield_bot?start=ca_4cscPLXVBmxFQnuZgxTxXy4Vzw9nMJbzeV5xiJaZpump
