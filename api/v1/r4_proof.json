@@ -3,12 +3,12 @@
   "full_denominator": {
     "hit_1_5x": 7,
     "hit_2x": 4,
-    "hit_2x_rate_pct": 26.7,
+    "hit_2x_rate_pct": 28.6,
     "hit_3x": 2,
-    "later_rugged_le_0_15x": 12,
+    "later_rugged_le_0_15x": 11,
     "max_peak_x": 5.42,
-    "median_peak_x": 1.35,
-    "tracked_total": 15
+    "median_peak_x": 1.66,
+    "tracked_total": 14
   },
   "recent_alerts": [
     {
@@ -122,19 +122,11 @@
       "symbol": "BONNIE",
       "trigger_liq_usd": 6569.1,
       "trigger_sgt": "2026-12-29 16:45"
-    },
-    {
-      "mint": "2pKY94yLfGcdYkccu1EB3QXZ9QQ5WyN8spRuJ8jUpump",
-      "peak_x": 1.0,
-      "src_label": "R4大市值观察",
-      "symbol": "CHOMPTHUM",
-      "trigger_liq_usd": 15574.6,
-      "trigger_sgt": "2026-12-29 12:56"
     }
   ],
   "total_published_to_s0": 12,
-  "tracked_active_count": 15,
-  "updated_sgt": "2027-01-01 12:18",
+  "tracked_active_count": 14,
+  "updated_sgt": "2027-01-01 13:08",
   "verified_winners": [
     {
       "ave_url": "https://ave.ai/token/GntEKXpUQeGSyViPAX2ym5bEYW3HTgtN92DZueFipump-solana",
