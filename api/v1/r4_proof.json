@@ -1,14 +1,14 @@
 {
   "delay_policy_min": 30,
   "full_denominator": {
-    "hit_1_5x": 8,
-    "hit_2x": 5,
-    "hit_2x_rate_pct": 31.2,
+    "hit_1_5x": 7,
+    "hit_2x": 4,
+    "hit_2x_rate_pct": 26.7,
     "hit_3x": 2,
-    "later_rugged_le_0_15x": 13,
+    "later_rugged_le_0_15x": 11,
     "max_peak_x": 5.42,
-    "median_peak_x": 1.66,
-    "tracked_total": 16
+    "median_peak_x": 1.35,
+    "tracked_total": 15
   },
   "recent_alerts": [
     {
@@ -130,19 +130,11 @@
       "symbol": "CHOMPTHUM",
       "trigger_liq_usd": 15574.6,
       "trigger_sgt": "2026-12-29 12:56"
-    },
-    {
-      "mint": "GhCoCJ1r2AuHgZvzn5zGBdH7UFfQfrfBuzyTcGT2pump",
-      "peak_x": 2.16,
-      "src_label": "T9·T9B",
-      "symbol": "AGI",
-      "trigger_liq_usd": 6091.0,
-      "trigger_sgt": "2026-12-29 11:28"
     }
   ],
   "total_published_to_s0": 12,
-  "tracked_active_count": 16,
-  "updated_sgt": "2027-01-01 11:03",
+  "tracked_active_count": 15,
+  "updated_sgt": "2027-01-01 11:28",
   "verified_winners": [
     {
       "ave_url": "https://ave.ai/token/GntEKXpUQeGSyViPAX2ym5bEYW3HTgtN92DZueFipump-solana",
