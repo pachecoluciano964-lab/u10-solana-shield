@@ -240,7 +240,7 @@
   "today_pnl_usd": 9.72,
   "total_withdrawn_usd": 0.0,
   "toxic_ant_bot_24h": 3,
-  "toxic_blocks_24h": 110,
+  "toxic_blocks_24h": 108,
   "toxic_top": [
     {
       "ave_url": "https://ave.ai/token/F7ZMmoVdxeGWg1ont2MW6WggMtHyM4RgzjjufLS8pump-solana",
@@ -251,25 +251,25 @@
       "symbol": "LASTCOIN"
     },
     {
+      "ave_url": "https://ave.ai/token/ErZiDUifTJec2St3xw8ckdoPQvaA6pSKWx65t71upump-solana",
+      "evidence": "Rug高危·Bot54%·99%刷量·发18687币",
+      "kind": "安检高危",
+      "mint": "ErZiDUifTJec2St3xw8ckdoPQvaA6pSKWx65t71upump",
+      "pump_url": "https://pump.fun/coin/ErZiDUifTJec2St3xw8ckdoPQvaA6pSKWx65t71upump",
+      "symbol": "XQCGames"
+    },
+    {
       "ave_url": "https://ave.ai/token/H6b3qreKs5nfqnZBkVWcgw1EfGFTN7MG4oXYtnVHpump-solana",
       "evidence": "Rug高危·Bot56%·发439币",
       "kind": "安检高危",
       "mint": "H6b3qreKs5nfqnZBkVWcgw1EfGFTN7MG4oXYtnVHpump",
       "pump_url": "https://pump.fun/coin/H6b3qreKs5nfqnZBkVWcgw1EfGFTN7MG4oXYtnVHpump",
       "symbol": "speedrun"
-    },
-    {
-      "ave_url": "",
-      "evidence": "5m买家331",
-      "kind": "蚂蚁刷单",
-      "mint": "",
-      "pump_url": "",
-      "symbol": "365"
     }
   ],
-  "toxic_unique_24h": 76,
-  "updated_sgt": "2027-01-01 11:53",
-  "updated_ts": 1798775590.3,
+  "toxic_unique_24h": 74,
+  "updated_sgt": "2027-01-01 12:17",
+  "updated_ts": 1798777030.2,
   "vault_locked_usd": 2.04,
   "version": "U10-V7.0",
   "vip_active_seats": 0,
