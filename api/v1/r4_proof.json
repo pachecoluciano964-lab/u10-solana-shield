@@ -5,7 +5,7 @@
     "hit_2x": 5,
     "hit_2x_rate_pct": 31.2,
     "hit_3x": 2,
-    "later_rugged_le_0_15x": 14,
+    "later_rugged_le_0_15x": 13,
     "max_peak_x": 5.42,
     "median_peak_x": 1.66,
     "tracked_total": 16
@@ -142,7 +142,7 @@
   ],
   "total_published_to_s0": 12,
   "tracked_active_count": 16,
-  "updated_sgt": "2027-01-01 10:38",
+  "updated_sgt": "2027-01-01 11:03",
   "verified_winners": [
     {
       "ave_url": "https://ave.ai/token/GntEKXpUQeGSyViPAX2ym5bEYW3HTgtN92DZueFipump-solana",
