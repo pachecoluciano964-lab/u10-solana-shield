@@ -3,12 +3,12 @@
   "full_denominator": {
     "hit_1_5x": 7,
     "hit_2x": 4,
-    "hit_2x_rate_pct": 30.8,
+    "hit_2x_rate_pct": 33.3,
     "hit_3x": 2,
     "later_rugged_le_0_15x": 10,
     "max_peak_x": 5.42,
-    "median_peak_x": 1.66,
-    "tracked_total": 13
+    "median_peak_x": 1.81,
+    "tracked_total": 12
   },
   "recent_alerts": [
     {
@@ -106,19 +106,11 @@
       "symbol": "LUNARLINK",
       "trigger_liq_usd": 6441.7,
       "trigger_sgt": "2026-12-29 20:54"
-    },
-    {
-      "mint": "BVLW7v4iiorazpemtb16q2HyH5QcV7pLFpGACMy5pump",
-      "peak_x": 1.13,
-      "src_label": "R4大市值观察",
-      "symbol": "QUANT",
-      "trigger_liq_usd": 65171.2,
-      "trigger_sgt": "2026-12-29 17:45"
     }
   ],
   "total_published_to_s0": 12,
-  "tracked_active_count": 13,
-  "updated_sgt": "2027-01-01 17:43",
+  "tracked_active_count": 12,
+  "updated_sgt": "2027-01-01 18:33",
   "verified_winners": [
     {
       "ave_url": "https://ave.ai/token/GntEKXpUQeGSyViPAX2ym5bEYW3HTgtN92DZueFipump-solana",
