@@ -12,6 +12,14 @@
   },
   "recent_alerts": [
     {
+      "mint": "FCHZW17ckPQUnSirpC6cj4XESgcsoHBhiujWuTZFpump",
+      "peak_x": 1.11,
+      "src_label": "000实盘·GRAD",
+      "symbol": "GMP",
+      "trigger_liq_usd": 6012.4,
+      "trigger_sgt": "2027-01-01 08:21"
+    },
+    {
       "mint": "GntEKXpUQeGSyViPAX2ym5bEYW3HTgtN92DZueFipump",
       "peak_x": 2.07,
       "src_label": "000实盘·毕业增补",
@@ -142,7 +150,7 @@
   ],
   "total_published_to_s0": 12,
   "tracked_active_count": 17,
-  "updated_sgt": "2027-01-01 08:33",
+  "updated_sgt": "2027-01-01 08:58",
   "verified_winners": [
     {
       "ave_url": "https://ave.ai/token/GntEKXpUQeGSyViPAX2ym5bEYW3HTgtN92DZueFipump-solana",
