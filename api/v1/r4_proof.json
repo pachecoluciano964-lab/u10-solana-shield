@@ -3,12 +3,12 @@
   "full_denominator": {
     "hit_1_5x": 7,
     "hit_2x": 4,
-    "hit_2x_rate_pct": 28.6,
+    "hit_2x_rate_pct": 30.8,
     "hit_3x": 2,
-    "later_rugged_le_0_15x": 11,
+    "later_rugged_le_0_15x": 10,
     "max_peak_x": 5.42,
     "median_peak_x": 1.66,
-    "tracked_total": 14
+    "tracked_total": 13
   },
   "recent_alerts": [
     {
@@ -114,19 +114,11 @@
       "symbol": "QUANT",
       "trigger_liq_usd": 65171.2,
       "trigger_sgt": "2026-12-29 17:45"
-    },
-    {
-      "mint": "vmyEdr4fSC5eLX6NBEHDpfs3iKn8fEF3QzdaeVNdGD7",
-      "peak_x": 1.0,
-      "src_label": "000实盘·毕业增补",
-      "symbol": "BONNIE",
-      "trigger_liq_usd": 6569.1,
-      "trigger_sgt": "2026-12-29 16:45"
     }
   ],
   "total_published_to_s0": 12,
-  "tracked_active_count": 14,
-  "updated_sgt": "2027-01-01 16:03",
+  "tracked_active_count": 13,
+  "updated_sgt": "2027-01-01 16:53",
   "verified_winners": [
     {
       "ave_url": "https://ave.ai/token/GntEKXpUQeGSyViPAX2ym5bEYW3HTgtN92DZueFipump-solana",
