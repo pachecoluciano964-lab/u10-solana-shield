@@ -360,7 +360,7 @@
     "today_pnl_usd": 0,
     "total_withdrawn_usd": 0.0,
     "toxic_ant_bot_24h": 3,
-    "toxic_blocks_24h": 106,
+    "toxic_blocks_24h": 108,
     "toxic_top": [
       {
         "ave_url": "https://ave.ai/token/E4LGPw8ARkeBbcbtT4u25JjGtsWsn1BWcMbMkHFJpump-solana",
@@ -379,17 +379,17 @@
         "symbol": "GROK5"
       },
       {
-        "ave_url": "https://ave.ai/token/CNyJwBwUkPjnRyDctJpuMMJTtkXpAktvkWvhgwjPXxuG-solana",
-        "evidence": "Rug高危·100%刷量",
+        "ave_url": "https://ave.ai/token/GthVWmqPfbmqvbvidE5fXM3es9jb4rQbRbhBLhYWpump-solana",
+        "evidence": "Rug高危·Bot42%·发41币",
         "kind": "安检高危",
-        "mint": "CNyJwBwUkPjnRyDctJpuMMJTtkXpAktvkWvhgwjPXxuG",
-        "pump_url": "https://pump.fun/coin/CNyJwBwUkPjnRyDctJpuMMJTtkXpAktvkWvhgwjPXxuG",
-        "symbol": "Claude AI"
+        "mint": "GthVWmqPfbmqvbvidE5fXM3es9jb4rQbRbhBLhYWpump",
+        "pump_url": "https://pump.fun/coin/GthVWmqPfbmqvbvidE5fXM3es9jb4rQbRbhBLhYWpump",
+        "symbol": "GROKLET"
       }
     ],
     "toxic_unique_24h": 74,
-    "updated_sgt": "2027-01-02 03:17",
-    "updated_ts": 1798831029.9,
+    "updated_sgt": "2027-01-02 03:44",
+    "updated_ts": 1798832649.9,
     "vault_locked_usd": 2.04,
     "version": "U10-V7.0",
     "vip_active_seats": 0,
@@ -510,17 +510,17 @@
         "symbol": "GROK5"
       },
       {
-        "ave_url": "https://ave.ai/token/CNyJwBwUkPjnRyDctJpuMMJTtkXpAktvkWvhgwjPXxuG-solana",
-        "evidence": "Rug高危·100%刷量",
+        "ave_url": "https://ave.ai/token/GthVWmqPfbmqvbvidE5fXM3es9jb4rQbRbhBLhYWpump-solana",
+        "evidence": "Rug高危·Bot42%·发41币",
         "kind": "安检高危",
-        "mint": "CNyJwBwUkPjnRyDctJpuMMJTtkXpAktvkWvhgwjPXxuG",
-        "pump_url": "https://pump.fun/coin/CNyJwBwUkPjnRyDctJpuMMJTtkXpAktvkWvhgwjPXxuG",
-        "symbol": "Claude AI"
+        "mint": "GthVWmqPfbmqvbvidE5fXM3es9jb4rQbRbhBLhYWpump",
+        "pump_url": "https://pump.fun/coin/GthVWmqPfbmqvbvidE5fXM3es9jb4rQbRbhBLhYWpump",
+        "symbol": "GROKLET"
       }
     ],
-    "total_blocks_24h": 106,
+    "total_blocks_24h": 108,
     "unique_tokens_24h": 74,
-    "updated_sgt": "2027-01-02 03:17",
+    "updated_sgt": "2027-01-02 03:44",
     "version": "U10-V7.0"
   },
   "version": "U10-V7.0"
