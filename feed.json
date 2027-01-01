@@ -8,8 +8,8 @@
     {
       "id": "u10-toxic-2027-01-01",
       "url": "https://pachecoluciano964-lab.github.io/u10-solana-shield/toxic.html",
-      "title": "🚨 U10 Aegis V7.0 Solana 24h Blocked Toxic Pools (81 Flagged / 117 Hits)",
-      "content_text": "Live 24h Solana & Pump.fun toxic pool interceptions: 81 unique tokens (117 blocks). Test 1s Zero-Collision Rug Guard Demo in DM: https://t.me/u10_shield_bot?start=try_json",
+      "title": "🚨 U10 Aegis V7.0 Solana 24h Blocked Toxic Pools (79 Flagged / 115 Hits)",
+      "content_text": "Live 24h Solana & Pump.fun toxic pool interceptions: 79 unique tokens (115 blocks). Test 1s Zero-Collision Rug Guard Demo in DM: https://t.me/u10_shield_bot?start=try_json",
       "tags": [
         "solana",
         "pumpfun",
@@ -38,17 +38,6 @@
         "solana",
         "audit",
         "2027"
-      ]
-    },
-    {
-      "id": "u10-trend-2QdssqtHorHB",
-      "url": "https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-margaret-2qdssq.html",
-      "title": "🔴 Trending Solana Audit: $MARGARET — HIGH RISK (86/100)",
-      "content_text": "Solana CA: 2QdssqtHorHBGmAwa65TjJ6k8K5ub6omZAYNnfdWpump. Instant <1s Telegram scan: https://t.me/u10_shield_bot?start=ca_2QdssqtHorHBGmAwa65TjJ6k8K5ub6omZAYNnfdWpump · Test 1s Group Guard Demo: https://t.me/u10_shield_bot?start=try_json",
-      "tags": [
-        "solana",
-        "audit",
-        "margaret"
       ]
     },
     {
@@ -82,6 +71,17 @@
         "solana",
         "audit",
         "sydney"
+      ]
+    },
+    {
+      "id": "u10-trend-EHUK2zbKeDSX",
+      "url": "https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-fart-ehuk2z.html",
+      "title": "🔴 Trending Solana Audit: $FART — HIGH RISK (86/100)",
+      "content_text": "Solana CA: EHUK2zbKeDSX3L5nJdHrRUx6Lm6Ruf2kH2mmd1azCMQe. Instant <1s Telegram scan: https://t.me/u10_shield_bot?start=ca_EHUK2zbKeDSX3L5nJdHrRUx6Lm6Ruf2kH2mmd1azCMQe · Test 1s Group Guard Demo: https://t.me/u10_shield_bot?start=try_json",
+      "tags": [
+        "solana",
+        "audit",
+        "fart"
       ]
     },
     {

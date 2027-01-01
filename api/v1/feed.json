@@ -366,7 +366,7 @@
     "today_pnl_usd": 9.72,
     "total_withdrawn_usd": 0.0,
     "toxic_ant_bot_24h": 5,
-    "toxic_blocks_24h": 117,
+    "toxic_blocks_24h": 115,
     "toxic_top": [
       {
         "ave_url": "https://ave.ai/token/F7ZMmoVdxeGWg1ont2MW6WggMtHyM4RgzjjufLS8pump-solana",
@@ -393,9 +393,9 @@
         "symbol": "XQCGames"
       }
     ],
-    "toxic_unique_24h": 81,
-    "updated_sgt": "2027-01-01 18:56",
-    "updated_ts": 1798800969.6,
+    "toxic_unique_24h": 79,
+    "updated_sgt": "2027-01-01 19:23",
+    "updated_ts": 1798802589.7,
     "vault_locked_usd": 2.04,
     "version": "U10-V7.0",
     "vip_active_seats": 0,
@@ -524,9 +524,9 @@
         "symbol": "XQCGames"
       }
     ],
-    "total_blocks_24h": 117,
-    "unique_tokens_24h": 81,
-    "updated_sgt": "2027-01-01 18:56",
+    "total_blocks_24h": 115,
+    "unique_tokens_24h": 79,
+    "updated_sgt": "2027-01-01 19:23",
     "version": "U10-V7.0"
   },
   "version": "U10-V7.0"
