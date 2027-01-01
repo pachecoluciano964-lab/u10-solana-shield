@@ -8,8 +8,8 @@
     {
       "id": "u10-toxic-2027-01-01",
       "url": "https://pachecoluciano964-lab.github.io/u10-solana-shield/toxic.html",
-      "title": "🚨 U10 Aegis V7.0 Solana 24h Blocked Toxic Pools (84 Flagged / 121 Hits)",
-      "content_text": "Live 24h Solana & Pump.fun toxic pool interceptions: 84 unique tokens (121 blocks). Test 1s Zero-Collision Rug Guard Demo in DM: https://t.me/u10_shield_bot?start=try_json",
+      "title": "🚨 U10 Aegis V7.0 Solana 24h Blocked Toxic Pools (85 Flagged / 120 Hits)",
+      "content_text": "Live 24h Solana & Pump.fun toxic pool interceptions: 85 unique tokens (120 blocks). Test 1s Zero-Collision Rug Guard Demo in DM: https://t.me/u10_shield_bot?start=try_json",
       "tags": [
         "solana",
         "pumpfun",
@@ -41,14 +41,14 @@
       ]
     },
     {
-      "id": "u10-trend-8LfGm2V7n27J",
-      "url": "https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-2027-8lfgm2.html",
-      "title": "🟢 Trending Solana Audit: $2027 — CLEANER POOL (30/100)",
-      "content_text": "Solana CA: 8LfGm2V7n27JRxdNuJsWoWJxHCwtDGZUxU3SU1wpump. Instant <1s Telegram scan: https://t.me/u10_shield_bot?start=ca_8LfGm2V7n27JRxdNuJsWoWJxHCwtDGZUxU3SU1wpump · Test 1s Group Guard Demo: https://t.me/u10_shield_bot?start=try_json",
+      "id": "u10-trend-Dz1PP5b9Znyi",
+      "url": "https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-fartybird-dz1pp5.html",
+      "title": "🔴 Trending Solana Audit: $FARTYBIRD — HIGH RISK (98/100)",
+      "content_text": "Solana CA: Dz1PP5b9ZnyiGrowD6CWc8PmfFMkdABBdapmZt3apump. Instant <1s Telegram scan: https://t.me/u10_shield_bot?start=ca_Dz1PP5b9ZnyiGrowD6CWc8PmfFMkdABBdapmZt3apump · Test 1s Group Guard Demo: https://t.me/u10_shield_bot?start=try_json",
       "tags": [
         "solana",
         "audit",
-        "2027"
+        "fartybird"
       ]
     },
     {
@@ -60,17 +60,6 @@
         "solana",
         "audit",
         "first2027"
-      ]
-    },
-    {
-      "id": "u10-trend-Dz1PP5b9Znyi",
-      "url": "https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-fartybird-dz1pp5.html",
-      "title": "🟡 Trending Solana Audit: $FARTYBIRD — CAUTION (40/100)",
-      "content_text": "Solana CA: Dz1PP5b9ZnyiGrowD6CWc8PmfFMkdABBdapmZt3apump. Instant <1s Telegram scan: https://t.me/u10_shield_bot?start=ca_Dz1PP5b9ZnyiGrowD6CWc8PmfFMkdABBdapmZt3apump · Test 1s Group Guard Demo: https://t.me/u10_shield_bot?start=try_json",
-      "tags": [
-        "solana",
-        "audit",
-        "fartybird"
       ]
     },
     {
@@ -93,6 +82,17 @@
         "solana",
         "audit",
         "fart"
+      ]
+    },
+    {
+      "id": "u10-trend-Avn8xi7uKaAS",
+      "url": "https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-ssp-avn8xi.html",
+      "title": "🔴 Trending Solana Audit: $SSP — HIGH RISK (98/100)",
+      "content_text": "Solana CA: Avn8xi7uKaASfmeduDMCo9woZRXfNVqCMQ7iQ3n8pump. Instant <1s Telegram scan: https://t.me/u10_shield_bot?start=ca_Avn8xi7uKaASfmeduDMCo9woZRXfNVqCMQ7iQ3n8pump · Test 1s Group Guard Demo: https://t.me/u10_shield_bot?start=try_json",
+      "tags": [
+        "solana",
+        "audit",
+        "ssp"
       ]
     }
   ]
