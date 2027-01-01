@@ -360,7 +360,7 @@
     "today_pnl_usd": 0,
     "total_withdrawn_usd": 0.0,
     "toxic_ant_bot_24h": 3,
-    "toxic_blocks_24h": 110,
+    "toxic_blocks_24h": 111,
     "toxic_top": [
       {
         "ave_url": "https://ave.ai/token/E4LGPw8ARkeBbcbtT4u25JjGtsWsn1BWcMbMkHFJpump-solana",
@@ -388,8 +388,8 @@
       }
     ],
     "toxic_unique_24h": 75,
-    "updated_sgt": "2027-01-02 04:32",
-    "updated_ts": 1798835530.1,
+    "updated_sgt": "2027-01-02 04:56",
+    "updated_ts": 1798836970.1,
     "vault_locked_usd": 2.04,
     "version": "U10-V7.0",
     "vip_active_seats": 0,
@@ -518,9 +518,9 @@
         "symbol": "GROKLET"
       }
     ],
-    "total_blocks_24h": 110,
+    "total_blocks_24h": 111,
     "unique_tokens_24h": 75,
-    "updated_sgt": "2027-01-02 04:32",
+    "updated_sgt": "2027-01-02 04:56",
     "version": "U10-V7.0"
   },
   "version": "U10-V7.0"
