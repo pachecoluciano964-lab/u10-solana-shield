@@ -1,16 +1,24 @@
 {
   "delay_policy_min": 30,
   "full_denominator": {
-    "hit_1_5x": 5,
+    "hit_1_5x": 6,
     "hit_2x": 3,
-    "hit_2x_rate_pct": 30.0,
+    "hit_2x_rate_pct": 27.3,
     "hit_3x": 1,
     "later_rugged_le_0_15x": 9,
     "max_peak_x": 5.23,
     "median_peak_x": 1.66,
-    "tracked_total": 10
+    "tracked_total": 11
   },
   "recent_alerts": [
+    {
+      "mint": "8sxXWBdybdDgbT34Pea2Rj2L6vtvJUPkNEdgdNZopump",
+      "peak_x": 1.97,
+      "src_label": "R4早期深池",
+      "symbol": "CREATE",
+      "trigger_liq_usd": 15246.5,
+      "trigger_sgt": "2027-01-02 09:41"
+    },
     {
       "mint": "6v5tQ1GXJ7gB9zBzMRpsHnTcYDw6b3sFTnSWZGm6pump",
       "peak_x": 1.0,
@@ -92,10 +100,21 @@
       "trigger_sgt": "2026-12-30 11:30"
     }
   ],
-  "total_published_to_s0": 13,
-  "tracked_active_count": 10,
-  "updated_sgt": "2027-01-02 09:33",
+  "total_published_to_s0": 14,
+  "tracked_active_count": 11,
+  "updated_sgt": "2027-01-02 10:23",
   "verified_winners": [
+    {
+      "ave_url": "https://ave.ai/token/8sxXWBdybdDgbT34Pea2Rj2L6vtvJUPkNEdgdNZopump-solana",
+      "bot_audit_url": "https://t.me/u10_shield_bot?start=ca_8sxXWBdybdDgbT34Pea2Rj2L6vtvJUPkNEdgdNZopump",
+      "delay_min": 42,
+      "mint": "8sxXWBdybdDgbT34Pea2Rj2L6vtvJUPkNEdgdNZopump",
+      "peak_x": 1.97,
+      "src_label": "R4早期深池",
+      "symbol": "CREATE",
+      "trigger_liq_usd": 15246.5,
+      "trigger_sgt": "2027-01-02 09:41"
+    },
     {
       "ave_url": "https://ave.ai/token/6UJ1LNPveCJiw3jHrhs4327LT7BFjxGuDUCKSDKEpump-solana",
       "bot_audit_url": "https://t.me/u10_shield_bot?start=ca_6UJ1LNPveCJiw3jHrhs4327LT7BFjxGuDUCKSDKEpump",
@@ -240,6 +259,6 @@
       "trigger_sgt": "2026-12-28 15:40"
     }
   ],
-  "verified_winners_count": 13,
+  "verified_winners_count": 14,
   "version": "U10-R4DelayedProof-v1.0"
 }
