@@ -32,12 +32,23 @@
     {
       "id": "u10-trend-29n419Snr2pF",
       "url": "https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-greg-29n419.html",
-      "title": "🔴 Trending Solana Audit: $GREG — HIGH RISK (98/100)",
+      "title": "🔴 Trending Solana Audit: $GREG — HIGH RISK (94/100)",
       "content_text": "Solana CA: 29n419Snr2pFg9s8wUqb9xAL4tnwF5Axr6qjjWLBpump. Instant <1s Telegram scan: https://t.me/u10_shield_bot?start=ca_29n419Snr2pFg9s8wUqb9xAL4tnwF5Axr6qjjWLBpump · Test 1s Group Guard Demo: https://t.me/u10_shield_bot?start=try_json",
       "tags": [
         "solana",
         "audit",
         "greg"
+      ]
+    },
+    {
+      "id": "u10-trend-4hNTcywjsx59",
+      "url": "https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-bool-4hntcy.html",
+      "title": "🔴 Trending Solana Audit: $BOOL — HIGH RISK (98/100)",
+      "content_text": "Solana CA: 4hNTcywjsx59GrTdwGScB1Lp2njHmo69FkEzntv9pump. Instant <1s Telegram scan: https://t.me/u10_shield_bot?start=ca_4hNTcywjsx59GrTdwGScB1Lp2njHmo69FkEzntv9pump · Test 1s Group Guard Demo: https://t.me/u10_shield_bot?start=try_json",
+      "tags": [
+        "solana",
+        "audit",
+        "bool"
       ]
     },
     {
@@ -60,17 +71,6 @@
         "solana",
         "audit",
         "sx3"
-      ]
-    },
-    {
-      "id": "u10-trend-4hNTcywjsx59",
-      "url": "https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-bool-4hntcy.html",
-      "title": "🔴 Trending Solana Audit: $BOOL — HIGH RISK (86/100)",
-      "content_text": "Solana CA: 4hNTcywjsx59GrTdwGScB1Lp2njHmo69FkEzntv9pump. Instant <1s Telegram scan: https://t.me/u10_shield_bot?start=ca_4hNTcywjsx59GrTdwGScB1Lp2njHmo69FkEzntv9pump · Test 1s Group Guard Demo: https://t.me/u10_shield_bot?start=try_json",
-      "tags": [
-        "solana",
-        "audit",
-        "bool"
       ]
     },
     {

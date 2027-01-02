@@ -12,6 +12,14 @@
   },
   "recent_alerts": [
     {
+      "mint": "F7nBpoJDfbDkadxcjtzUUnDvXDVRAVezuTtNXwKpump",
+      "peak_x": 1.0,
+      "src_label": "000实盘·毕业增补",
+      "symbol": "Koko",
+      "trigger_liq_usd": 5456.0,
+      "trigger_sgt": "2027-01-02 19:47"
+    },
+    {
       "mint": "Atm5RWhLaTbmCL8Zv4eRBSof1qrRF95hGtaqjjZvpump",
       "peak_x": 1.0,
       "src_label": "R4大市值观察",
@@ -94,7 +102,7 @@
   ],
   "total_published_to_s0": 14,
   "tracked_active_count": 11,
-  "updated_sgt": "2027-01-02 19:58",
+  "updated_sgt": "2027-01-02 20:48",
   "verified_winners": [
     {
       "ave_url": "https://ave.ai/token/8sxXWBdybdDgbT34Pea2Rj2L6vtvJUPkNEdgdNZopump-solana",
