@@ -12,6 +12,14 @@
   },
   "recent_alerts": [
     {
+      "mint": "4v7bGHbDi5o4gCVgxGKRTq3WLKJVNy8WkF2adfs1pump",
+      "peak_x": 1.45,
+      "src_label": "000实盘·毕业增补",
+      "symbol": "MOAB",
+      "trigger_liq_usd": 5132.0,
+      "trigger_sgt": "2027-01-03 00:17"
+    },
+    {
       "mint": "Ame6TgGv6N5CjhmddvY48WdWK7aHAUxzhHWQeEFqpump",
       "peak_x": 1.0,
       "src_label": "000实盘·GRAD",
@@ -110,7 +118,7 @@
   ],
   "total_published_to_s0": 14,
   "tracked_active_count": 13,
-  "updated_sgt": "2027-01-03 00:33",
+  "updated_sgt": "2027-01-03 01:18",
   "verified_winners": [
     {
       "ave_url": "https://ave.ai/token/8sxXWBdybdDgbT34Pea2Rj2L6vtvJUPkNEdgdNZopump-solana",
