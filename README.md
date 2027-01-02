@@ -11,12 +11,12 @@
 > **🧪 Test 1s Rug Guard Demo in DM First (Zero Risk)**: https://t.me/u10_shield_bot?start=try_gh
 > **Free `<1s` Telegram CA Scanner (S0 Open)**: https://t.me/u10_shield_bot?start=try_gh
 > **100% Non-Custodial Live Proof Channel (S0 Open)**: https://t.me/u10_lab
-> **Last Synced**: `2027-01-03 00:08 UTC+8`
+> **Last Synced**: `2027-01-03 00:58 UTC+8`
 ---
 
-## ⚡ Live Verified S1 Radar Catches (30m Delayed · Full Denominator · Updated `2027-01-02 23:43 UTC+8`)
+## ⚡ Live Verified S1 Radar Catches (30m Delayed · Full Denominator · Updated `2027-01-03 00:33 UTC+8`)
 
-> 📊 **Full Denominator Honesty**: `3/12` tracked alerts hit >=2x (`25.0%`, median `×1.00`), while `11/12` later retraced <=0.15x (**peak ≠ realized profit** · [Raw JSON](api/v1/r4_proof.json)).
+> 📊 **Full Denominator Honesty**: `3/13` tracked alerts hit >=2x (`23.1%`, median `×1.00`), while `11/13` later retraced <=0.15x (**peak ≠ realized profit** · [Raw JSON](api/v1/r4_proof.json)).
 
 Every catch below was timestamped live in our private **S1 Radar Pro** feed (`@u10_shield_bot`) and auto-verified >=30m later on-chain (`Zero Editing` · [Raw JSON](api/v1/r4_proof.json)):
 
@@ -42,29 +42,28 @@ Every catch below was timestamped live in our private **S1 Radar Pro** feed (`@u
 | :--- | :--- |
 | **System Version & Trading Core** | **SkyDome · 天穹指挥舱（破晓五锋 S1.5）** (`T0` Flywheel · `T1` Core · `T3` Grad · `T9B` Mid-Pool) |
 | **Seat 000 Public Live Track Record** | Day 18 · **Verified 16/24 (66.7% WR · 24 Trades)** · Realized `-12.96 U` *(auto-updated on every closed trade)* |
-| **T4 Non-Pump Probe (LaunchLab / DBC · Isolated 1U)** | **4 buys** · Net `-0.82 U` *(physically isolated from V4.8-M4 core)* |
-| **24h Blocked Unique Toxic Tokens** | **104** tokens (151 total blocks, 8 ant-bot wash traps) |
+| **24h Blocked Unique Toxic Tokens** | **99** tokens (145 total blocks, 9 ant-bot wash traps) |
 | **S3 Private Seat Tier (001–020 · 0% Fee)** | **Ultra-Scarce 20-Seat Cap** *(Public opens when Seat-000 equity >= $110U · Genesis `$399` / Early `$699` / Std `$999` · No 7d Trial)* ([Join Waitlist](https://t.me/u10_shield_bot?start=vipwait)) |
 | **Seat 000 Wallet (Solscan Proof)** | [`（已脱敏）`](（已脱敏）) |
 | **Open Machine-Readable Feeds** | [RSS 2.0](https://pachecoluciano964-lab.github.io/u10-solana-shield/feed.xml) · [Trending Audit JSON](https://pachecoluciano964-lab.github.io/u10-solana-shield/api/v1/trending_audit.json) · [R4 Proof JSON](https://pachecoluciano964-lab.github.io/u10-solana-shield/api/v1/r4_proof.json) · [Toxic 24h JSON](https://pachecoluciano964-lab.github.io/u10-solana-shield/api/v1/toxic_24h.json) · [Public Feed JSON](https://pachecoluciano964-lab.github.io/u10-solana-shield/api/v1/feed.json) |
 ---
 
-## 🔥 Live Trending Solana Tokens — Hourly RugCheck & Liquidity Audit (`2027-01-03 00:08 UTC+8`)
+## 🔥 Live Trending Solana Tokens — Hourly RugCheck & Liquidity Audit (`2027-01-03 00:58 UTC+8`)
 
 Auto-audited hourly from live high-volume Solana / Pump.fun pairs (DexScreener + RugCheck + 10U Shield). See full report in [TRENDING_AUDIT.md](./TRENDING_AUDIT.md) or [JSON API](https://pachecoluciano964-lab.github.io/u10-solana-shield/api/v1/trending_audit.json).
 
 | Trending Token | 24h Vol | Liquidity | 10U Verdict | Full Solana CA | Instant Verify |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **$GREG** | $1.41M | $30.9K | 🔴 HIGH RISK (94/100) | `29n419Snr2pFg9s8wUqb9xAL4tnwF5Axr6qjjWLBpump` | [Audit](https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-greg-29n419.html) · [1s Bot Scan](https://t.me/u10_shield_bot?start=ca_29n419Snr2pFg9s8wUqb9xAL4tnwF5Axr6qjjWLBpump) |
-| **$SX3** | $589.6K | $31.1K | 🔴 HIGH RISK (98/100) | `E4LGPw8ARkeBbcbtT4u25JjGtsWsn1BWcMbMkHFJpump` | [Audit](https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-sx3-e4lgpw.html) · [1s Bot Scan](https://t.me/u10_shield_bot?start=ca_E4LGPw8ARkeBbcbtT4u25JjGtsWsn1BWcMbMkHFJpump) |
-| **$PEACE** | $553.2K | $2.7K | 🔴 HIGH RISK (80/100) | `Avuer89eMypS9juvoG5cNq9WkxsSTcSB9XmqbFWbpump` | [Audit](https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-peace-avuer8.html) · [1s Bot Scan](https://t.me/u10_shield_bot?start=ca_Avuer89eMypS9juvoG5cNq9WkxsSTcSB9XmqbFWbpump) |
-| **$MCF** | $459.0K | $16.9K | 🟡 CAUTION (52/100) | `2KDyNrp1WAuMZs4JwU5tti77tVrvzUYZT1QyF8xYpump` | [Audit](https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-mcf-2kdynr.html) · [1s Bot Scan](https://t.me/u10_shield_bot?start=ca_2KDyNrp1WAuMZs4JwU5tti77tVrvzUYZT1QyF8xYpump) |
-| **$GROKCADE** | $449.8K | $17.1K | 🔴 HIGH RISK (98/100) | `6tJh8FfGognvEbMKmgSPWguH3kFGxLnizSKdvKJApump` | [Audit](https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-grokcade-6tjh8f.html) · [1s Bot Scan](https://t.me/u10_shield_bot?start=ca_6tJh8FfGognvEbMKmgSPWguH3kFGxLnizSKdvKJApump) |
-| **$GROK5FUN** | $258.3K | $8.4K | 🔴 HIGH RISK (98/100) | `R38cmB19Cu8dTdWSZNWG5Accd8YhG2HQ3pm1YQ7pump` | [Audit](https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-grok5fun-r38cmb.html) · [1s Bot Scan](https://t.me/u10_shield_bot?start=ca_R38cmB19Cu8dTdWSZNWG5Accd8YhG2HQ3pm1YQ7pump) |
-| **$ACN** | $257.2K | $8.2K | 🔴 HIGH RISK (98/100) | `AS24AUzStMTyKCf5vVpVYAMefQL7bxvLpSB4gTQBpump` | [Audit](https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-acn-as24au.html) · [1s Bot Scan](https://t.me/u10_shield_bot?start=ca_AS24AUzStMTyKCf5vVpVYAMefQL7bxvLpSB4gTQBpump) |
-| **$BASK** | $218.4K | $7.7K | 🔴 HIGH RISK (98/100) | `BpeeDo1k9eCTnp7kftrY1y1pLu3DTqv7dWGWkQ9BBwUc` | [Audit](https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-bask-bpeedo.html) · [1s Bot Scan](https://t.me/u10_shield_bot?start=ca_BpeeDo1k9eCTnp7kftrY1y1pLu3DTqv7dWGWkQ9BBwUc) |
+| **$GREG** | $1.45M | $31.8K | 🔴 HIGH RISK (94/100) | `29n419Snr2pFg9s8wUqb9xAL4tnwF5Axr6qjjWLBpump` | [Audit](https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-greg-29n419.html) · [1s Bot Scan](https://t.me/u10_shield_bot?start=ca_29n419Snr2pFg9s8wUqb9xAL4tnwF5Axr6qjjWLBpump) |
+| **$MCF** | $650.8K | $13.7K | 🟡 CAUTION (52/100) | `2KDyNrp1WAuMZs4JwU5tti77tVrvzUYZT1QyF8xYpump` | [Audit](https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-mcf-2kdynr.html) · [1s Bot Scan](https://t.me/u10_shield_bot?start=ca_2KDyNrp1WAuMZs4JwU5tti77tVrvzUYZT1QyF8xYpump) |
+| **$SX3** | $605.3K | $32.4K | 🔴 HIGH RISK (98/100) | `E4LGPw8ARkeBbcbtT4u25JjGtsWsn1BWcMbMkHFJpump` | [Audit](https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-sx3-e4lgpw.html) · [1s Bot Scan](https://t.me/u10_shield_bot?start=ca_E4LGPw8ARkeBbcbtT4u25JjGtsWsn1BWcMbMkHFJpump) |
+| **$PEACE** | $554.0K | $2.4K | 🔴 HIGH RISK (80/100) | `Avuer89eMypS9juvoG5cNq9WkxsSTcSB9XmqbFWbpump` | [Audit](https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-peace-avuer8.html) · [1s Bot Scan](https://t.me/u10_shield_bot?start=ca_Avuer89eMypS9juvoG5cNq9WkxsSTcSB9XmqbFWbpump) |
+| **$GROK5FUN** | $272.5K | $6.1K | 🔴 HIGH RISK (98/100) | `R38cmB19Cu8dTdWSZNWG5Accd8YhG2HQ3pm1YQ7pump` | [Audit](https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-grok5fun-r38cmb.html) · [1s Bot Scan](https://t.me/u10_shield_bot?start=ca_R38cmB19Cu8dTdWSZNWG5Accd8YhG2HQ3pm1YQ7pump) |
+| **$ACN** | $262.9K | $6.0K | 🔴 HIGH RISK (98/100) | `AS24AUzStMTyKCf5vVpVYAMefQL7bxvLpSB4gTQBpump` | [Audit](https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-acn-as24au.html) · [1s Bot Scan](https://t.me/u10_shield_bot?start=ca_AS24AUzStMTyKCf5vVpVYAMefQL7bxvLpSB4gTQBpump) |
+| **$LEAGUE** | $175.0K | $20.8K | 🟡 CAUTION (52/100) | `G38J8gR3v4Ar7iuR6AmWyNoz4uX2Rkouzea5HDSzpump` | [Audit](https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-league-g38j8g.html) · [1s Bot Scan](https://t.me/u10_shield_bot?start=ca_G38J8gR3v4Ar7iuR6AmWyNoz4uX2Rkouzea5HDSzpump) |
 | **$KOKO** | $174.3K | $1.2K | 🔴 HIGH RISK (80/100) | `7qykUk7Ahr88S2yLehbvaT3CCKfmu76WUob7eWcQpump` | [Audit](https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-koko-7qykuk.html) · [1s Bot Scan](https://t.me/u10_shield_bot?start=ca_7qykUk7Ahr88S2yLehbvaT3CCKfmu76WUob7eWcQpump) |
-| **$AOH** | $149.4K | $3.6K | 🔴 HIGH RISK (98/100) | `EQLCUSd5VmJTLpGXHstmhYyW3upmukSvRBpXVUePmAoH` | [Audit](https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-aoh-eqlcus.html) · [1s Bot Scan](https://t.me/u10_shield_bot?start=ca_EQLCUSd5VmJTLpGXHstmhYyW3upmukSvRBpXVUePmAoH) |
+| **$SIB** | $149.7K | $2.4K | 🔴 HIGH RISK (98/100) | `7X27cU7aQRNGN5o2MZugYenqzvAJrDbt7enJLLbqpump` | [Audit](https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-sib-7x27cu.html) · [1s Bot Scan](https://t.me/u10_shield_bot?start=ca_7X27cU7aQRNGN5o2MZugYenqzvAJrDbt7enJLLbqpump) |
+| **$AOH** | $149.6K | $3.4K | 🔴 HIGH RISK (98/100) | `EQLCUSd5VmJTLpGXHstmhYyW3upmukSvRBpXVUePmAoH` | [Audit](https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-aoh-eqlcus.html) · [1s Bot Scan](https://t.me/u10_shield_bot?start=ca_EQLCUSd5VmJTLpGXHstmhYyW3upmukSvRBpXVUePmAoH) |
 
 
 ---
