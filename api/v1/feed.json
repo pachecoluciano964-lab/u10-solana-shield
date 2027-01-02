@@ -365,11 +365,11 @@
     "today_pnl_usd": 0,
     "total_withdrawn_usd": 0.0,
     "toxic_ant_bot_24h": 6,
-    "toxic_blocks_24h": 144,
+    "toxic_blocks_24h": 145,
     "toxic_top": [
       {
         "ave_url": "https://ave.ai/token/8BHV4oWLT7shFv1AtvEWBV4UvH1zqeB4PfSAyydzC5yK-solana",
-        "evidence": "Rug高危·Bot60%·100%刷量·发11791币",
+        "evidence": "Rug高危·Bot60%·发11792币",
         "kind": "安检高危",
         "mint": "8BHV4oWLT7shFv1AtvEWBV4UvH1zqeB4PfSAyydzC5yK",
         "pump_url": "https://pump.fun/coin/8BHV4oWLT7shFv1AtvEWBV4UvH1zqeB4PfSAyydzC5yK",
@@ -385,16 +385,16 @@
       },
       {
         "ave_url": "https://ave.ai/token/2wxcSnTcSZgYvBF9kYtEsxQdARcrPZkKmn3jDATRpump-solana",
-        "evidence": "Rug高危·Bot36%",
+        "evidence": "Rug高危·Bot35%",
         "kind": "安检高危",
         "mint": "2wxcSnTcSZgYvBF9kYtEsxQdARcrPZkKmn3jDATRpump",
         "pump_url": "https://pump.fun/coin/2wxcSnTcSZgYvBF9kYtEsxQdARcrPZkKmn3jDATRpump",
         "symbol": "MOAB"
       }
     ],
-    "toxic_unique_24h": 98,
-    "updated_sgt": "2027-01-02 22:26",
-    "updated_ts": 1798899969.4,
+    "toxic_unique_24h": 99,
+    "updated_sgt": "2027-01-02 22:53",
+    "updated_ts": 1798901589.4,
     "vault_locked_usd": 2.04,
     "version": "U10-V7.0",
     "vip_active_seats": 0,
@@ -500,7 +500,7 @@
     "top": [
       {
         "ave_url": "https://ave.ai/token/8BHV4oWLT7shFv1AtvEWBV4UvH1zqeB4PfSAyydzC5yK-solana",
-        "evidence": "Rug高危·Bot60%·100%刷量·发11791币",
+        "evidence": "Rug高危·Bot60%·发11792币",
         "kind": "安检高危",
         "mint": "8BHV4oWLT7shFv1AtvEWBV4UvH1zqeB4PfSAyydzC5yK",
         "pump_url": "https://pump.fun/coin/8BHV4oWLT7shFv1AtvEWBV4UvH1zqeB4PfSAyydzC5yK",
@@ -516,16 +516,16 @@
       },
       {
         "ave_url": "https://ave.ai/token/2wxcSnTcSZgYvBF9kYtEsxQdARcrPZkKmn3jDATRpump-solana",
-        "evidence": "Rug高危·Bot36%",
+        "evidence": "Rug高危·Bot35%",
         "kind": "安检高危",
         "mint": "2wxcSnTcSZgYvBF9kYtEsxQdARcrPZkKmn3jDATRpump",
         "pump_url": "https://pump.fun/coin/2wxcSnTcSZgYvBF9kYtEsxQdARcrPZkKmn3jDATRpump",
         "symbol": "MOAB"
       }
     ],
-    "total_blocks_24h": 144,
-    "unique_tokens_24h": 98,
-    "updated_sgt": "2027-01-02 22:26",
+    "total_blocks_24h": 145,
+    "unique_tokens_24h": 99,
+    "updated_sgt": "2027-01-02 22:53",
     "version": "U10-V7.0"
   },
   "version": "U10-V7.0"

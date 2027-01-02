@@ -12,6 +12,14 @@
   },
   "recent_alerts": [
     {
+      "mint": "3cs7KAx3RP8QNSeSYBppzxkZ5BWVJnnB5EkDq347pump",
+      "peak_x": 1.0,
+      "src_label": "000实盘·毕业增补",
+      "symbol": "code",
+      "trigger_liq_usd": 5206.4,
+      "trigger_sgt": "2027-01-02 21:45"
+    },
+    {
       "mint": "F7nBpoJDfbDkadxcjtzUUnDvXDVRAVezuTtNXwKpump",
       "peak_x": 1.0,
       "src_label": "000实盘·毕业增补",
@@ -102,7 +110,7 @@
   ],
   "total_published_to_s0": 14,
   "tracked_active_count": 12,
-  "updated_sgt": "2027-01-02 22:03",
+  "updated_sgt": "2027-01-02 22:28",
   "verified_winners": [
     {
       "ave_url": "https://ave.ai/token/8sxXWBdybdDgbT34Pea2Rj2L6vtvJUPkNEdgdNZopump-solana",
