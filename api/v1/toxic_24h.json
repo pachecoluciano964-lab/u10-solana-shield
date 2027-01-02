@@ -1,5 +1,5 @@
 {
-  "ant_bot_blocks_24h": 5,
+  "ant_bot_blocks_24h": 6,
   "can_execute": false,
   "channel_url": "https://t.me/u10_lab",
   "top": [
@@ -20,16 +20,16 @@
       "symbol": "MOAB"
     },
     {
-      "ave_url": "https://ave.ai/token/azHfUFZCbCEog9EaUEwFkwRZfGTH6RFWoqpd1Qhpump-solana",
-      "evidence": "Rug高危·发1204币",
+      "ave_url": "https://ave.ai/token/6jT5nLCgN2CsduUsvBB9bPAALvSK5qLQJutkh63gpump-solana",
+      "evidence": "Rug高危",
       "kind": "安检高危",
-      "mint": "azHfUFZCbCEog9EaUEwFkwRZfGTH6RFWoqpd1Qhpump",
-      "pump_url": "https://pump.fun/coin/azHfUFZCbCEog9EaUEwFkwRZfGTH6RFWoqpd1Qhpump",
-      "symbol": "0"
+      "mint": "6jT5nLCgN2CsduUsvBB9bPAALvSK5qLQJutkh63gpump",
+      "pump_url": "https://pump.fun/coin/6jT5nLCgN2CsduUsvBB9bPAALvSK5qLQJutkh63gpump",
+      "symbol": "BARREL"
     }
   ],
-  "total_blocks_24h": 139,
+  "total_blocks_24h": 140,
   "unique_tokens_24h": 97,
-  "updated_sgt": "2027-01-02 19:32",
+  "updated_sgt": "2027-01-02 19:59",
   "version": "U10-V7.0"
 }
