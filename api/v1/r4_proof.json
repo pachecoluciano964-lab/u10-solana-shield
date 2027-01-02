@@ -1,7 +1,7 @@
 {
   "delay_policy_min": 30,
   "full_denominator": {
-    "hit_1_5x": 4,
+    "hit_1_5x": 5,
     "hit_2x": 3,
     "hit_2x_rate_pct": 23.1,
     "hit_3x": 1,
@@ -13,7 +13,7 @@
   "recent_alerts": [
     {
       "mint": "4v7bGHbDi5o4gCVgxGKRTq3WLKJVNy8WkF2adfs1pump",
-      "peak_x": 1.45,
+      "peak_x": 1.89,
       "src_label": "000实盘·毕业增补",
       "symbol": "MOAB",
       "trigger_liq_usd": 5132.0,
@@ -116,10 +116,21 @@
       "trigger_sgt": "2026-12-31 11:35"
     }
   ],
-  "total_published_to_s0": 14,
+  "total_published_to_s0": 15,
   "tracked_active_count": 13,
-  "updated_sgt": "2027-01-03 01:18",
+  "updated_sgt": "2027-01-03 01:23",
   "verified_winners": [
+    {
+      "ave_url": "https://ave.ai/token/4v7bGHbDi5o4gCVgxGKRTq3WLKJVNy8WkF2adfs1pump-solana",
+      "bot_audit_url": "https://t.me/u10_shield_bot?start=ca_4v7bGHbDi5o4gCVgxGKRTq3WLKJVNy8WkF2adfs1pump",
+      "delay_min": 66,
+      "mint": "4v7bGHbDi5o4gCVgxGKRTq3WLKJVNy8WkF2adfs1pump",
+      "peak_x": 1.89,
+      "src_label": "000实盘·毕业增补",
+      "symbol": "MOAB",
+      "trigger_liq_usd": 5132.0,
+      "trigger_sgt": "2027-01-03 00:17"
+    },
     {
       "ave_url": "https://ave.ai/token/8sxXWBdybdDgbT34Pea2Rj2L6vtvJUPkNEdgdNZopump-solana",
       "bot_audit_url": "https://t.me/u10_shield_bot?start=ca_8sxXWBdybdDgbT34Pea2Rj2L6vtvJUPkNEdgdNZopump",
@@ -275,6 +286,6 @@
       "trigger_sgt": "2026-12-28 15:40"
     }
   ],
-  "verified_winners_count": 14,
+  "verified_winners_count": 15,
   "version": "U10-R4DelayedProof-v1.0"
 }
