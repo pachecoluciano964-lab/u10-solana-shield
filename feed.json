@@ -8,8 +8,8 @@
     {
       "id": "u10-toxic-2027-01-02",
       "url": "https://pachecoluciano964-lab.github.io/u10-solana-shield/toxic.html",
-      "title": "🚨 U10 Aegis V7.0 Solana 24h Blocked Toxic Pools (92 Flagged / 138 Hits)",
-      "content_text": "Live 24h Solana & Pump.fun toxic pool interceptions: 92 unique tokens (138 blocks). Test 1s Zero-Collision Rug Guard Demo in DM: https://t.me/u10_shield_bot?start=try_json",
+      "title": "🚨 U10 Aegis V7.0 Solana 24h Blocked Toxic Pools (93 Flagged / 142 Hits)",
+      "content_text": "Live 24h Solana & Pump.fun toxic pool interceptions: 93 unique tokens (142 blocks). Test 1s Zero-Collision Rug Guard Demo in DM: https://t.me/u10_shield_bot?start=try_json",
       "tags": [
         "solana",
         "pumpfun",
@@ -27,17 +27,6 @@
         "quant",
         "solscan",
         "non-custodial"
-      ]
-    },
-    {
-      "id": "u10-trend-4q8Vxw6gJvGb",
-      "url": "https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-livewar-4q8vxw.html",
-      "title": "🟢 Trending Solana Audit: $LIVEWAR — CLEANER POOL (12/100)",
-      "content_text": "Solana CA: 4q8Vxw6gJvGbH7wuGsYVppEiCPfJ6KKvBhD2Vvd2pump. Instant <1s Telegram scan: https://t.me/u10_shield_bot?start=ca_4q8Vxw6gJvGbH7wuGsYVppEiCPfJ6KKvBhD2Vvd2pump · Test 1s Group Guard Demo: https://t.me/u10_shield_bot?start=try_json",
-      "tags": [
-        "solana",
-        "audit",
-        "livewar"
       ]
     },
     {
@@ -63,6 +52,17 @@
       ]
     },
     {
+      "id": "u10-trend-3uNM6kPk8QKu",
+      "url": "https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-grokboy-3unm6k.html",
+      "title": "🔴 Trending Solana Audit: $GROKBOY — HIGH RISK (86/100)",
+      "content_text": "Solana CA: 3uNM6kPk8QKut216se7wpJJ5gVhjycuJtgE5gCjjpump. Instant <1s Telegram scan: https://t.me/u10_shield_bot?start=ca_3uNM6kPk8QKut216se7wpJJ5gVhjycuJtgE5gCjjpump · Test 1s Group Guard Demo: https://t.me/u10_shield_bot?start=try_json",
+      "tags": [
+        "solana",
+        "audit",
+        "grokboy"
+      ]
+    },
+    {
       "id": "u10-trend-E4LGPw8ARkeB",
       "url": "https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-sx3-e4lgpw.html",
       "title": "🔴 Trending Solana Audit: $SX3 — HIGH RISK (98/100)",
@@ -76,7 +76,7 @@
     {
       "id": "u10-trend-6qGHfdsTVU9K",
       "url": "https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-ww3-6qghfd.html",
-      "title": "🟡 Trending Solana Audit: $WW3 — CAUTION (37/100)",
+      "title": "🟡 Trending Solana Audit: $WW3 — CAUTION (49/100)",
       "content_text": "Solana CA: 6qGHfdsTVU9KKhqwp5GzxYXBYwCXN4uPP6FPmmSmpump. Instant <1s Telegram scan: https://t.me/u10_shield_bot?start=ca_6qGHfdsTVU9KKhqwp5GzxYXBYwCXN4uPP6FPmmSmpump · Test 1s Group Guard Demo: https://t.me/u10_shield_bot?start=try_json",
       "tags": [
         "solana",
