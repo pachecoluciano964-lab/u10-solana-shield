@@ -18,10 +18,10 @@
       ]
     },
     {
-      "id": "u10-ledger-d17-23",
+      "id": "u10-ledger-d17-24",
       "url": "https://pachecoluciano964-lab.github.io/u10-solana-shield/",
-      "title": "📊 U10 Aegis V7.0 Seat 000 Public Live Ledger — Verified 16/23 (69.6% WR · 23 Trades)",
-      "content_text": "Solscan-Verified 23 Live Trades: 16/23 Wins (69.6% WR · +3.42U). Verify every trade on Solscan: （已脱敏）. G4 Group Admins (Free 0-Spam Bot + 30d S1 + 25% USDT): https://pachecoluciano964-lab.github.io/u10-solana-shield/partner.html · DM Demo: https://t.me/u10_shield_bot?start=try_json",
+      "title": "📊 U10 Aegis V7.0 Seat 000 Public Live Ledger — Verified 16/24 (66.7% WR · 24 Trades)",
+      "content_text": "Solscan-Verified 24 Live Trades: 16/24 Wins (66.7% WR · -12.96U). Verify every trade on Solscan: （已脱敏）. G4 Group Admins (Free 0-Spam Bot + 30d S1 + 25% USDT): https://pachecoluciano964-lab.github.io/u10-solana-shield/partner.html · DM Demo: https://t.me/u10_shield_bot?start=try_json",
       "tags": [
         "solana",
         "quant",
@@ -38,17 +38,6 @@
         "solana",
         "audit",
         "greg"
-      ]
-    },
-    {
-      "id": "u10-trend-4hNTcywjsx59",
-      "url": "https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-bool-4hntcy.html",
-      "title": "🔴 Trending Solana Audit: $BOOL — HIGH RISK (98/100)",
-      "content_text": "Solana CA: 4hNTcywjsx59GrTdwGScB1Lp2njHmo69FkEzntv9pump. Instant <1s Telegram scan: https://t.me/u10_shield_bot?start=ca_4hNTcywjsx59GrTdwGScB1Lp2njHmo69FkEzntv9pump · Test 1s Group Guard Demo: https://t.me/u10_shield_bot?start=try_json",
-      "tags": [
-        "solana",
-        "audit",
-        "bool"
       ]
     },
     {
@@ -87,12 +76,23 @@
     {
       "id": "u10-trend-2a3h56nrvmaz",
       "url": "https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-claudeterm-2a3h56.html",
-      "title": "🟡 Trending Solana Audit: $CLAUDETERM — CAUTION (58/100)",
+      "title": "🔴 Trending Solana Audit: $CLAUDETERM — HIGH RISK (71/100)",
       "content_text": "Solana CA: 2a3h56nrvmazsszXV94mooazRw8kkcDpAuxwMFzSpump. Instant <1s Telegram scan: https://t.me/u10_shield_bot?start=ca_2a3h56nrvmazsszXV94mooazRw8kkcDpAuxwMFzSpump · Test 1s Group Guard Demo: https://t.me/u10_shield_bot?start=try_json",
       "tags": [
         "solana",
         "audit",
         "claudeterm"
+      ]
+    },
+    {
+      "id": "u10-trend-6tJh8FfGognv",
+      "url": "https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-grokcade-6tjh8f.html",
+      "title": "🔴 Trending Solana Audit: $GROKCADE — HIGH RISK (98/100)",
+      "content_text": "Solana CA: 6tJh8FfGognvEbMKmgSPWguH3kFGxLnizSKdvKJApump. Instant <1s Telegram scan: https://t.me/u10_shield_bot?start=ca_6tJh8FfGognvEbMKmgSPWguH3kFGxLnizSKdvKJApump · Test 1s Group Guard Demo: https://t.me/u10_shield_bot?start=try_json",
+      "tags": [
+        "solana",
+        "audit",
+        "grokcade"
       ]
     }
   ]
