@@ -8,8 +8,8 @@
     {
       "id": "u10-toxic-2027-01-03",
       "url": "https://pachecoluciano964-lab.github.io/u10-solana-shield/toxic.html",
-      "title": "🚨 U10 Aegis V7.0 Solana 24h Blocked Toxic Pools (75 Flagged / 118 Hits)",
-      "content_text": "Live 24h Solana & Pump.fun toxic pool interceptions: 75 unique tokens (118 blocks). Test 1s Zero-Collision Rug Guard Demo in DM: https://t.me/u10_shield_bot?start=try_json",
+      "title": "🚨 U10 Aegis V7.0 Solana 24h Blocked Toxic Pools (78 Flagged / 121 Hits)",
+      "content_text": "Live 24h Solana & Pump.fun toxic pool interceptions: 78 unique tokens (121 blocks). Test 1s Zero-Collision Rug Guard Demo in DM: https://t.me/u10_shield_bot?start=try_json",
       "tags": [
         "solana",
         "pumpfun",
@@ -76,7 +76,7 @@
     {
       "id": "u10-trend-A1ho3aGj9xn8",
       "url": "https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-mycity-a1ho3a.html",
-      "title": "🔴 Trending Solana Audit: $MYCITY — HIGH RISK (86/100)",
+      "title": "🔴 Trending Solana Audit: $MYCITY — HIGH RISK (98/100)",
       "content_text": "Solana CA: A1ho3aGj9xn8EJiMxzmAWfsE54dU27jVndjHNcQqpump. Instant <1s Telegram scan: https://t.me/u10_shield_bot?start=ca_A1ho3aGj9xn8EJiMxzmAWfsE54dU27jVndjHNcQqpump · Test 1s Group Guard Demo: https://t.me/u10_shield_bot?start=try_json",
       "tags": [
         "solana",
@@ -85,14 +85,14 @@
       ]
     },
     {
-      "id": "u10-trend-G38J8gR3v4Ar",
-      "url": "https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-league-g38j8g.html",
-      "title": "🟡 Trending Solana Audit: $LEAGUE — CAUTION (52/100)",
-      "content_text": "Solana CA: G38J8gR3v4Ar7iuR6AmWyNoz4uX2Rkouzea5HDSzpump. Instant <1s Telegram scan: https://t.me/u10_shield_bot?start=ca_G38J8gR3v4Ar7iuR6AmWyNoz4uX2Rkouzea5HDSzpump · Test 1s Group Guard Demo: https://t.me/u10_shield_bot?start=try_json",
+      "id": "u10-trend-AS24AUzStMTy",
+      "url": "https://pachecoluciano964-lab.github.io/u10-solana-shield/tokens/trend-acn-as24au.html",
+      "title": "🔴 Trending Solana Audit: $ACN — HIGH RISK (98/100)",
+      "content_text": "Solana CA: AS24AUzStMTyKCf5vVpVYAMefQL7bxvLpSB4gTQBpump. Instant <1s Telegram scan: https://t.me/u10_shield_bot?start=ca_AS24AUzStMTyKCf5vVpVYAMefQL7bxvLpSB4gTQBpump · Test 1s Group Guard Demo: https://t.me/u10_shield_bot?start=try_json",
       "tags": [
         "solana",
         "audit",
-        "league"
+        "acn"
       ]
     }
   ]
