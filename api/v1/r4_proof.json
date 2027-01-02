@@ -5,7 +5,7 @@
     "hit_2x": 3,
     "hit_2x_rate_pct": 27.3,
     "hit_3x": 1,
-    "later_rugged_le_0_15x": 9,
+    "later_rugged_le_0_15x": 8,
     "max_peak_x": 5.23,
     "median_peak_x": 1.66,
     "tracked_total": 11
@@ -90,19 +90,11 @@
       "symbol": "AINN",
       "trigger_liq_usd": 55276.5,
       "trigger_sgt": "2026-12-30 13:32"
-    },
-    {
-      "mint": "FGE7BMjkGMpTCFCxdgy89SUiy3EDivforSjQ8L4Cpump",
-      "peak_x": 1.35,
-      "src_label": "T9·T9B",
-      "symbol": "Skunk",
-      "trigger_liq_usd": 6040.2,
-      "trigger_sgt": "2026-12-30 11:30"
     }
   ],
   "total_published_to_s0": 14,
   "tracked_active_count": 11,
-  "updated_sgt": "2027-01-02 11:13",
+  "updated_sgt": "2027-01-02 12:03",
   "verified_winners": [
     {
       "ave_url": "https://ave.ai/token/8sxXWBdybdDgbT34Pea2Rj2L6vtvJUPkNEdgdNZopump-solana",
