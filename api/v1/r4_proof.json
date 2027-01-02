@@ -3,12 +3,12 @@
   "full_denominator": {
     "hit_1_5x": 5,
     "hit_2x": 3,
-    "hit_2x_rate_pct": 27.3,
+    "hit_2x_rate_pct": 25.0,
     "hit_3x": 1,
-    "later_rugged_le_0_15x": 10,
-    "max_peak_x": 3.4,
+    "later_rugged_le_0_15x": 11,
+    "max_peak_x": 3.75,
     "median_peak_x": 1.11,
-    "tracked_total": 11
+    "tracked_total": 12
   },
   "recent_alerts": [
     {
@@ -29,7 +29,7 @@
     },
     {
       "mint": "8sxXWBdybdDgbT34Pea2Rj2L6vtvJUPkNEdgdNZopump",
-      "peak_x": 3.4,
+      "peak_x": 3.75,
       "src_label": "R4早期深池",
       "symbol": "CREATE",
       "trigger_liq_usd": 15246.5,
@@ -101,15 +101,15 @@
     }
   ],
   "total_published_to_s0": 14,
-  "tracked_active_count": 11,
-  "updated_sgt": "2027-01-02 20:48",
+  "tracked_active_count": 12,
+  "updated_sgt": "2027-01-02 22:03",
   "verified_winners": [
     {
       "ave_url": "https://ave.ai/token/8sxXWBdybdDgbT34Pea2Rj2L6vtvJUPkNEdgdNZopump-solana",
       "bot_audit_url": "https://t.me/u10_shield_bot?start=ca_8sxXWBdybdDgbT34Pea2Rj2L6vtvJUPkNEdgdNZopump",
       "delay_min": 42,
       "mint": "8sxXWBdybdDgbT34Pea2Rj2L6vtvJUPkNEdgdNZopump",
-      "peak_x": 3.4,
+      "peak_x": 3.75,
       "src_label": "R4早期深池",
       "symbol": "CREATE",
       "trigger_liq_usd": 15246.5,
